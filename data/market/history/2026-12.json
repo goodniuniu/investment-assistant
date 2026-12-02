@@ -1,0 +1,22 @@
+{
+  "month": "2026-12",
+  "days": [
+    {
+      "date": "2026-12-02",
+      "sh_close": 3667.76,
+      "sh_pct": 0.4,
+      "cyb_pct": 0.62,
+      "hs300_pct": -0.15,
+      "amount_yi": 18182.8,
+      "up": 3537,
+      "down": 1573,
+      "up_ratio": 66.8,
+      "limit_up": 85,
+      "limit_down": 1,
+      "max_streak": 6,
+      "main_flow_yi": 130.9,
+      "sentiment": 69.0,
+      "risk_level": "low"
+    }
+  ]
+}
