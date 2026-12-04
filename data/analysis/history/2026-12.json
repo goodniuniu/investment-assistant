@@ -57,6 +57,42 @@
         }
       ],
       "ai_headline": null
+    },
+    {
+      "date": "2026-12-04",
+      "benchmark": "沪深300",
+      "sentiment": 31.1,
+      "sentiment_label": "偏冷",
+      "risk_level": "medium",
+      "risk_score": 31.2,
+      "signals": [
+        {
+          "id": "ma_mixed",
+          "type": "neutral",
+          "title": "均线交织，趋势不明"
+        },
+        {
+          "id": "breadth_cold",
+          "type": "bear",
+          "title": "普跌格局"
+        },
+        {
+          "id": "amount_hot",
+          "type": "neutral",
+          "title": "成交额高企"
+        },
+        {
+          "id": "margin_hot",
+          "type": "bear",
+          "title": "杠杆资金快速流入"
+        },
+        {
+          "id": "fund_outflow",
+          "type": "bear",
+          "title": "主力资金大幅净流出"
+        }
+      ],
+      "ai_headline": null
     }
   ]
 }
