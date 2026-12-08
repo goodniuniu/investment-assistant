@@ -51,6 +51,23 @@
       "main_flow_yi": -800.1,
       "sentiment": 31.1,
       "risk_level": "medium"
+    },
+    {
+      "date": "2026-12-07",
+      "sh_close": null,
+      "sh_pct": null,
+      "cyb_pct": null,
+      "hs300_pct": null,
+      "amount_yi": null,
+      "up": null,
+      "down": null,
+      "up_ratio": null,
+      "limit_up": 51,
+      "limit_down": null,
+      "max_streak": 4,
+      "main_flow_yi": -381.7,
+      "sentiment": 40.2,
+      "risk_level": "medium"
     }
   ]
 }
