@@ -68,6 +68,23 @@
       "main_flow_yi": -381.7,
       "sentiment": 40.2,
       "risk_level": "medium"
+    },
+    {
+      "date": "2026-12-08",
+      "sh_close": 3639.59,
+      "sh_pct": 1.08,
+      "cyb_pct": 1.51,
+      "hs300_pct": 0.49,
+      "amount_yi": 15577.4,
+      "up": 4950,
+      "down": 312,
+      "up_ratio": 93.43,
+      "limit_up": 108,
+      "limit_down": 9,
+      "max_streak": 4,
+      "main_flow_yi": 378.4,
+      "sentiment": 73.5,
+      "risk_level": "low"
     }
   ]
 }

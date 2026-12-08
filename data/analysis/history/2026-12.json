@@ -119,6 +119,37 @@
         }
       ],
       "ai_headline": null
+    },
+    {
+      "date": "2026-12-08",
+      "benchmark": "沪深300",
+      "sentiment": 73.5,
+      "sentiment_label": "偏热",
+      "risk_level": "low",
+      "risk_score": 15.3,
+      "signals": [
+        {
+          "id": "ma_mixed",
+          "type": "neutral",
+          "title": "均线交织，趋势不明"
+        },
+        {
+          "id": "breadth_hot",
+          "type": "bull",
+          "title": "普涨格局"
+        },
+        {
+          "id": "limit_up_hot",
+          "type": "bear",
+          "title": "涨停家数过热"
+        },
+        {
+          "id": "fund_inflow",
+          "type": "bull",
+          "title": "主力资金净流入"
+        }
+      ],
+      "ai_headline": null
     }
   ]
 }

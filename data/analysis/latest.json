@@ -1,45 +1,50 @@
 {
   "sentiment": {
-    "score": 40.2,
+    "score": 73.5,
     "components": [
       {
         "name": "momentum",
-        "score": 43.6,
-        "weight": 27.5
+        "score": 45.3,
+        "weight": 22.0
+      },
+      {
+        "name": "breadth",
+        "score": 100.0,
+        "weight": 20.0
       },
       {
         "name": "volume",
-        "score": 20.0,
-        "weight": 16.2
+        "score": 10.8,
+        "weight": 13.0
       },
       {
         "name": "profit_effect",
-        "score": 48.0,
-        "weight": 25.0
+        "score": 100.0,
+        "weight": 20.0
       },
       {
         "name": "leverage",
-        "score": 100.0,
-        "weight": 12.5
+        "score": 75.3,
+        "weight": 10.0
       },
       {
         "name": "fund_flow",
-        "score": 2.3,
-        "weight": 18.8
+        "score": 97.3,
+        "weight": 15.0
       }
     ],
-    "coverage": 80.0
+    "coverage": 100.0
   },
-  "sentiment_label": "偏冷",
-  "sentiment_desc": "情绪低迷，观望氛围较浓",
-  "risk_level": "medium",
-  "risk_score": 30.1,
+  "sentiment_label": "偏热",
+  "sentiment_desc": "情绪积极，赚钱效应较好，需开始关注拥挤度",
+  "risk_level": "low",
+  "risk_score": 15.3,
   "signals": [
     {
       "id": "ma_mixed",
       "type": "neutral",
       "title": "均线交织，趋势不明",
-      "evidence": "MA5=4044、MA10=4016、MA20=4010、MA60=4189，收盘 3994",
+      "evidence": "MA5=4030、MA10=4021、MA20=4007、MA60=4180，收盘 4014",
       "lesson": "均线相互缠绕说明各周期成本趋于一致，市场处于无趋势的震荡状态。这是趋势跟踪策略最容易反复止损亏钱的阶段——信号频繁出现又频繁失效。应对方式有二：降低仓位等待方向明朗，或改用区间思路（高抛低吸）并严格控制单次风险敞口。识别震荡市本身，就是一种能力。",
       "knowledge": [
         "tech-trend",
@@ -48,41 +53,71 @@
       ]
     },
     {
-      "id": "margin_hot",
-      "type": "bear",
-      "title": "杠杆资金快速流入",
-      "evidence": "融资余额近 5 日变化 +3.71%",
-      "lesson": "融资余额是市场中最敏锐也最脆弱的资金。快速加杠杆说明风险偏好上升，短期有助推作用；但杠杆资金具有**强平机制**，一旦市场反向波动，强制平仓会形成「下跌→平仓→再下跌」的负反馈。2015 年的教训是：杠杆推动的上涨，会以更快的速度还回去。观察融资余额的意义，在于感知市场的脆弱程度。",
+      "id": "breadth_hot",
+      "type": "bull",
+      "title": "普涨格局",
+      "evidence": "全市场 4950 家上涨 / 312 家下跌，上涨占比 93.4%",
+      "lesson": "市场宽度衡量的是**参与度**，它比指数涨跌更真实。指数由权重股决定，可以在多数个股下跌时依然收红；而宽度指标反映的是赚钱效应是否扩散到多数股票。普涨说明行情基础扎实。但要留意：持续极端普涨（上涨占比连续超过 80%）往往出现在情绪周期的高潮阶段，此时更应关注风险而非收益。",
       "knowledge": [
-        "sentiment-margin",
-        "risk-black-swan",
-        "behavior-overconfidence"
+        "sentiment-market-breadth",
+        "sentiment-cycle"
       ]
     },
     {
-      "id": "fund_outflow",
+      "id": "limit_up_hot",
       "type": "bear",
-      "title": "主力资金大幅净流出",
-      "evidence": "主力资金净流出 382 亿元",
-      "lesson": "资金流数据由逐笔成交按单子大小分类统计而来，它反映的是**大单的方向**，机构真实意图无法直接观测——大单可以通过拆单隐藏，也可以通过对倒制造假象。因此资金流是参考而非结论。持续净流出结合价格下跌，才是较为可靠的弱势信号；若资金流出而价格不跌，则说明承接力量强，反而值得关注。",
+      "title": "涨停家数过热",
+      "evidence": "涨停 108 家、跌停 9 家，最高连板 4 板",
+      "lesson": "涨停家数是短线情绪最直接的体温计。数量激增说明游资活跃、赚钱效应强，但也意味着市场进入高换手、高博弈阶段。历史经验是：涨停家数从高位快速回落（例如腰斩）时，往往伴随短线情绪退潮与指数调整。因此过热期参与短线，必须预先想好退出条件，而不是等情绪转冷再做决定——那时流动性已消失。",
       "knowledge": [
-        "sentiment-fund-flow",
-        "tech-volume-price"
+        "sentiment-limit-up",
+        "risk-liquidity",
+        "behavior-herding"
+      ]
+    },
+    {
+      "id": "fund_inflow",
+      "type": "bull",
+      "title": "主力资金净流入",
+      "evidence": "主力资金净流入 378 亿元",
+      "lesson": "资金净流入说明大单主动买入占优。同样要提醒：单日数据噪音极大，参考价值有限；**连续性**才是关键——连续 3-5 日净流入的说服力远高于单日巨额流入。此外，资金流入若伴随股价不涨，需警惕是否有大单在掩护出货。",
+      "knowledge": [
+        "sentiment-fund-flow"
       ]
     }
   ],
   "psychology": [
     {
-      "bias": "behavior-anchoring",
-      "level": "low",
-      "text": "市场缺乏明确方向时，最容易被「成本价」锚定：涨到成本就想卖，跌破成本就死扛。成本价是你个人的历史数字，市场对此一无所知。请用「当前价格 vs 当前价值」替代「当前价格 vs 我的成本」来思考。"
+      "bias": "behavior-overconfidence",
+      "level": "high",
+      "text": "情绪偏热时，人容易把「市场上涨」等同于「自己判断正确」。请区分运气与能力：把近期的盈利按「当时买入的理由」逐条写下来，看看到底是逻辑兑现，还是仅仅踩中了行情。牛市是检验投资体系最差的时机，因为它奖励错误的行为。"
+    },
+    {
+      "bias": "behavior-herding",
+      "level": "high",
+      "text": "周围人都在赚钱时，FOMO（害怕错过）会推动你在最高点加大投入。此时应当问自己：如果现在空仓，我愿意在今天的价格买入吗？如果答案是否定的，那你继续持有的理由就只剩下「已经赚了」——而成本价与市场无关。"
+    },
+    {
+      "bias": "behavior-gambler",
+      "level": "high",
+      "text": "涨停板密集时，「连板规律」「必涨形态」之类的错觉会格外强烈。涨停之间并无统计上的依赖关系，历史序列不产生概率优势。若你发现自己在使用「都涨这么多了该跌了」或「已经跌这么多该反弹了」这类推理，请停下来——这是赌徒谬误。"
     }
   ],
   "discipline": [
     {
       "title": "核对仓位与风险预算",
-      "detail": "当前波动率 18.6%。若波动率较你建仓时明显抬升，同等仓位承担的风险已经变大，应考虑减仓至风险敞口与当初一致，而不是维持名义仓位不变。",
+      "detail": "当前波动率 18.7%。若波动率较你建仓时明显抬升，同等仓位承担的风险已经变大，应考虑减仓至风险敞口与当初一致，而不是维持名义仓位不变。",
       "knowledge": "risk-position-risk"
+    },
+    {
+      "title": "检查是否因恐慌而低配",
+      "detail": "低风险环境里常见的错误是长期空仓等待「更好的价格」。请确认当前仓位与你的长期配置目标一致，而非由近期情绪决定。",
+      "knowledge": "allocation-asset-allocation"
+    },
+    {
+      "title": "预设退出条件",
+      "detail": "在情绪高涨时提前写下减仓触发条件（例如情绪温度回落至某值、指数跌破某条均线），并承诺执行。行情火热时做的决定，质量通常最低。",
+      "knowledge": "risk-stop-loss"
     },
     {
       "title": "记录本次决策",
@@ -207,98 +242,104 @@
       "scope": "单日流向噪音大，连续多日才有意义"
     }
   },
-  "trade_date": "2026-12-07",
-  "generated_at": "2026-12-08T08:02:51+08:00",
+  "trade_date": "2026-12-08",
+  "generated_at": "2026-12-09T06:02:04+08:00",
   "benchmark": "沪深300",
   "market_snapshot": {
-    "last_close": 3994.11,
-    "pct": null,
-    "amount_yi": null,
-    "breadth": null,
-    "limit_up_count": 51,
-    "limit_down_count": null,
+    "last_close": 4013.84,
+    "pct": 1.08,
+    "amount_yi": 15577.4,
+    "breadth": {
+      "up": 4950,
+      "down": 312,
+      "flat": 36,
+      "total": 5298,
+      "up_ratio": 93.43,
+      "up_down_ratio": 15.865
+    },
+    "limit_up_count": 108,
+    "limit_down_count": 9,
     "max_streak": 4,
-    "main_flow_yi": -381.7,
-    "margin_balance_yi": 21927.2,
-    "margin_change_5d_pct": 3.711,
-    "margin_net_buy_yi": -147.7,
-    "margin_ratio": 2.493635,
-    "rsi14": 43.51,
-    "volatility20": 18.61,
-    "volume_ratio": 0.864,
+    "main_flow_yi": 378.4,
+    "margin_balance_yi": 21880.2,
+    "margin_change_5d_pct": 0.76,
+    "margin_net_buy_yi": -46.9,
+    "margin_ratio": 2.502898,
+    "rsi14": 46.05,
+    "volatility20": 18.71,
+    "volume_ratio": 0.946,
     "ma": {
-      "ma5": 4043.637999999993,
-      "ma10": 4015.818,
-      "ma20": 4009.547499999997,
-      "ma60": 4189.3148333333365
+      "ma5": 4029.951999999993,
+      "ma10": 4020.819999999999,
+      "ma20": 4007.283999999997,
+      "ma60": 4179.961833333337
     },
     "ma_alignment": "mixed",
     "macd": {
-      "dif": -23.597,
-      "dea": -37.725,
-      "hist": 28.256,
+      "dif": -22.493,
+      "dea": -34.678,
+      "hist": 24.371,
       "cross": null
     },
-    "price_percentile_250": 4.0,
-    "ret20": -1.53,
-    "ret60": -12.18,
+    "price_percentile_250": 5.2,
+    "ret20": -1.12,
+    "ret60": -12.27,
     "max_drawdown_250": 22.95
   },
   "context": {
-    "trade_date": "2026-12-07",
-    "generated_at": "2026-12-08T08:02:51+08:00",
-    "errors": [
-      "index_snapshot",
-      "limit_down_count",
-      "sectors:industry",
-      "sectors:concept"
-    ],
-    "last_date": "2026-12-07",
-    "last_close": 3994.11,
+    "trade_date": "2026-12-08",
+    "generated_at": "2026-12-09T06:02:04+08:00",
+    "errors": [],
+    "last_date": "2026-12-08",
+    "last_close": 4013.84,
     "bars": 250,
-    "ma5": 4043.637999999993,
-    "ma10": 4015.818,
-    "ma20": 4009.547499999997,
-    "ma60": 4189.3148333333365,
-    "ma120": 4456.190666666673,
-    "ma250": 4580.519240000007,
+    "ma5": 4029.951999999993,
+    "ma10": 4020.819999999999,
+    "ma20": 4007.283999999997,
+    "ma60": 4179.961833333337,
+    "ma120": 4449.828333333339,
+    "ma250": 4578.504080000007,
     "ma_alignment": "mixed",
     "macd": {
-      "dif": -23.597,
-      "dea": -37.725,
-      "hist": 28.256,
+      "dif": -22.493,
+      "dea": -34.678,
+      "hist": 24.371,
       "cross": null
     },
-    "rsi14": 43.51,
-    "atr14": 65.58,
-    "volatility20": 18.61,
-    "volume_ratio": 0.864,
-    "consecutive": -5,
-    "price_percentile_250": 4.0,
-    "amount_percentile_250": null,
-    "volume_percentile_250": 20.0,
-    "ret5": -2.92,
-    "ret20": -1.53,
-    "ret60": -12.18,
+    "rsi14": 46.05,
+    "atr14": 64.93,
+    "volatility20": 18.71,
+    "volume_ratio": 0.946,
+    "consecutive": 1,
+    "price_percentile_250": 5.2,
+    "amount_percentile_250": 10.8,
+    "volume_percentile_250": 18.8,
+    "ret5": -1.68,
+    "ret20": -1.12,
+    "ret60": -12.27,
     "ret250": null,
     "max_drawdown_250": 22.95,
     "benchmark": "沪深300",
-    "breadth": null,
-    "amount_total": null,
-    "amount_yi": null,
-    "limit_up_count": 51,
+    "pct": 1.08,
+    "breadth": {
+      "up": 4950,
+      "down": 312,
+      "flat": 36,
+      "total": 5298,
+      "up_ratio": 93.43,
+      "up_down_ratio": 15.865
+    },
+    "amount_total": 1557740718027.5046,
+    "amount_yi": 15577.4,
+    "limit_up_count": 108,
     "max_streak": 4,
-    "main_flow_yi": -381.7,
-    "margin_change_5d_pct": 3.711,
-    "margin_balance_yi": 21927.2,
-    "margin_net_buy_yi": -147.7,
-    "margin_ratio": 2.493635
+    "limit_down_count": 9,
+    "main_flow_yi": 378.4,
+    "margin_change_5d_pct": 0.76,
+    "margin_balance_yi": 21880.2,
+    "margin_net_buy_yi": -46.9,
+    "margin_ratio": 2.502898
   },
-  "data_errors": [
-    "index_snapshot",
-    "limit_down_count",
-    "sectors:industry",
-    "sectors:concept"
-  ],
+  "data_errors": [],
   "engine": "rules"
 }

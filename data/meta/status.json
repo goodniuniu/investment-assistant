@@ -1,13 +1,8 @@
 {
-  "last_success_at": "2026-12-08T08:02:52+08:00",
-  "trade_date": "2026-12-07",
-  "errors": [
-    "index_snapshot",
-    "limit_down_count",
-    "sectors:industry",
-    "sectors:concept"
-  ],
-  "ok": false,
-  "sentiment": 40.2,
-  "risk_level": "medium"
+  "last_success_at": "2026-12-09T06:02:05+08:00",
+  "trade_date": "2026-12-08",
+  "errors": [],
+  "ok": true,
+  "sentiment": 73.5,
+  "risk_level": "low"
 }
