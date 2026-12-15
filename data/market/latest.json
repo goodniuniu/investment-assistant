@@ -1,357 +1,371 @@
 {
-  "generated_at": "2026-12-11T11:50:05+08:00",
-  "trade_date": "2026-12-11",
+  "generated_at": "2026-12-15T15:56:14+08:00",
+  "trade_date": "2026-12-15",
   "indexes": [
     {
       "code": "000001",
       "name": "上证指数",
-      "price": 3615.4,
-      "pct": -1.02,
-      "change": -37.31,
-      "volume": 309243739.0,
-      "amount": 464938713549.7,
-      "up": 727.0,
-      "down": 1538.0,
-      "flat": 93.0
+      "price": 3627.56,
+      "pct": -0.14,
+      "change": -5.03,
+      "volume": 442483357.0,
+      "amount": 649506498289.5,
+      "up": 1017.0,
+      "down": 1261.0,
+      "flat": 78.0
     },
     {
       "code": "399001",
       "name": "深证成指",
-      "price": 10589.14,
-      "pct": -1.91,
-      "change": -205.96,
-      "volume": 373290306.0,
-      "amount": 510271780976.9736,
-      "up": 745.0,
-      "down": 2090.0,
-      "flat": 104.0
+      "price": 10771.87,
+      "pct": 0.21,
+      "change": 22.99,
+      "volume": 504930709.0,
+      "amount": 702039323837.882,
+      "up": 1032.0,
+      "down": 1816.0,
+      "flat": 92.0
     },
     {
       "code": "399006",
       "name": "创业板指",
-      "price": 2289.28,
-      "pct": -2.14,
-      "change": -50.03,
-      "volume": 104139045.0,
-      "amount": 225907922533.12,
-      "up": 261.0,
-      "down": 1121.0,
-      "flat": 29.0
+      "price": 2329.16,
+      "pct": 0.28,
+      "change": 6.52,
+      "volume": 147564166.0,
+      "amount": 313659020332.62,
+      "up": 587.0,
+      "down": 796.0,
+      "flat": 28.0
     },
     {
       "code": "000688",
       "name": "科创50",
-      "price": 1336.83,
-      "pct": -3.63,
-      "change": -50.31,
-      "volume": 7839317.0,
-      "amount": 70138172881.5,
-      "up": 10.0,
-      "down": 40.0,
-      "flat": 0.0
+      "price": 1343.8,
+      "pct": 0.8,
+      "change": 10.68,
+      "volume": 10805629.0,
+      "amount": 82276309568.6,
+      "up": 31.0,
+      "down": 18.0,
+      "flat": 1.0
     },
     {
       "code": "000300",
       "name": "沪深300",
-      "price": 3968.75,
-      "pct": -1.2,
-      "change": -48.2,
-      "volume": 111701704.0,
-      "amount": 248415820615.0,
-      "up": 75.0,
-      "down": 211.0,
-      "flat": 14.0
+      "price": 3991.33,
+      "pct": -0.17,
+      "change": -6.92,
+      "volume": 144589158.0,
+      "amount": 363857203893.0,
+      "up": 113.0,
+      "down": 175.0,
+      "flat": 12.0
     },
     {
       "code": "399905",
       "name": "中证 500",
-      "price": 6437.26,
-      "pct": -1.89,
-      "change": -124.19,
-      "volume": 99028883.0,
-      "amount": 180463449052.5,
-      "up": 132.0,
-      "down": 348.0,
-      "flat": 19.0
+      "price": 6556.75,
+      "pct": 0.53,
+      "change": 34.25,
+      "volume": 132596170.0,
+      "amount": 227371434219.9,
+      "up": 270.0,
+      "down": 208.0,
+      "flat": 21.0
     },
     {
       "code": "399852",
       "name": "中证1000",
-      "price": 6055.91,
-      "pct": -2.14,
-      "change": -132.19,
-      "volume": 133133309.0,
-      "amount": 182856707547.9,
-      "up": 248.0,
-      "down": 720.0,
-      "flat": 32.0
+      "price": 6195.61,
+      "pct": 0.35,
+      "change": 21.87,
+      "volume": 189297636.0,
+      "amount": 274036191203.3,
+      "up": 539.0,
+      "down": 426.0,
+      "flat": 35.0
     },
     {
       "code": "000016",
       "name": "上证50",
-      "price": 2791.39,
-      "pct": -1.11,
-      "change": -31.45,
-      "volume": 28615008.0,
-      "amount": 73723387018.2,
+      "price": 2777.92,
+      "pct": -0.63,
+      "change": -17.75,
+      "volume": 32528231.0,
+      "amount": 105140117430.9,
       "up": 15.0,
-      "down": 33.0,
-      "flat": 2.0
+      "down": 34.0,
+      "flat": 1.0
     }
   ],
   "breadth": {
-    "up": 1472,
-    "down": 3628,
-    "flat": 197,
-    "total": 5297,
-    "up_ratio": 27.79,
-    "up_down_ratio": 0.406
+    "up": 2049,
+    "down": 3077,
+    "flat": 170,
+    "total": 5296,
+    "up_ratio": 38.69,
+    "up_down_ratio": 0.666
   },
-  "amount_total": 975210494526.6736,
+  "amount_total": 1351545822127.3818,
   "limit_up": {
-    "count": 38,
-    "max_streak": 5,
+    "count": 40,
+    "max_streak": 3,
     "industries": [
       {
-        "name": "电力",
-        "count": 4
+        "name": "半导体",
+        "count": 5
       },
       {
-        "name": "IT服务Ⅱ",
+        "name": "房地产开",
         "count": 3
       },
       {
-        "name": "环境治理",
+        "name": "汽车零部",
+        "count": 3
+      },
+      {
+        "name": "电机Ⅱ",
+        "count": 3
+      },
+      {
+        "name": "电力",
         "count": 2
       },
       {
-        "name": "农产品加",
+        "name": "小家电",
         "count": 2
       },
       {
-        "name": "一般零售",
+        "name": "乘用车",
         "count": 2
       },
       {
-        "name": "包装印刷",
+        "name": "自动化设",
         "count": 2
-      },
-      {
-        "name": "酒店餐饮",
-        "count": 1
-      },
-      {
-        "name": "旅游及景",
-        "count": 1
       }
     ],
     "list": [
       {
-        "code": "000721",
-        "name": "西安饮食",
-        "streak": 5,
-        "industry": "酒店餐饮"
-      },
-      {
-        "code": "000888",
-        "name": "峨眉山Ａ",
-        "streak": 3,
-        "industry": "旅游及景"
-      },
-      {
-        "code": "003032",
-        "name": "传智教育",
-        "streak": 1,
-        "industry": "教育"
-      },
-      {
-        "code": "000030",
-        "name": "富奥股份",
-        "streak": 2,
-        "industry": "汽车零部"
-      },
-      {
-        "code": "002162",
-        "name": "悦心健康",
-        "streak": 1,
-        "industry": "家居用品"
-      },
-      {
-        "code": "603370",
-        "name": "华新精科",
-        "streak": 3,
-        "industry": "电机Ⅱ"
-      },
-      {
-        "code": "002432",
-        "name": "九安医疗",
-        "streak": 1,
-        "industry": "医疗器械"
-      },
-      {
-        "code": "600571",
-        "name": "信雅达",
-        "streak": 1,
-        "industry": "IT服务Ⅱ"
-      },
-      {
-        "code": "605179",
-        "name": "一鸣食品",
-        "streak": 2,
-        "industry": "饮料乳品"
-      },
-      {
-        "code": "003039",
-        "name": "顺控发展",
-        "streak": 1,
-        "industry": "环境治理"
-      },
-      {
-        "code": "600356",
-        "name": "恒丰纸业",
-        "streak": 1,
-        "industry": "造纸"
-      },
-      {
-        "code": "600149",
-        "name": "廊坊发展",
-        "streak": 1,
-        "industry": "电力"
-      },
-      {
         "code": "600719",
         "name": "大连热电",
-        "streak": 1,
+        "streak": 3,
         "industry": "电力"
       },
       {
-        "code": "000818",
-        "name": "航锦科技",
-        "streak": 1,
-        "industry": "化学原料"
-      },
-      {
-        "code": "600682",
-        "name": "南京新百",
-        "streak": 1,
-        "industry": "综合Ⅱ"
-      },
-      {
-        "code": "000530",
-        "name": "冰山冷热",
+        "code": "001259",
+        "name": "利仁科技",
         "streak": 2,
-        "industry": "通用设备"
+        "industry": "小家电"
       },
       {
-        "code": "600127",
-        "name": "金健米业",
-        "streak": 1,
-        "industry": "农产品加"
+        "code": "600376",
+        "name": "首开股份",
+        "streak": 2,
+        "industry": "房地产开"
       },
       {
-        "code": "000759",
-        "name": "中百集团",
+        "code": "000572",
+        "name": "海马汽车",
+        "streak": 2,
+        "industry": "乘用车"
+      },
+      {
+        "code": "600712",
+        "name": "南宁百货",
         "streak": 1,
         "industry": "一般零售"
       },
       {
-        "code": "000409",
-        "name": "云鼎科技",
+        "code": "600877",
+        "name": "电科芯片",
         "streak": 1,
-        "industry": "IT服务Ⅱ"
+        "industry": "半导体"
       },
       {
-        "code": "002017",
-        "name": "东信和平",
-        "streak": 3,
-        "industry": "通信设备"
-      },
-      {
-        "code": "605011",
-        "name": "杭州热电",
+        "code": "600375",
+        "name": "汉马科技",
         "streak": 1,
-        "industry": "电力"
+        "industry": "商用车"
       },
       {
-        "code": "002696",
-        "name": "百洋股份",
-        "streak": 2,
-        "industry": "饲料"
-      },
-      {
-        "code": "001338",
-        "name": "永顺泰",
+        "code": "603400",
+        "name": "华之杰",
         "streak": 1,
-        "industry": "农产品加"
+        "industry": "通用设备"
       },
       {
-        "code": "000525",
-        "name": "红太阳",
+        "code": "603119",
+        "name": "浙江荣泰",
         "streak": 1,
-        "industry": "农化制品"
+        "industry": "汽车零部"
       },
       {
-        "code": "000812",
-        "name": "陕西金叶",
-        "streak": 2,
-        "industry": "包装印刷"
-      },
-      {
-        "code": "600126",
-        "name": "杭钢股份",
+        "code": "300278",
+        "name": "华昌达",
         "streak": 1,
-        "industry": "普钢"
+        "industry": "自动化设"
       },
       {
-        "code": "600797",
-        "name": "浙大网新",
-        "streak": 2,
-        "industry": "IT服务Ⅱ"
-      },
-      {
-        "code": "002623",
-        "name": "亚玛顿",
-        "streak": 1,
-        "industry": "光伏设备"
-      },
-      {
-        "code": "600396",
-        "name": "华电辽能",
+        "code": "002480",
+        "name": "新筑股份",
         "streak": 1,
         "industry": "电力"
       },
       {
-        "code": "300313",
-        "name": "天山生物",
+        "code": "003021",
+        "name": "兆威机电",
         "streak": 1,
-        "industry": "养殖业"
+        "industry": "电机Ⅱ"
+      },
+      {
+        "code": "002031",
+        "name": "巨轮智能",
+        "streak": 1,
+        "industry": "专用设备"
+      },
+      {
+        "code": "603637",
+        "name": "镇海股份",
+        "streak": 1,
+        "industry": "专业工程"
+      },
+      {
+        "code": "002058",
+        "name": "紫竹高科",
+        "streak": 1,
+        "industry": "电池"
+      },
+      {
+        "code": "600403",
+        "name": "大有能源",
+        "streak": 1,
+        "industry": "煤炭开采"
+      },
+      {
+        "code": "002674",
+        "name": "兴业科技",
+        "streak": 1,
+        "industry": "纺织制造"
+      },
+      {
+        "code": "600903",
+        "name": "贵州燃气",
+        "streak": 1,
+        "industry": "燃气Ⅱ"
+      },
+      {
+        "code": "600854",
+        "name": "春兰股份",
+        "streak": 1,
+        "industry": "白色家电"
+      },
+      {
+        "code": "301513",
+        "name": "尚水智能",
+        "streak": 1,
+        "industry": "电池"
+      },
+      {
+        "code": "603200",
+        "name": "上海洗霸",
+        "streak": 1,
+        "industry": "环境治理"
+      },
+      {
+        "code": "000593",
+        "name": "德龙汇能",
+        "streak": 1,
+        "industry": "燃气Ⅱ"
+      },
+      {
+        "code": "603203",
+        "name": "快克智能",
+        "streak": 1,
+        "industry": "自动化设"
+      },
+      {
+        "code": "600171",
+        "name": "上海贝岭",
+        "streak": 1,
+        "industry": "半导体"
+      },
+      {
+        "code": "001212",
+        "name": "中旗新材",
+        "streak": 2,
+        "industry": "装修建材"
+      },
+      {
+        "code": "600658",
+        "name": "电子城",
+        "streak": 1,
+        "industry": "房地产开"
+      },
+      {
+        "code": "000559",
+        "name": "万向钱潮",
+        "streak": 1,
+        "industry": "汽车零部"
+      },
+      {
+        "code": "002077",
+        "name": "大港股份",
+        "streak": 1,
+        "industry": "半导体"
+      },
+      {
+        "code": "603135",
+        "name": "中重科技",
+        "streak": 1,
+        "industry": "专用设备"
+      },
+      {
+        "code": "605488",
+        "name": "福莱新材",
+        "streak": 1,
+        "industry": "塑料"
       }
     ]
   },
   "limit_down": {
-    "count": 22,
-    "count_10": 22,
-    "count_20": 0
+    "count": 58,
+    "count_10": 56,
+    "count_20": 2
   },
   "fund_flow": [
     {
-      "date": "2026-12-11",
-      "main": -38360088576.0,
-      "small": 34722955264.0,
-      "mid": 3637133312.0,
-      "big": -18197749760.0,
-      "huge": -20162338816.0
+      "date": "2026-12-15",
+      "main": -18308818432.0,
+      "small": 23581417472.0,
+      "mid": -5272600576.0,
+      "big": -16340033536.0,
+      "huge": -1968784896.0
     }
   ],
   "margin": {
     "latest": {
-      "date": "2026-12-10",
-      "financing_balance": 2205980129536.0,
-      "financing_net_buy": 8724692737.0,
-      "float_cap": 88876232034617.27,
-      "balance_ratio": 2.482081
+      "date": "2026-12-14",
+      "financing_balance": 2201322988732.0,
+      "financing_net_buy": 4346964281.0,
+      "float_cap": 88652793003818.62,
+      "balance_ratio": 2.483084
     },
     "series": [
+      {
+        "date": "2026-12-14",
+        "financing_balance": 2201322988732.0,
+        "financing_net_buy": 4346964281.0,
+        "float_cap": 88652793003818.62,
+        "balance_ratio": 2.483084
+      },
+      {
+        "date": "2026-12-11",
+        "financing_balance": 2196976024451.0,
+        "financing_net_buy": -9004105085.0,
+        "float_cap": 88387095891011.02,
+        "balance_ratio": 2.48563
+      },
       {
         "date": "2026-12-10",
         "financing_balance": 2205980129536.0,
@@ -407,20 +421,6 @@
         "financing_net_buy": 15512861117.0,
         "float_cap": 89260881951123.89,
         "balance_ratio": 2.450155
-      },
-      {
-        "date": "2026-11-30",
-        "financing_balance": 2171516822306.0,
-        "financing_net_buy": 57264922550.0,
-        "float_cap": 89949126984324.44,
-        "balance_ratio": 2.414161
-      },
-      {
-        "date": "2026-11-27",
-        "financing_balance": 2114251899756.0,
-        "financing_net_buy": 8672989385.0,
-        "float_cap": 87966613452844.94,
-        "balance_ratio": 2.403471
       }
     ]
   },
@@ -430,30 +430,6 @@
   },
   "klines": {
     "1.000001": [
-      {
-        "date": "2026-06-18",
-        "open": 4094.23,
-        "close": 4090.48,
-        "high": 4117.45,
-        "low": 4080.29,
-        "volume": 658116068.0,
-        "amount": 1560473972715.4,
-        "amplitude": 0.9,
-        "pct": -0.43,
-        "turnover": 1.35
-      },
-      {
-        "date": "2026-06-22",
-        "open": 4093.95,
-        "close": 4163.1,
-        "high": 4164.42,
-        "low": 4070.17,
-        "volume": 743699355.0,
-        "amount": 1704000421650.5,
-        "amplitude": 2.3,
-        "pct": 1.78,
-        "turnover": 1.53
-      },
       {
         "date": "2026-06-23",
         "open": 4153.59,
@@ -1861,41 +1837,41 @@
       {
         "date": "2026-12-11",
         "open": 3616.7,
-        "close": 3615.4,
-        "high": 3618.52,
+        "close": 3629.1,
+        "high": 3634.02,
         "low": 3604.43,
-        "volume": 309243739.0,
-        "amount": 464938713549.7,
-        "amplitude": 0.39,
-        "pct": -1.02,
-        "turnover": 0.64
+        "volume": 558403534.0,
+        "amount": 851878483470.5,
+        "amplitude": 0.81,
+        "pct": -0.65,
+        "turnover": 1.15
+      },
+      {
+        "date": "2026-12-14",
+        "open": 3630.06,
+        "close": 3632.59,
+        "high": 3648.41,
+        "low": 3622.7,
+        "volume": 517912118.0,
+        "amount": 714433498461.6,
+        "amplitude": 0.71,
+        "pct": 0.1,
+        "turnover": 1.06
+      },
+      {
+        "date": "2026-12-15",
+        "open": 3615.52,
+        "close": 3627.56,
+        "high": 3642.43,
+        "low": 3615.52,
+        "volume": 442483357.0,
+        "amount": 649506498289.5,
+        "amplitude": 0.74,
+        "pct": -0.14,
+        "turnover": 0.91
       }
     ],
     "0.399006": [
-      {
-        "date": "2026-06-18",
-        "open": 4153.62,
-        "close": 4252.39,
-        "high": 4272.01,
-        "low": 4153.62,
-        "volume": 226559938.0,
-        "amount": null,
-        "amplitude": null,
-        "pct": 2.048,
-        "turnover": null
-      },
-      {
-        "date": "2026-06-22",
-        "open": 4272.99,
-        "close": 4359.39,
-        "high": 4359.39,
-        "low": 4229.31,
-        "volume": 272346002.0,
-        "amount": null,
-        "amplitude": null,
-        "pct": 2.516,
-        "turnover": null
-      },
       {
         "date": "2026-06-23",
         "open": 4343.88,
@@ -3303,41 +3279,41 @@
       {
         "date": "2026-12-11",
         "open": 2274.2,
-        "close": 2289.28,
-        "high": 2296.41,
+        "close": 2316.96,
+        "high": 2341.09,
         "low": 2262.48,
-        "volume": 98627605.0,
+        "volume": 165702715.0,
         "amount": null,
         "amplitude": null,
-        "pct": -2.139,
+        "pct": -0.955,
+        "turnover": null
+      },
+      {
+        "date": "2026-12-14",
+        "open": 2333.09,
+        "close": 2322.64,
+        "high": 2352.91,
+        "low": 2303.17,
+        "volume": 153803795.0,
+        "amount": null,
+        "amplitude": null,
+        "pct": 0.245,
+        "turnover": null
+      },
+      {
+        "date": "2026-12-15",
+        "open": 2307.7,
+        "close": 2329.16,
+        "high": 2339.42,
+        "low": 2289.03,
+        "volume": 138083642.0,
+        "amount": null,
+        "amplitude": null,
+        "pct": 0.281,
         "turnover": null
       }
     ],
     "1.000300": [
-      {
-        "date": "2026-06-18",
-        "open": 4916.04,
-        "close": 4941.6,
-        "high": 4976.89,
-        "low": 4916.04,
-        "volume": 334459902.0,
-        "amount": null,
-        "amplitude": null,
-        "pct": 0.207,
-        "turnover": null
-      },
-      {
-        "date": "2026-06-22",
-        "open": 4949.35,
-        "close": 5059.66,
-        "high": 5061.51,
-        "low": 4928.46,
-        "volume": 375100124.0,
-        "amount": null,
-        "amplitude": null,
-        "pct": 2.389,
-        "turnover": null
-      },
       {
         "date": "2026-06-23",
         "open": 5048.03,
@@ -4745,41 +4721,41 @@
       {
         "date": "2026-12-11",
         "open": 3976.23,
-        "close": 3968.75,
-        "high": 3976.23,
+        "close": 3989.75,
+        "high": 3995.91,
         "low": 3952.37,
-        "volume": 111701704.0,
+        "volume": 227797541.0,
         "amount": null,
         "amplitude": null,
-        "pct": -1.2,
+        "pct": -0.677,
+        "turnover": null
+      },
+      {
+        "date": "2026-12-14",
+        "open": 3993.1,
+        "close": 3998.25,
+        "high": 4021.09,
+        "low": 3986.73,
+        "volume": 187391115.0,
+        "amount": null,
+        "amplitude": null,
+        "pct": 0.213,
+        "turnover": null
+      },
+      {
+        "date": "2026-12-15",
+        "open": 3976.16,
+        "close": 3991.33,
+        "high": 4002.57,
+        "low": 3976.16,
+        "volume": 144589158.0,
+        "amount": null,
+        "amplitude": null,
+        "pct": -0.173,
         "turnover": null
       }
     ],
     "0.399905": [
-      {
-        "date": "2026-06-18",
-        "open": 8590.5,
-        "close": 8673.09,
-        "high": 8716.34,
-        "low": 8587.98,
-        "volume": 239467579.0,
-        "amount": null,
-        "amplitude": null,
-        "pct": 0.533,
-        "turnover": null
-      },
-      {
-        "date": "2026-06-22",
-        "open": 8709.66,
-        "close": 8868.78,
-        "high": 8870.49,
-        "low": 8605.22,
-        "volume": 280023119.0,
-        "amount": null,
-        "amplitude": null,
-        "pct": 2.256,
-        "turnover": null
-      },
       {
         "date": "2026-06-23",
         "open": 8831.59,
@@ -6187,41 +6163,41 @@
       {
         "date": "2026-12-11",
         "open": 6428.73,
-        "close": 6437.26,
-        "high": 6455.99,
+        "close": 6486.88,
+        "high": 6515.1,
         "low": 6405.75,
-        "volume": 99028883.0,
+        "volume": 179606650.0,
         "amount": null,
         "amplitude": null,
-        "pct": -1.893,
+        "pct": -1.136,
+        "turnover": null
+      },
+      {
+        "date": "2026-12-14",
+        "open": 6522.17,
+        "close": 6522.5,
+        "high": 6606.75,
+        "low": 6479.77,
+        "volume": 158409310.0,
+        "amount": null,
+        "amplitude": null,
+        "pct": 0.549,
+        "turnover": null
+      },
+      {
+        "date": "2026-12-15",
+        "open": 6489.75,
+        "close": 6556.75,
+        "high": 6600.91,
+        "low": 6473.65,
+        "volume": 132596170.0,
+        "amount": null,
+        "amplitude": null,
+        "pct": 0.525,
         "turnover": null
       }
     ],
     "1.000688": [
-      {
-        "date": "2026-06-18",
-        "open": 1837.07,
-        "close": 1911.51,
-        "high": 1937.3,
-        "low": 1836.04,
-        "volume": 17710999.0,
-        "amount": null,
-        "amplitude": null,
-        "pct": 3.84,
-        "turnover": null
-      },
-      {
-        "date": "2026-06-22",
-        "open": 1922.47,
-        "close": 1948.93,
-        "high": 1963.33,
-        "low": 1879.59,
-        "volume": 19191334.0,
-        "amount": null,
-        "amplitude": null,
-        "pct": 1.958,
-        "turnover": null
-      },
       {
         "date": "2026-06-23",
         "open": 1929.27,
@@ -7629,13 +7605,37 @@
       {
         "date": "2026-12-11",
         "open": 1346.73,
-        "close": 1336.83,
-        "high": 1353.39,
+        "close": 1347.97,
+        "high": 1353.99,
         "low": 1327.82,
-        "volume": 7839317.0,
+        "volume": 16921513.0,
         "amount": null,
         "amplitude": null,
-        "pct": -3.627,
+        "pct": -2.824,
+        "turnover": null
+      },
+      {
+        "date": "2026-12-14",
+        "open": 1354.92,
+        "close": 1333.12,
+        "high": 1355.63,
+        "low": 1317.94,
+        "volume": 14303542.0,
+        "amount": null,
+        "amplitude": null,
+        "pct": -1.102,
+        "turnover": null
+      },
+      {
+        "date": "2026-12-15",
+        "open": 1317.15,
+        "close": 1343.8,
+        "high": 1355.27,
+        "low": 1316.9,
+        "volume": 10805629.0,
+        "amount": null,
+        "amplitude": null,
+        "pct": 0.801,
         "turnover": null
       }
     ]
