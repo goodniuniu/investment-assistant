@@ -1,35 +1,35 @@
 {
   "sentiment": {
-    "score": 32.7,
+    "score": 40.1,
     "components": [
       {
         "name": "momentum",
-        "score": 52.1,
+        "score": 50.8,
         "weight": 22.0
       },
       {
         "name": "breadth",
-        "score": 31.2,
+        "score": 47.9,
         "weight": 20.0
       },
       {
         "name": "volume",
-        "score": 0.0,
+        "score": 0.8,
         "weight": 13.0
       },
       {
         "name": "profit_effect",
-        "score": 10.3,
+        "score": 37.0,
         "weight": 20.0
       },
       {
         "name": "leverage",
-        "score": 58.9,
+        "score": 55.1,
         "weight": 10.0
       },
       {
         "name": "fund_flow",
-        "score": 47.0,
+        "score": 42.1,
         "weight": 15.0
       }
     ],
@@ -41,26 +41,15 @@
   "risk_score": 4.7,
   "signals": [
     {
-      "id": "ma_mixed",
-      "type": "neutral",
-      "title": "均线交织，趋势不明",
-      "evidence": "MA5=4000、MA10=4007、MA20=4003、MA60=4128，收盘 4004",
-      "lesson": "均线相互缠绕说明各周期成本趋于一致，市场处于无趋势的震荡状态。这是趋势跟踪策略最容易反复止损亏钱的阶段——信号频繁出现又频繁失效。应对方式有二：降低仓位等待方向明朗，或改用区间思路（高抛低吸）并严格控制单次风险敞口。识别震荡市本身，就是一种能力。",
+      "id": "ma_bear",
+      "type": "bear",
+      "title": "均线空头排列",
+      "evidence": "MA5=3993、MA10=3999、MA20=4003、MA60=4120，收盘 3993",
+      "lesson": "均线自上而下排列且价格位于最下方，意味着各周期买入者普遍被套，每一次反弹都会遇到解套盘的抛压，趋势具有自我延续性。空头排列中抢反弹的难度显著高于上升趋势中回调买入——因为你面对的不是暂时的获利回吐，而是持续的解套供给。空头排列的终结信号通常是：指数不再创新低、成交量萎缩、随后放量收复短期均线。",
       "knowledge": [
+        "tech-moving-average",
         "tech-trend",
-        "tech-limits",
-        "allocation-position-sizing"
-      ]
-    },
-    {
-      "id": "vol_dry",
-      "type": "neutral",
-      "title": "缩量整理",
-      "evidence": "量比仅 0.45，指数 +0.13%，交投清淡",
-      "lesson": "地量往往出现在两种场景：一是趋势中场的休整（健康），二是趋势末端的枯竭（变盘前兆）。单看成交量无法区分，需结合位置判断——上涨途中的缩量回调是正常洗盘；高位横盘缩量则意味着承接力量不足，方向选择临近。此时不宜重仓押注方向，等待放量突破更稳妥。",
-      "knowledge": [
-        "tech-volume-price",
-        "allocation-position-sizing"
+        "risk-drawdown"
       ]
     }
   ],
@@ -205,103 +194,103 @@
       "scope": "单日流向噪音大，连续多日才有意义"
     }
   },
-  "trade_date": "2026-12-16",
-  "generated_at": "2026-12-16T12:53:07+08:00",
+  "trade_date": "2026-12-17",
+  "generated_at": "2026-12-18T00:53:10+08:00",
   "benchmark": "沪深300",
   "market_snapshot": {
-    "last_close": 4003.67,
-    "pct": 0.13,
-    "amount_yi": 9032.2,
+    "last_close": 3992.54,
+    "pct": -0.17,
+    "amount_yi": 13514.2,
     "breadth": {
-      "up": 2091,
-      "down": 3029,
-      "flat": 174,
-      "total": 5294,
-      "up_ratio": 39.5,
-      "up_down_ratio": 0.69
+      "up": 2585,
+      "down": 2479,
+      "flat": 231,
+      "total": 5295,
+      "up_ratio": 48.82,
+      "up_down_ratio": 1.043
     },
-    "limit_up_count": 28,
-    "limit_down_count": 27,
-    "max_streak": 3,
-    "main_flow_yi": -23.8,
-    "margin_balance_yi": 22012.6,
-    "margin_change_5d_pct": 0.268,
-    "margin_net_buy_yi": -0.6,
-    "margin_ratio": 2.485101,
-    "rsi14": 46.15,
-    "volatility20": 18.37,
-    "volume_ratio": 0.446,
+    "limit_up_count": 48,
+    "limit_down_count": 26,
+    "max_streak": 4,
+    "main_flow_yi": -63.5,
+    "margin_balance_yi": 22006.2,
+    "margin_change_5d_pct": 0.153,
+    "margin_net_buy_yi": -6.5,
+    "margin_ratio": 2.487711,
+    "rsi14": 44.48,
+    "volatility20": 18.35,
+    "volume_ratio": 0.808,
     "ma": {
-      "ma5": 3999.9899999999934,
-      "ma10": 4006.947,
-      "ma20": 4003.275999999998,
-      "ma60": 4127.891666666671
+      "ma5": 3993.4139999999934,
+      "ma10": 3999.361,
+      "ma20": 4003.237499999998,
+      "ma60": 4119.62166666667
     },
-    "ma_alignment": "mixed",
+    "ma_alignment": "bear",
     "macd": {
-      "dif": -19.944,
-      "dea": -24.64,
-      "hist": 9.393,
+      "dif": -20.136,
+      "dea": -23.847,
+      "hist": 7.422,
       "cross": null
     },
-    "price_percentile_250": 6.0,
-    "ret20": 0.5,
-    "ret60": -10.03,
+    "price_percentile_250": 4.8,
+    "ret20": 0.19,
+    "ret60": -10.89,
     "max_drawdown_250": 22.95
   },
   "context": {
-    "trade_date": "2026-12-16",
-    "generated_at": "2026-12-16T12:53:07+08:00",
+    "trade_date": "2026-12-17",
+    "generated_at": "2026-12-18T00:53:10+08:00",
     "errors": [],
-    "last_date": "2026-12-16",
-    "last_close": 4003.67,
-    "bars": 251,
-    "ma5": 3999.9899999999934,
-    "ma10": 4006.947,
-    "ma20": 4003.275999999998,
-    "ma60": 4127.891666666671,
-    "ma120": 4402.8935000000065,
-    "ma250": 4565.485280000006,
-    "ma_alignment": "mixed",
+    "last_date": "2026-12-17",
+    "last_close": 3992.54,
+    "bars": 250,
+    "ma5": 3993.4139999999934,
+    "ma10": 3999.361,
+    "ma20": 4003.237499999998,
+    "ma60": 4119.62166666667,
+    "ma120": 4394.902250000005,
+    "ma250": 4563.083400000006,
+    "ma_alignment": "bear",
     "macd": {
-      "dif": -19.944,
-      "dea": -24.64,
-      "hist": 9.393,
+      "dif": -20.136,
+      "dea": -23.847,
+      "hist": 7.422,
       "cross": null
     },
-    "rsi14": 46.15,
-    "atr14": 57.35,
-    "volatility20": 18.37,
-    "volume_ratio": 0.446,
-    "consecutive": 1,
-    "price_percentile_250": 6.0,
+    "rsi14": 44.48,
+    "atr14": 55.25,
+    "volatility20": 18.35,
+    "volume_ratio": 0.808,
+    "consecutive": -1,
+    "price_percentile_250": 4.8,
     "amount_percentile_250": null,
-    "volume_percentile_250": 0.0,
-    "ret5": 0.2,
-    "ret20": 0.5,
-    "ret60": -10.03,
-    "ret250": -11.94,
+    "volume_percentile_250": 0.8,
+    "ret5": -0.61,
+    "ret20": 0.19,
+    "ret60": -10.89,
+    "ret250": null,
     "max_drawdown_250": 22.95,
     "benchmark": "沪深300",
-    "pct": 0.13,
+    "pct": -0.17,
     "breadth": {
-      "up": 2091,
-      "down": 3029,
-      "flat": 174,
-      "total": 5294,
-      "up_ratio": 39.5,
-      "up_down_ratio": 0.69
+      "up": 2585,
+      "down": 2479,
+      "flat": 231,
+      "total": 5295,
+      "up_ratio": 48.82,
+      "up_down_ratio": 1.043
     },
-    "amount_total": 903223532711.2517,
-    "amount_yi": 9032.2,
-    "limit_up_count": 28,
-    "max_streak": 3,
-    "limit_down_count": 27,
-    "main_flow_yi": -23.8,
-    "margin_change_5d_pct": 0.268,
-    "margin_balance_yi": 22012.6,
-    "margin_net_buy_yi": -0.6,
-    "margin_ratio": 2.485101
+    "amount_total": 1351417359391.231,
+    "amount_yi": 13514.2,
+    "limit_up_count": 48,
+    "max_streak": 4,
+    "limit_down_count": 26,
+    "main_flow_yi": -63.5,
+    "margin_change_5d_pct": 0.153,
+    "margin_balance_yi": 22006.2,
+    "margin_net_buy_yi": -6.5,
+    "margin_ratio": 2.487711
   },
   "data_errors": [],
   "engine": "rules"
