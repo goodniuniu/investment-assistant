@@ -1,75 +1,96 @@
 {
   "sentiment": {
-    "score": 40.1,
+    "score": 28.7,
     "components": [
       {
         "name": "momentum",
-        "score": 50.8,
+        "score": 53.8,
         "weight": 22.0
       },
       {
         "name": "breadth",
-        "score": 47.9,
+        "score": 14.9,
         "weight": 20.0
       },
       {
         "name": "volume",
-        "score": 0.8,
+        "score": 2.0,
         "weight": 13.0
       },
       {
         "name": "profit_effect",
-        "score": 37.0,
+        "score": 39.7,
         "weight": 20.0
       },
       {
         "name": "leverage",
-        "score": 55.1,
+        "score": 47.0,
         "weight": 10.0
       },
       {
         "name": "fund_flow",
-        "score": 42.1,
+        "score": 6.5,
         "weight": 15.0
       }
     ],
     "coverage": 100.0
   },
-  "sentiment_label": "偏冷",
-  "sentiment_desc": "情绪低迷，观望氛围较浓",
+  "sentiment_label": "低迷",
+  "sentiment_desc": "市场悲观，抛压主导，但也意味着定价开始有吸引力",
   "risk_level": "low",
-  "risk_score": 4.7,
+  "risk_score": 8.5,
   "signals": [
     {
       "id": "ma_bear",
       "type": "bear",
       "title": "均线空头排列",
-      "evidence": "MA5=3993、MA10=3999、MA20=4003、MA60=4120，收盘 3993",
+      "evidence": "MA5=3994、MA10=3998、MA20=4005、MA60=4112，收盘 3991",
       "lesson": "均线自上而下排列且价格位于最下方，意味着各周期买入者普遍被套，每一次反弹都会遇到解套盘的抛压，趋势具有自我延续性。空头排列中抢反弹的难度显著高于上升趋势中回调买入——因为你面对的不是暂时的获利回吐，而是持续的解套供给。空头排列的终结信号通常是：指数不再创新低、成交量萎缩、随后放量收复短期均线。",
       "knowledge": [
         "tech-moving-average",
         "tech-trend",
         "risk-drawdown"
       ]
+    },
+    {
+      "id": "fund_outflow",
+      "type": "bear",
+      "title": "主力资金大幅净流出",
+      "evidence": "主力资金净流出 348 亿元",
+      "lesson": "资金流数据由逐笔成交按单子大小分类统计而来，它反映的是**大单的方向**，机构真实意图无法直接观测——大单可以通过拆单隐藏，也可以通过对倒制造假象。因此资金流是参考而非结论。持续净流出结合价格下跌，才是较为可靠的弱势信号；若资金流出而价格不跌，则说明承接力量强，反而值得关注。",
+      "knowledge": [
+        "sentiment-fund-flow",
+        "tech-volume-price"
+      ]
     }
   ],
   "psychology": [
     {
-      "bias": "behavior-anchoring",
-      "level": "low",
-      "text": "市场缺乏明确方向时，最容易被「成本价」锚定：涨到成本就想卖，跌破成本就死扛。成本价是你个人的历史数字，市场对此一无所知。请用「当前价格 vs 当前价值」替代「当前价格 vs 我的成本」来思考。"
+      "bias": "behavior-loss-aversion",
+      "level": "high",
+      "text": "亏损带来的痛苦约为同等盈利快感的两倍，这在低迷期会被放大到让人无法理性思考。若你已经不敢打开账户，请先把「要不要卖」这个问题推迟 24 小时，并把决策标准写成文字：卖出理由应该是**逻辑变了**，而不是**价格跌了**。"
+    },
+    {
+      "bias": "behavior-recency",
+      "level": "medium",
+      "text": "连续下跌后，大脑会默认这种状态将永远持续。请主动回看历史：每一次市场冰点之后都出现了修复，区别只在于耗时。把当前情绪温度与一年前的读数做对比，用数据校正直觉。"
     }
   ],
   "discipline": [
     {
       "title": "核对仓位与风险预算",
-      "detail": "当前波动率 18.4%。若波动率较你建仓时明显抬升，同等仓位承担的风险已经变大，应考虑减仓至风险敞口与当初一致，而不是维持名义仓位不变。",
+      "detail": "当前波动率 18.1%。若波动率较你建仓时明显抬升，同等仓位承担的风险已经变大，应考虑减仓至风险敞口与当初一致，而不是维持名义仓位不变。",
       "knowledge": "risk-position-risk"
     },
     {
       "title": "检查是否因恐慌而低配",
       "detail": "低风险环境里常见的错误是长期空仓等待「更好的价格」。请确认当前仓位与你的长期配置目标一致，而非由近期情绪决定。",
       "knowledge": "allocation-asset-allocation"
+    },
+    {
+      "title": "采用分批而非一次性决策",
+      "detail": "低迷期不应重仓押注「这就是底」。分批建仓的价值不在于提高收益，而在于让你在判断错误时仍有余地和心态继续执行计划。",
+      "knowledge": "allocation-position-sizing"
     },
     {
       "title": "记录本次决策",
@@ -194,103 +215,103 @@
       "scope": "单日流向噪音大，连续多日才有意义"
     }
   },
-  "trade_date": "2026-12-17",
-  "generated_at": "2026-12-18T00:53:10+08:00",
+  "trade_date": "2026-12-18",
+  "generated_at": "2026-12-19T00:27:59+08:00",
   "benchmark": "沪深300",
   "market_snapshot": {
-    "last_close": 3992.54,
-    "pct": -0.17,
-    "amount_yi": 13514.2,
+    "last_close": 3990.7,
+    "pct": 0.1,
+    "amount_yi": 13466.4,
     "breadth": {
-      "up": 2585,
-      "down": 2479,
-      "flat": 231,
+      "up": 1607,
+      "down": 3459,
+      "flat": 229,
       "total": 5295,
-      "up_ratio": 48.82,
-      "up_down_ratio": 1.043
+      "up_ratio": 30.35,
+      "up_down_ratio": 0.465
     },
-    "limit_up_count": 48,
-    "limit_down_count": 26,
-    "max_streak": 4,
-    "main_flow_yi": -63.5,
-    "margin_balance_yi": 22006.2,
-    "margin_change_5d_pct": 0.153,
-    "margin_net_buy_yi": -6.5,
-    "margin_ratio": 2.487711,
-    "rsi14": 44.48,
-    "volatility20": 18.35,
-    "volume_ratio": 0.808,
+    "limit_up_count": 50,
+    "limit_down_count": 27,
+    "max_streak": 3,
+    "main_flow_yi": -347.8,
+    "margin_balance_yi": 22039.8,
+    "margin_change_5d_pct": -0.091,
+    "margin_net_buy_yi": 33.7,
+    "margin_ratio": 2.493296,
+    "rsi14": 44.21,
+    "volatility20": 18.12,
+    "volume_ratio": 0.832,
     "ma": {
-      "ma5": 3993.4139999999934,
-      "ma10": 3999.361,
-      "ma20": 4003.237499999998,
-      "ma60": 4119.62166666667
+      "ma5": 3993.6039999999934,
+      "ma10": 3997.852,
+      "ma20": 4005.043999999997,
+      "ma60": 4111.797333333337
     },
     "ma_alignment": "bear",
     "macd": {
-      "dif": -20.136,
-      "dea": -23.847,
-      "hist": 7.422,
+      "dif": -19.675,
+      "dea": -23.013,
+      "hist": 6.676,
       "cross": null
     },
-    "price_percentile_250": 4.8,
-    "ret20": 0.19,
-    "ret60": -10.89,
+    "price_percentile_250": 4.4,
+    "ret20": 0.91,
+    "ret60": -10.53,
     "max_drawdown_250": 22.95
   },
   "context": {
-    "trade_date": "2026-12-17",
-    "generated_at": "2026-12-18T00:53:10+08:00",
+    "trade_date": "2026-12-18",
+    "generated_at": "2026-12-19T00:27:59+08:00",
     "errors": [],
-    "last_date": "2026-12-17",
-    "last_close": 3992.54,
+    "last_date": "2026-12-18",
+    "last_close": 3990.7,
     "bars": 250,
-    "ma5": 3993.4139999999934,
-    "ma10": 3999.361,
-    "ma20": 4003.237499999998,
-    "ma60": 4119.62166666667,
-    "ma120": 4394.902250000005,
-    "ma250": 4563.083400000006,
+    "ma5": 3993.6039999999934,
+    "ma10": 3997.852,
+    "ma20": 4005.043999999997,
+    "ma60": 4111.797333333337,
+    "ma120": 4386.323916666673,
+    "ma250": 4560.559200000007,
     "ma_alignment": "bear",
     "macd": {
-      "dif": -20.136,
-      "dea": -23.847,
-      "hist": 7.422,
+      "dif": -19.675,
+      "dea": -23.013,
+      "hist": 6.676,
       "cross": null
     },
-    "rsi14": 44.48,
-    "atr14": 55.25,
-    "volatility20": 18.35,
-    "volume_ratio": 0.808,
-    "consecutive": -1,
-    "price_percentile_250": 4.8,
-    "amount_percentile_250": null,
+    "rsi14": 44.21,
+    "atr14": 54.44,
+    "volatility20": 18.12,
+    "volume_ratio": 0.832,
+    "consecutive": -2,
+    "price_percentile_250": 4.4,
+    "amount_percentile_250": 2.0,
     "volume_percentile_250": 0.8,
-    "ret5": -0.61,
-    "ret20": 0.19,
-    "ret60": -10.89,
+    "ret5": 0.02,
+    "ret20": 0.91,
+    "ret60": -10.53,
     "ret250": null,
     "max_drawdown_250": 22.95,
     "benchmark": "沪深300",
-    "pct": -0.17,
+    "pct": 0.1,
     "breadth": {
-      "up": 2585,
-      "down": 2479,
-      "flat": 231,
+      "up": 1607,
+      "down": 3459,
+      "flat": 229,
       "total": 5295,
-      "up_ratio": 48.82,
-      "up_down_ratio": 1.043
+      "up_ratio": 30.35,
+      "up_down_ratio": 0.465
     },
-    "amount_total": 1351417359391.231,
-    "amount_yi": 13514.2,
-    "limit_up_count": 48,
-    "max_streak": 4,
-    "limit_down_count": 26,
-    "main_flow_yi": -63.5,
-    "margin_change_5d_pct": 0.153,
-    "margin_balance_yi": 22006.2,
-    "margin_net_buy_yi": -6.5,
-    "margin_ratio": 2.487711
+    "amount_total": 1346643477186.9565,
+    "amount_yi": 13466.4,
+    "limit_up_count": 50,
+    "max_streak": 3,
+    "limit_down_count": 27,
+    "main_flow_yi": -347.8,
+    "margin_change_5d_pct": -0.091,
+    "margin_balance_yi": 22039.8,
+    "margin_net_buy_yi": 33.7,
+    "margin_ratio": 2.493296
   },
   "data_errors": [],
   "engine": "rules"
