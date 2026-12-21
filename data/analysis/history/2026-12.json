@@ -261,6 +261,32 @@
         }
       ],
       "ai_headline": null
+    },
+    {
+      "date": "2026-12-21",
+      "benchmark": "沪深300",
+      "sentiment": 65.9,
+      "sentiment_label": "温和偏暖",
+      "risk_level": "low",
+      "risk_score": 4.4,
+      "signals": [
+        {
+          "id": "ma_bear",
+          "type": "bear",
+          "title": "均线空头排列"
+        },
+        {
+          "id": "breadth_hot",
+          "type": "bull",
+          "title": "普涨格局"
+        },
+        {
+          "id": "limit_up_hot",
+          "type": "bear",
+          "title": "涨停家数过热"
+        }
+      ],
+      "ai_headline": null
     }
   ]
 }
