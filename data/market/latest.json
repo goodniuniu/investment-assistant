@@ -1,357 +1,360 @@
 {
-  "generated_at": "2026-12-29T05:02:51+08:00",
-  "trade_date": "2026-12-28",
+  "generated_at": "2026-12-30T02:16:12+08:00",
+  "trade_date": "2026-12-29",
   "indexes": [
     {
       "code": "000001",
       "name": "上证指数",
-      "price": 3553.67,
-      "pct": -0.11,
-      "change": -4.07,
-      "volume": 380010475.0,
-      "amount": 520528463380.2,
-      "up": 881.0,
-      "down": 1381.0,
-      "flat": 93.0
+      "price": 3562.5,
+      "pct": 0.25,
+      "change": 8.83,
+      "volume": 400978698.0,
+      "amount": 528167810588.3,
+      "up": 1414.0,
+      "down": 867.0,
+      "flat": 73.0
     },
     {
       "code": "399001",
       "name": "深证成指",
-      "price": 10274.88,
-      "pct": -0.34,
-      "change": -35.17,
-      "volume": 456099394.0,
-      "amount": 614082722575.5422,
-      "up": 1043.0,
-      "down": 1804.0,
-      "flat": 90.0
+      "price": 10317.81,
+      "pct": 0.42,
+      "change": 42.93,
+      "volume": 483071637.0,
+      "amount": 636392319254.3942,
+      "up": 1931.0,
+      "down": 929.0,
+      "flat": 79.0
     },
     {
       "code": "399006",
       "name": "创业板指",
-      "price": 2194.4,
+      "price": 2199.48,
       "pct": 0.23,
-      "change": 5.07,
-      "volume": 134261162.0,
-      "amount": 278026931353.66,
-      "up": 479.0,
-      "down": 903.0,
-      "flat": 30.0
+      "change": 5.08,
+      "volume": 140296083.0,
+      "amount": 284854484015.42,
+      "up": 1053.0,
+      "down": 343.0,
+      "flat": 17.0
     },
     {
       "code": "000688",
       "name": "科创50",
-      "price": 1212.07,
-      "pct": -1.83,
-      "change": -22.55,
-      "volume": 8145159.0,
-      "amount": 61125312689.1,
-      "up": 11.0,
-      "down": 37.0,
-      "flat": 2.0
+      "price": 1216.62,
+      "pct": 0.38,
+      "change": 4.55,
+      "volume": 8433088.0,
+      "amount": 65103736948.0,
+      "up": 22.0,
+      "down": 28.0,
+      "flat": 0.0
     },
     {
       "code": "000300",
       "name": "沪深300",
-      "price": 3899.96,
-      "pct": -0.07,
-      "change": -2.88,
-      "volume": 140972791.0,
-      "amount": 308338439053.9,
-      "up": 152.0,
-      "down": 136.0,
-      "flat": 12.0
+      "price": 3912.01,
+      "pct": 0.31,
+      "change": 12.05,
+      "volume": 150183287.0,
+      "amount": 323517023922.4,
+      "up": 144.0,
+      "down": 147.0,
+      "flat": 9.0
     },
     {
       "code": "399905",
       "name": "中证 500",
-      "price": 6311.96,
-      "pct": -0.09,
-      "change": -5.81,
-      "volume": 126123262.0,
-      "amount": 203000025128.3,
-      "up": 267.0,
-      "down": 220.0,
-      "flat": 13.0
+      "price": 6316.01,
+      "pct": 0.06,
+      "change": 4.05,
+      "volume": 118110547.0,
+      "amount": 193422316415.7,
+      "up": 220.0,
+      "down": 270.0,
+      "flat": 10.0
     },
     {
       "code": "399852",
       "name": "中证1000",
-      "price": 5897.71,
-      "pct": -0.55,
-      "change": -32.77,
-      "volume": 169321029.0,
-      "amount": 238265378793.6,
-      "up": 355.0,
-      "down": 612.0,
-      "flat": 33.0
+      "price": 5933.72,
+      "pct": 0.61,
+      "change": 36.01,
+      "volume": 180426990.0,
+      "amount": 244646548971.6,
+      "up": 563.0,
+      "down": 410.0,
+      "flat": 27.0
     },
     {
       "code": "000016",
       "name": "上证50",
-      "price": 2748.94,
-      "pct": -0.1,
-      "change": -2.76,
-      "volume": 30020157.0,
-      "amount": 88163368548.0,
-      "up": 27.0,
-      "down": 23.0,
-      "flat": 0.0
+      "price": 2756.52,
+      "pct": 0.28,
+      "change": 7.58,
+      "volume": 31183224.0,
+      "amount": 90971604078.8,
+      "up": 26.0,
+      "down": 21.0,
+      "flat": 3.0
     }
   ],
   "breadth": {
-    "up": 1924,
-    "down": 3185,
-    "flat": 183,
-    "total": 5292,
-    "up_ratio": 36.36,
-    "up_down_ratio": 0.604
+    "up": 3345,
+    "down": 1796,
+    "flat": 152,
+    "total": 5293,
+    "up_ratio": 63.2,
+    "up_down_ratio": 1.862
   },
-  "amount_total": 1134611185955.7422,
+  "amount_total": 1164560129842.694,
   "limit_up": {
-    "count": 44,
-    "max_streak": 3,
+    "count": 60,
+    "max_streak": 4,
     "industries": [
+      {
+        "name": "汽车零部",
+        "count": 7
+      },
+      {
+        "name": "软件开发",
+        "count": 7
+      },
+      {
+        "name": "计算机设",
+        "count": 5
+      },
       {
         "name": "通用设备",
         "count": 4
       },
       {
-        "name": "专用设备",
+        "name": "IT服务Ⅱ",
         "count": 4
-      },
-      {
-        "name": "电池",
-        "count": 3
       },
       {
         "name": "通信设备",
         "count": 3
       },
       {
-        "name": "塑料",
-        "count": 2
+        "name": "专用设备",
+        "count": 3
       },
       {
-        "name": "消费电子",
-        "count": 2
-      },
-      {
-        "name": "电力",
-        "count": 2
-      },
-      {
-        "name": "IT服务Ⅱ",
+        "name": "房地产开",
         "count": 2
       }
     ],
     "list": [
       {
-        "code": "002212",
-        "name": "天融信",
-        "streak": 3,
-        "industry": "软件开发"
-      },
-      {
-        "code": "600135",
-        "name": "乐凯胶片",
+        "code": "002912",
+        "name": "中新赛克",
         "streak": 1,
-        "industry": "塑料"
+        "industry": "计算机设"
       },
       {
-        "code": "600120",
-        "name": "浙江东方",
+        "code": "605255",
+        "name": "天普股份",
+        "streak": 1,
+        "industry": "汽车零部"
+      },
+      {
+        "code": "003016",
+        "name": "欣贺股份",
         "streak": 2,
-        "industry": "多元金融"
+        "industry": "服装家纺"
       },
       {
-        "code": "000837",
-        "name": "秦川机床",
+        "code": "002593",
+        "name": "日上集团",
         "streak": 1,
-        "industry": "通用设备"
+        "industry": "汽车零部"
       },
       {
-        "code": "600665",
-        "name": "天地源",
+        "code": "002583",
+        "name": "海能达",
         "streak": 1,
-        "industry": "房地产开"
+        "industry": "通信设备"
       },
       {
-        "code": "605566",
-        "name": "福莱蒽特",
+        "code": "000721",
+        "name": "西安饮食",
         "streak": 1,
-        "industry": "化学制品"
-      },
-      {
-        "code": "600241",
-        "name": "时代万恒",
-        "streak": 1,
-        "industry": "电池"
-      },
-      {
-        "code": "002520",
-        "name": "日发精机",
-        "streak": 1,
-        "industry": "通用设备"
-      },
-      {
-        "code": "000695",
-        "name": "滨海能源",
-        "streak": 1,
-        "industry": "电池"
-      },
-      {
-        "code": "603595",
-        "name": "东尼电子",
-        "streak": 1,
-        "industry": "消费电子"
-      },
-      {
-        "code": "002645",
-        "name": "华宏科技",
-        "streak": 2,
-        "industry": "环境治理"
-      },
-      {
-        "code": "000908",
-        "name": "石药景峰",
-        "streak": 1,
-        "industry": "化学制药"
-      },
-      {
-        "code": "603026",
-        "name": "石大胜华",
-        "streak": 1,
-        "industry": "电池"
-      },
-      {
-        "code": "000890",
-        "name": "法尔胜",
-        "streak": 1,
-        "industry": "环保设备"
-      },
-      {
-        "code": "002045",
-        "name": "国光电器",
-        "streak": 1,
-        "industry": "消费电子"
-      },
-      {
-        "code": "301053",
-        "name": "远信工业",
-        "streak": 1,
-        "industry": "专用设备"
-      },
-      {
-        "code": "002522",
-        "name": "浙江众成",
-        "streak": 1,
-        "industry": "塑料"
+        "industry": "酒店餐饮"
       },
       {
         "code": "603169",
         "name": "兰石重装",
-        "streak": 1,
-        "industry": "专用设备"
-      },
-      {
-        "code": "605006",
-        "name": "山东玻纤",
-        "streak": 1,
-        "industry": "玻璃玻纤"
-      },
-      {
-        "code": "605011",
-        "name": "杭州热电",
-        "streak": 1,
-        "industry": "电力"
-      },
-      {
-        "code": "600868",
-        "name": "梅雁吉祥",
         "streak": 2,
-        "industry": "电力"
-      },
-      {
-        "code": "001332",
-        "name": "锡装股份",
-        "streak": 1,
         "industry": "专用设备"
       },
       {
-        "code": "002255",
-        "name": "海陆重工",
+        "code": "603052",
+        "name": "可川科技",
         "streak": 1,
-        "industry": "其他电源"
+        "industry": "消费电子"
       },
       {
-        "code": "600371",
-        "name": "万向德农",
+        "code": "002819",
+        "name": "东方中科",
         "streak": 1,
-        "industry": "种植业"
+        "industry": "通用设备"
       },
       {
-        "code": "003036",
-        "name": "泰坦股份",
+        "code": "002439",
+        "name": "启明星辰",
         "streak": 1,
-        "industry": "专用设备"
+        "industry": "软件开发"
       },
       {
-        "code": "002579",
-        "name": "中京电子",
+        "code": "000032",
+        "name": "深桑达Ａ",
         "streak": 1,
-        "industry": "元件"
+        "industry": "专业工程"
       },
       {
-        "code": "600234",
-        "name": "科新发展",
+        "code": "300996",
+        "name": "普联软件",
         "streak": 1,
-        "industry": "装修装饰"
+        "industry": "软件开发"
       },
       {
-        "code": "603261",
-        "name": "立航科技",
+        "code": "002829",
+        "name": "星网宇达",
         "streak": 1,
-        "industry": "航空装备"
+        "industry": "航天装备"
       },
       {
-        "code": "000555",
-        "name": "神州信息",
+        "code": "002935",
+        "name": "天奥电子",
+        "streak": 1,
+        "industry": "军工电子"
+      },
+      {
+        "code": "002212",
+        "name": "天融信",
+        "streak": 4,
+        "industry": "软件开发"
+      },
+      {
+        "code": "003029",
+        "name": "吉大正元",
+        "streak": 1,
+        "industry": "软件开发"
+      },
+      {
+        "code": "688561",
+        "name": "奇安信-U",
+        "streak": 1,
+        "industry": "软件开发"
+      },
+      {
+        "code": "300779",
+        "name": "惠城环保",
+        "streak": 1,
+        "industry": "环境治理"
+      },
+      {
+        "code": "002708",
+        "name": "光洋股份",
+        "streak": 1,
+        "industry": "汽车零部"
+      },
+      {
+        "code": "603370",
+        "name": "华新精科",
+        "streak": 1,
+        "industry": "电机Ⅱ"
+      },
+      {
+        "code": "002520",
+        "name": "日发精机",
+        "streak": 2,
+        "industry": "通用设备"
+      },
+      {
+        "code": "002048",
+        "name": "宁波华翔",
+        "streak": 1,
+        "industry": "汽车零部"
+      },
+      {
+        "code": "601858",
+        "name": "中国科传",
+        "streak": 1,
+        "industry": "出版"
+      },
+      {
+        "code": "002491",
+        "name": "通鼎互联",
+        "streak": 2,
+        "industry": "通信设备"
+      },
+      {
+        "code": "002396",
+        "name": "星网锐捷",
+        "streak": 1,
+        "industry": "通信设备"
+      },
+      {
+        "code": "600665",
+        "name": "天地源",
+        "streak": 2,
+        "industry": "房地产开"
+      },
+      {
+        "code": "600706",
+        "name": "曲江文旅",
+        "streak": 1,
+        "industry": "旅游及景"
+      },
+      {
+        "code": "002197",
+        "name": "证通电子",
         "streak": 1,
         "industry": "IT服务Ⅱ"
       },
       {
-        "code": "603256",
-        "name": "宏和科技",
+        "code": "603926",
+        "name": "铁流股份",
         "streak": 1,
-        "industry": "电子化学"
+        "industry": "汽车零部"
+      },
+      {
+        "code": "002553",
+        "name": "南方精工",
+        "streak": 1,
+        "industry": "汽车零部"
       }
     ]
   },
-  "limit_down": {
-    "count": 60,
-    "count_10": 60,
-    "count_20": 0
-  },
+  "limit_down": null,
   "fund_flow": [
     {
-      "date": "2026-12-28",
-      "main": -13792971776.0,
-      "small": 15338360832.0,
-      "mid": -1545392128.0,
-      "big": -10157666304.0,
-      "huge": -3635305472.0
+      "date": "2026-12-29",
+      "main": 8273848832.0,
+      "small": 1268502528.0,
+      "mid": -9542356992.0,
+      "big": 96649216.0,
+      "huge": 8177199616.0
     }
   ],
   "margin": {
     "latest": {
-      "date": "2026-12-25",
-      "financing_balance": 2164517360878.0,
-      "financing_net_buy": -20035398216.0,
-      "float_cap": 86367958001863.47,
-      "balance_ratio": 2.506158
+      "date": "2026-12-28",
+      "financing_balance": 2160006812639.0,
+      "financing_net_buy": -4510548239.0,
+      "float_cap": 86281763239324.61,
+      "balance_ratio": 2.503434
     },
     "series": [
+      {
+        "date": "2026-12-28",
+        "financing_balance": 2160006812639.0,
+        "financing_net_buy": -4510548239.0,
+        "float_cap": 86281763239324.61,
+        "balance_ratio": 2.503434
+      },
       {
         "date": "2026-12-25",
         "financing_balance": 2164517360878.0,
@@ -414,476 +417,15 @@
         "financing_net_buy": -59133050.0,
         "float_cap": 88578443024789.89,
         "balance_ratio": 2.485101
-      },
-      {
-        "date": "2026-12-14",
-        "financing_balance": 2201322988732.0,
-        "financing_net_buy": 4346964281.0,
-        "float_cap": 88652793003818.62,
-        "balance_ratio": 2.483084
       }
     ]
   },
   "sectors": {
-    "industry": [
-      {
-        "code": "BK1592",
-        "name": "通信线缆及配套",
-        "pct": 5.13,
-        "main_flow": 1772914752.0,
-        "up": 12.0,
-        "down": 2.0,
-        "leader": "通鼎互联",
-        "leader_pct": 10.01,
-        "leader_code": "002491"
-      },
-      {
-        "code": "BK1518",
-        "name": "种子",
-        "pct": 3.08,
-        "main_flow": 164135556.0,
-        "up": 10.0,
-        "down": 0.0,
-        "leader": "万向德农",
-        "leader_pct": 9.98,
-        "leader_code": "600371"
-      },
-      {
-        "code": "BK1462",
-        "name": "玻纤制造",
-        "pct": 3.04,
-        "main_flow": 373201536.0,
-        "up": 8.0,
-        "down": 0.0,
-        "leader": "山东玻纤",
-        "leader_pct": 10.05,
-        "leader_code": "605006"
-      },
-      {
-        "code": "BK1401",
-        "name": "纺织服装设备",
-        "pct": 2.58,
-        "main_flow": 100873248.0,
-        "up": 8.0,
-        "down": 6.0,
-        "leader": "泰坦股份",
-        "leader_pct": 9.99,
-        "leader_code": "003036"
-      },
-      {
-        "code": "BK1395",
-        "name": "机床工具",
-        "pct": 2.56,
-        "main_flow": 559256464.0,
-        "up": 17.0,
-        "down": 4.0,
-        "leader": "日发精机",
-        "leader_pct": 9.99,
-        "leader_code": "002520"
-      },
-      {
-        "code": "BK1487",
-        "name": "公路货运",
-        "pct": 2.42,
-        "main_flow": 20082418.0,
-        "up": 4.0,
-        "down": 0.0,
-        "leader": "原尚股份",
-        "leader_pct": 8.31,
-        "leader_code": "603813"
-      },
-      {
-        "code": "BK1515",
-        "name": "粮食种植",
-        "pct": 2.37,
-        "main_flow": -5601828.0,
-        "up": 2.0,
-        "down": 0.0,
-        "leader": "北大荒",
-        "leader_pct": 3.5,
-        "leader_code": "600598"
-      },
-      {
-        "code": "BK0546",
-        "name": "玻璃玻纤",
-        "pct": 2.16,
-        "main_flow": 334144224.0,
-        "up": 14.0,
-        "down": 0.0,
-        "leader": "山东玻纤",
-        "leader_pct": 10.05,
-        "leader_code": "605006"
-      },
-      {
-        "code": "BK1261",
-        "name": "种植业",
-        "pct": 1.85,
-        "main_flow": 157221800.0,
-        "up": 19.0,
-        "down": 2.0,
-        "leader": "万向德农",
-        "leader_pct": 9.98,
-        "leader_code": "600371"
-      },
-      {
-        "code": "BK1380",
-        "name": "水力发电",
-        "pct": 1.84,
-        "main_flow": 39764640.0,
-        "up": 10.0,
-        "down": 1.0,
-        "leader": "梅雁吉祥",
-        "leader_pct": 9.89,
-        "leader_code": "600868"
-      },
-      {
-        "code": "BK1587",
-        "name": "电信运营商",
-        "pct": 1.8,
-        "main_flow": 219950336.0,
-        "up": 3.0,
-        "down": 0.0,
-        "leader": "中国联通",
-        "leader_pct": 2.6,
-        "leader_code": "600050"
-      },
-      {
-        "code": "BK1481",
-        "name": "港口",
-        "pct": 1.6,
-        "main_flow": -33962144.0,
-        "up": 13.0,
-        "down": 3.0,
-        "leader": "北部湾港",
-        "leader_pct": 5.23,
-        "leader_code": "000582"
-      },
-      {
-        "code": "BK1626",
-        "name": "稀土",
-        "pct": 1.58,
-        "main_flow": 80603808.0,
-        "up": 3.0,
-        "down": 1.0,
-        "leader": "盛和资源",
-        "leader_pct": 4.41,
-        "leader_code": "600392"
-      },
-      {
-        "code": "BK1304",
-        "name": "锂电专用设备",
-        "pct": 1.51,
-        "main_flow": -34613274.0,
-        "up": 14.0,
-        "down": 5.0,
-        "leader": "曼恩斯特",
-        "leader_pct": 8.55,
-        "leader_code": "301325"
-      },
-      {
-        "code": "BK1465",
-        "name": "防水材料",
-        "pct": 1.45,
-        "main_flow": 799992.0,
-        "up": 1.0,
-        "down": 1.0,
-        "leader": "凯伦股份",
-        "leader_pct": 4.65,
-        "leader_code": "300715"
-      },
-      {
-        "code": "BK1470",
-        "name": "房屋建设Ⅲ",
-        "pct": 1.41,
-        "main_flow": 53417105.0,
-        "up": 5.0,
-        "down": 3.0,
-        "leader": "浙江建投",
-        "leader_pct": 2.78,
-        "leader_code": "002761"
-      },
-      {
-        "code": "BK1246",
-        "name": "房屋建设Ⅱ",
-        "pct": 1.41,
-        "main_flow": 53417105.0,
-        "up": 5.0,
-        "down": 3.0,
-        "leader": "浙江建投",
-        "leader_pct": 2.78,
-        "leader_code": "002761"
-      },
-      {
-        "code": "BK1384",
-        "name": "航空装备Ⅲ",
-        "pct": 1.4,
-        "main_flow": 100431616.0,
-        "up": 36.0,
-        "down": 14.0,
-        "leader": "立航科技",
-        "leader_pct": 10.0,
-        "leader_code": "603261"
-      },
-      {
-        "code": "BK1231",
-        "name": "航空装备Ⅱ",
-        "pct": 1.4,
-        "main_flow": 100431616.0,
-        "up": 36.0,
-        "down": 14.0,
-        "leader": "立航科技",
-        "leader_pct": 10.0,
-        "leader_code": "603261"
-      },
-      {
-        "code": "BK1302",
-        "name": "电池化学品",
-        "pct": 1.37,
-        "main_flow": 775050752.0,
-        "up": 31.0,
-        "down": 14.0,
-        "leader": "滨海能源",
-        "leader_pct": 10.02,
-        "leader_code": "000695"
-      }
-    ],
-    "concept": [
-      {
-        "code": "BK1630",
-        "name": "昨日首板",
-        "pct": 3.9,
-        "main_flow": -379018240.0,
-        "up": 15.0,
-        "down": 4.0,
-        "leader": "浙江东方",
-        "leader_pct": 10.06,
-        "leader_code": "600120"
-      },
-      {
-        "code": "BK1660",
-        "name": "光纤概念",
-        "pct": 1.93,
-        "main_flow": 2665530624.0,
-        "up": 66.0,
-        "down": 25.0,
-        "leader": "法尔胜",
-        "leader_pct": 9.88,
-        "leader_code": "000890"
-      },
-      {
-        "code": "BK1050",
-        "name": "昨日涨停_含一字",
-        "pct": 1.78,
-        "main_flow": -681459968.0,
-        "up": 18.0,
-        "down": 10.0,
-        "leader": "浙江东方",
-        "leader_pct": 10.06,
-        "leader_code": "600120"
-      },
-      {
-        "code": "BK1682",
-        "name": "2026一季报扭亏",
-        "pct": 1.7,
-        "main_flow": 253887248.0,
-        "up": 7.0,
-        "down": 4.0,
-        "leader": "石大胜华",
-        "leader_pct": 10.0,
-        "leader_code": "603026"
-      },
-      {
-        "code": "BK0815",
-        "name": "昨日涨停",
-        "pct": 1.54,
-        "main_flow": -542270720.0,
-        "up": 16.0,
-        "down": 9.0,
-        "leader": "浙江东方",
-        "leader_pct": 10.06,
-        "leader_code": "600120"
-      },
-      {
-        "code": "BK0480",
-        "name": "航天航空",
-        "pct": 1.5,
-        "main_flow": 433740944.0,
-        "up": 45.0,
-        "down": 20.0,
-        "leader": "日发精机",
-        "leader_pct": 9.99,
-        "leader_code": "002520"
-      },
-      {
-        "code": "BK0907",
-        "name": "转基因",
-        "pct": 1.47,
-        "main_flow": 118552939.0,
-        "up": 15.0,
-        "down": 5.0,
-        "leader": "万向德农",
-        "leader_pct": 9.98,
-        "leader_code": "600371"
-      },
-      {
-        "code": "BK1088",
-        "name": "F5G概念",
-        "pct": 1.29,
-        "main_flow": 836268112.0,
-        "up": 18.0,
-        "down": 8.0,
-        "leader": "长芯博创",
-        "leader_pct": 5.7,
-        "leader_code": "300548"
-      },
-      {
-        "code": "BK0975",
-        "name": "磁悬浮概念",
-        "pct": 1.21,
-        "main_flow": 932033344.0,
-        "up": 23.0,
-        "down": 13.0,
-        "leader": "永鼎股份",
-        "leader_pct": 10.01,
-        "leader_code": "600105"
-      },
-      {
-        "code": "BK0979",
-        "name": "低碳冶金",
-        "pct": 1.19,
-        "main_flow": 24819050.0,
-        "up": 6.0,
-        "down": 0.0,
-        "leader": "宝钢股份",
-        "leader_pct": 3.08,
-        "leader_code": "600019"
-      },
-      {
-        "code": "BK0949",
-        "name": "氦气概念",
-        "pct": 1.1,
-        "main_flow": 277072816.0,
-        "up": 15.0,
-        "down": 3.0,
-        "leader": "至纯科技",
-        "leader_pct": 6.96,
-        "leader_code": "603690"
-      },
-      {
-        "code": "BK1136",
-        "name": "光通信模块",
-        "pct": 1.06,
-        "main_flow": 2106475008.0,
-        "up": 87.0,
-        "down": 48.0,
-        "leader": "中京电子",
-        "leader_pct": 10.02,
-        "leader_code": "002579"
-      },
-      {
-        "code": "BK0601",
-        "name": "海工装备",
-        "pct": 0.96,
-        "main_flow": 973660672.0,
-        "up": 66.0,
-        "down": 29.0,
-        "leader": "秦川机床",
-        "leader_pct": 10.01,
-        "leader_code": "000837"
-      },
-      {
-        "code": "BK1086",
-        "name": "粮食概念",
-        "pct": 0.94,
-        "main_flow": 150090948.0,
-        "up": 22.0,
-        "down": 15.0,
-        "leader": "万向德农",
-        "leader_pct": 9.98,
-        "leader_code": "600371"
-      },
-      {
-        "code": "BK1686",
-        "name": "保险新进",
-        "pct": 0.92,
-        "main_flow": 1548818688.0,
-        "up": 70.0,
-        "down": 43.0,
-        "leader": "泰坦股份",
-        "leader_pct": 9.99,
-        "leader_code": "003036"
-      },
-      {
-        "code": "BK0983",
-        "name": "核污染防治",
-        "pct": 0.91,
-        "main_flow": 91975792.0,
-        "up": 20.0,
-        "down": 12.0,
-        "leader": "兰石重装",
-        "leader_pct": 9.98,
-        "leader_code": "603169"
-      },
-      {
-        "code": "BK0715",
-        "name": "航母概念",
-        "pct": 0.88,
-        "main_flow": 402154368.0,
-        "up": 21.0,
-        "down": 11.0,
-        "leader": "航发科技",
-        "leader_pct": 6.76,
-        "leader_code": "600391"
-      },
-      {
-        "code": "BK0685",
-        "name": "举牌",
-        "pct": 0.85,
-        "main_flow": -259045344.0,
-        "up": 13.0,
-        "down": 11.0,
-        "leader": "科新发展",
-        "leader_pct": 10.0,
-        "leader_code": "600234"
-      },
-      {
-        "code": "BK1163",
-        "name": "可控核聚变",
-        "pct": 0.8,
-        "main_flow": 1097824816.0,
-        "up": 61.0,
-        "down": 31.0,
-        "leader": "兰石重装",
-        "leader_pct": 9.98,
-        "leader_code": "603169"
-      },
-      {
-        "code": "BK0729",
-        "name": "船舶制造",
-        "pct": 0.8,
-        "main_flow": 408744112.0,
-        "up": 11.0,
-        "down": 6.0,
-        "leader": "大金重工",
-        "leader_pct": 10.02,
-        "leader_code": "002487"
-      }
-    ]
+    "industry": null,
+    "concept": null
   },
   "klines": {
     "1.000001": [
-      {
-        "date": "2026-07-06",
-        "open": 4059.19,
-        "close": 4041.24,
-        "high": 4060.07,
-        "low": 4005.41,
-        "volume": 590364903.0,
-        "amount": 1432112821099.2,
-        "amplitude": 1.35,
-        "pct": -0.06,
-        "turnover": 1.21
-      },
       {
         "date": "2026-07-07",
         "open": 4019.49,
@@ -2311,21 +1853,21 @@
         "amplitude": 0.49,
         "pct": -0.11,
         "turnover": 0.78
+      },
+      {
+        "date": "2026-12-29",
+        "open": 3554.26,
+        "close": 3562.5,
+        "high": 3568.85,
+        "low": 3547.26,
+        "volume": 400978698.0,
+        "amount": 528167810588.3,
+        "amplitude": 0.61,
+        "pct": 0.25,
+        "turnover": 0.82
       }
     ],
     "0.399006": [
-      {
-        "date": "2026-07-06",
-        "open": 4050.88,
-        "close": 3948.86,
-        "high": 4063.63,
-        "low": 3903.48,
-        "volume": 225436541.0,
-        "amount": 768975690038.98,
-        "amplitude": 3.98,
-        "pct": -1.77,
-        "turnover": 3.91
-      },
       {
         "date": "2026-07-07",
         "open": 3931.44,
@@ -2384,7 +1926,7 @@
         "amount": 696341242509.56,
         "amplitude": 4.28,
         "pct": -3.1,
-        "turnover": 3.93
+        "turnover": 3.92
       },
       {
         "date": "2026-07-14",
@@ -2420,7 +1962,7 @@
         "amount": 580714563458.11,
         "amplitude": 3.63,
         "pct": -2.95,
-        "turnover": 3.55
+        "turnover": 3.54
       },
       {
         "date": "2026-07-17",
@@ -2480,7 +2022,7 @@
         "amount": 518740893470.44,
         "amplitude": 2.34,
         "pct": 0.25,
-        "turnover": 3.24
+        "turnover": 3.23
       },
       {
         "date": "2026-07-24",
@@ -2504,7 +2046,7 @@
         "amount": 483109424932.15,
         "amplitude": 4.11,
         "pct": 3.16,
-        "turnover": 3.13
+        "turnover": 3.12
       },
       {
         "date": "2026-07-28",
@@ -2516,7 +2058,7 @@
         "amount": 523077598401.8,
         "amplitude": 5.55,
         "pct": -7.35,
-        "turnover": 3.15
+        "turnover": 3.14
       },
       {
         "date": "2026-07-29",
@@ -2540,7 +2082,7 @@
         "amount": 601843948622.83,
         "amplitude": 5.79,
         "pct": -3.97,
-        "turnover": 3.66
+        "turnover": 3.65
       },
       {
         "date": "2026-07-31",
@@ -2552,7 +2094,7 @@
         "amount": 674647834384.54,
         "amplitude": 3.73,
         "pct": 3.06,
-        "turnover": 4.22
+        "turnover": 4.21
       },
       {
         "date": "2026-08-03",
@@ -2564,7 +2106,7 @@
         "amount": 489719703356.79,
         "amplitude": 1.83,
         "pct": -1.24,
-        "turnover": 3.37
+        "turnover": 3.36
       },
       {
         "date": "2026-08-04",
@@ -2600,7 +2142,7 @@
         "amount": 662742542040.51,
         "amplitude": 3.68,
         "pct": -0.55,
-        "turnover": 3.95
+        "turnover": 3.94
       },
       {
         "date": "2026-08-07",
@@ -2660,7 +2202,7 @@
         "amount": 665249480855.28,
         "amplitude": 2.68,
         "pct": -0.45,
-        "turnover": 3.95
+        "turnover": 3.94
       },
       {
         "date": "2026-08-14",
@@ -2708,7 +2250,7 @@
         "amount": 638142776171.7,
         "amplitude": 4.51,
         "pct": -6.26,
-        "turnover": 3.68
+        "turnover": 3.67
       },
       {
         "date": "2026-08-20",
@@ -2744,7 +2286,7 @@
         "amount": 508582994803.63,
         "amplitude": 4.93,
         "pct": -3.21,
-        "turnover": 3.04
+        "turnover": 3.03
       },
       {
         "date": "2026-08-25",
@@ -2780,7 +2322,7 @@
         "amount": 545701840085.13,
         "amplitude": 1.91,
         "pct": 1.71,
-        "turnover": 3.29
+        "turnover": 3.28
       },
       {
         "date": "2026-08-28",
@@ -2792,7 +2334,7 @@
         "amount": 548234924269.26,
         "amplitude": 2.83,
         "pct": -1.41,
-        "turnover": 3.36
+        "turnover": 3.35
       },
       {
         "date": "2026-08-31",
@@ -2804,7 +2346,7 @@
         "amount": 532151304480.61,
         "amplitude": 2.32,
         "pct": 0.42,
-        "turnover": 3.47
+        "turnover": 3.46
       },
       {
         "date": "2026-09-01",
@@ -2828,7 +2370,7 @@
         "amount": 442089001954.03,
         "amplitude": 1.54,
         "pct": -2.39,
-        "turnover": 2.98
+        "turnover": 2.97
       },
       {
         "date": "2026-09-03",
@@ -2864,7 +2406,7 @@
         "amount": 512015264678.11,
         "amplitude": 2.71,
         "pct": 3.41,
-        "turnover": 2.99
+        "turnover": 2.98
       },
       {
         "date": "2026-09-08",
@@ -2912,7 +2454,7 @@
         "amount": 462614555118.24,
         "amplitude": 2.24,
         "pct": -0.49,
-        "turnover": 3.03
+        "turnover": 3.02
       },
       {
         "date": "2026-09-14",
@@ -2924,7 +2466,7 @@
         "amount": 400675713095.07,
         "amplitude": 2.06,
         "pct": -1.1,
-        "turnover": 2.57
+        "turnover": 2.56
       },
       {
         "date": "2026-09-15",
@@ -2972,7 +2514,7 @@
         "amount": 525400868852.42,
         "amplitude": 2.58,
         "pct": 2.25,
-        "turnover": 2.91
+        "turnover": 2.9
       },
       {
         "date": "2026-09-21",
@@ -3056,7 +2598,7 @@
         "amount": 368971648170.82,
         "amplitude": 1.52,
         "pct": -0.23,
-        "turnover": 2.42
+        "turnover": 2.41
       },
       {
         "date": "2026-10-08",
@@ -3104,7 +2646,7 @@
         "amount": 452004282521.84,
         "amplitude": 4.69,
         "pct": -0.18,
-        "turnover": 3.17
+        "turnover": 3.16
       },
       {
         "date": "2026-10-14",
@@ -3128,7 +2670,7 @@
         "amount": 417050800106.45,
         "amplitude": 2.38,
         "pct": -2.92,
-        "turnover": 3.0
+        "turnover": 2.99
       },
       {
         "date": "2026-10-16",
@@ -3224,7 +2766,7 @@
         "amount": 383305633209.93,
         "amplitude": 4.64,
         "pct": -3.41,
-        "turnover": 2.93
+        "turnover": 2.92
       },
       {
         "date": "2026-10-28",
@@ -3236,7 +2778,7 @@
         "amount": 453965489884.53,
         "amplitude": 3.33,
         "pct": 3.4,
-        "turnover": 3.22
+        "turnover": 3.21
       },
       {
         "date": "2026-10-29",
@@ -3296,7 +2838,7 @@
         "amount": 549329528581.74,
         "amplitude": 7.64,
         "pct": 6.4,
-        "turnover": 3.97
+        "turnover": 3.96
       },
       {
         "date": "2026-11-05",
@@ -3308,7 +2850,7 @@
         "amount": 578564247279.27,
         "amplitude": 5.2,
         "pct": 0.87,
-        "turnover": 4.01
+        "turnover": 4.0
       },
       {
         "date": "2026-11-06",
@@ -3320,7 +2862,7 @@
         "amount": 444017074033.47,
         "amplitude": 2.66,
         "pct": -3.96,
-        "turnover": 3.28
+        "turnover": 3.27
       },
       {
         "date": "2026-11-09",
@@ -3344,7 +2886,7 @@
         "amount": 418447832760.79,
         "amplitude": 1.32,
         "pct": 1.46,
-        "turnover": 3.13
+        "turnover": 3.12
       },
       {
         "date": "2026-11-11",
@@ -3416,7 +2958,7 @@
         "amount": 341433093442.59,
         "amplitude": 2.8,
         "pct": 0.85,
-        "turnover": 2.71
+        "turnover": 2.7
       },
       {
         "date": "2026-11-19",
@@ -3440,7 +2982,7 @@
         "amount": 338818444745.18,
         "amplitude": 2.23,
         "pct": -3.54,
-        "turnover": 2.99
+        "turnover": 2.98
       },
       {
         "date": "2026-11-23",
@@ -3512,7 +3054,7 @@
         "amount": 655627086283.64,
         "amplitude": 6.71,
         "pct": 4.02,
-        "turnover": 4.54
+        "turnover": 4.53
       },
       {
         "date": "2026-12-01",
@@ -3548,7 +3090,7 @@
         "amount": 428140551523.28,
         "amplitude": 1.96,
         "pct": -0.8,
-        "turnover": 3.36
+        "turnover": 3.35
       },
       {
         "date": "2026-12-04",
@@ -3620,7 +3162,7 @@
         "amount": 391944805816.04,
         "amplitude": 3.36,
         "pct": -0.96,
-        "turnover": 3.01
+        "turnover": 3.0
       },
       {
         "date": "2026-12-14",
@@ -3692,7 +3234,7 @@
         "amount": 346559608643.79,
         "amplitude": 1.68,
         "pct": 1.15,
-        "turnover": 3.02
+        "turnover": 3.01
       },
       {
         "date": "2026-12-22",
@@ -3716,7 +3258,7 @@
         "amount": 326441537657.28,
         "amplitude": 2.98,
         "pct": -2.52,
-        "turnover": 2.64
+        "turnover": 2.63
       },
       {
         "date": "2026-12-24",
@@ -3752,22 +3294,22 @@
         "amount": 278026931353.66,
         "amplitude": 1.96,
         "pct": 0.23,
-        "turnover": 2.33
+        "turnover": 2.32
+      },
+      {
+        "date": "2026-12-29",
+        "open": 2201.02,
+        "close": 2199.48,
+        "high": 2229.39,
+        "low": 2181.91,
+        "volume": 140296083.0,
+        "amount": 284854484015.42,
+        "amplitude": 2.16,
+        "pct": 0.23,
+        "turnover": 2.43
       }
     ],
     "1.000300": [
-      {
-        "date": "2026-07-06",
-        "open": 4868.54,
-        "close": 4842.0,
-        "high": 4878.32,
-        "low": 4789.8,
-        "volume": 294050543.0,
-        "amount": 907946016953.4,
-        "amplitude": 1.83,
-        "pct": 0.0,
-        "turnover": 0.89
-      },
       {
         "date": "2026-07-07",
         "open": 4813.87,
@@ -5195,21 +4737,21 @@
         "amplitude": 0.5,
         "pct": -0.07,
         "turnover": 0.43
+      },
+      {
+        "date": "2026-12-29",
+        "open": 3901.67,
+        "close": 3912.01,
+        "high": 3922.83,
+        "low": 3897.08,
+        "volume": 150183287.0,
+        "amount": 323517023922.4,
+        "amplitude": 0.66,
+        "pct": 0.31,
+        "turnover": 0.45
       }
     ],
     "0.399905": [
-      {
-        "date": "2026-07-06",
-        "open": 8790.97,
-        "close": 8651.13,
-        "high": 8823.05,
-        "low": 8570.89,
-        "volume": 230152910.0,
-        "amount": 647313365609.8,
-        "amplitude": 2.88,
-        "pct": -1.08,
-        "turnover": 2.04
-      },
       {
         "date": "2026-07-07",
         "open": 8604.08,
@@ -6637,21 +6179,21 @@
         "amplitude": 1.06,
         "pct": -0.09,
         "turnover": 1.12
+      },
+      {
+        "date": "2026-12-29",
+        "open": 6314.06,
+        "close": 6316.01,
+        "high": 6355.47,
+        "low": 6256.09,
+        "volume": 118110547.0,
+        "amount": 193422316415.7,
+        "amplitude": 1.57,
+        "pct": 0.06,
+        "turnover": 1.05
       }
     ],
     "1.000688": [
-      {
-        "date": "2026-07-06",
-        "open": 2015.18,
-        "close": 1996.1,
-        "high": 2022.91,
-        "low": 1913.82,
-        "volume": 16511997.0,
-        "amount": 173537383477.0,
-        "amplitude": 5.52,
-        "pct": 1.04,
-        "turnover": 2.27
-      },
       {
         "date": "2026-07-07",
         "open": 1965.8,
@@ -6659,10 +6201,10 @@
         "high": 2039.6,
         "low": 1950.98,
         "volume": 13973250.0,
-        "amount": 159559515937.0,
-        "amplitude": 4.44,
-        "pct": 0.28,
-        "turnover": 1.92
+        "amount": null,
+        "amplitude": null,
+        "pct": 0.275,
+        "turnover": null
       },
       {
         "date": "2026-07-08",
@@ -6671,10 +6213,10 @@
         "high": 2078.64,
         "low": 1961.64,
         "volume": 15720588.0,
-        "amount": 169350311761.0,
-        "amplitude": 5.85,
-        "pct": 0.73,
-        "turnover": 2.16
+        "amount": null,
+        "amplitude": null,
+        "pct": 0.731,
+        "turnover": null
       },
       {
         "date": "2026-07-09",
@@ -6683,10 +6225,10 @@
         "high": 2188.98,
         "low": 2023.54,
         "volume": 18580605.0,
-        "amount": 224511523905.0,
-        "amplitude": 8.21,
-        "pct": 8.41,
-        "turnover": 2.55
+        "amount": null,
+        "amplitude": null,
+        "pct": 8.412,
+        "turnover": null
       },
       {
         "date": "2026-07-10",
@@ -6695,10 +6237,10 @@
         "high": 2233.54,
         "low": 2064.98,
         "volume": 23073429.0,
-        "amount": 235095867644.0,
-        "amplitude": 7.71,
-        "pct": -5.53,
-        "turnover": 3.17
+        "amount": null,
+        "amplitude": null,
+        "pct": -5.529,
+        "turnover": null
       },
       {
         "date": "2026-07-13",
@@ -6707,10 +6249,10 @@
         "high": 2110.18,
         "low": 1974.05,
         "volume": 18337937.0,
-        "amount": 214851455567.0,
-        "amplitude": 6.59,
-        "pct": -3.42,
-        "turnover": 2.52
+        "amount": null,
+        "amplitude": null,
+        "pct": -3.422,
+        "turnover": null
       },
       {
         "date": "2026-07-14",
@@ -6719,10 +6261,10 @@
         "high": 2026.47,
         "low": 1895.56,
         "volume": 16013950.0,
-        "amount": 202059847034.0,
-        "amplitude": 6.56,
-        "pct": 0.77,
-        "turnover": 2.2
+        "amount": null,
+        "amplitude": null,
+        "pct": 0.773,
+        "turnover": null
       },
       {
         "date": "2026-07-15",
@@ -6731,10 +6273,10 @@
         "high": 2028.65,
         "low": 1908.18,
         "volume": 14281933.0,
-        "amount": 169644623956.0,
-        "amplitude": 5.99,
-        "pct": -4.25,
-        "turnover": 1.96
+        "amount": null,
+        "amplitude": null,
+        "pct": -4.252,
+        "turnover": null
       },
       {
         "date": "2026-07-16",
@@ -6743,10 +6285,10 @@
         "high": 1947.25,
         "low": 1828.57,
         "volume": 14226782.0,
-        "amount": 174820562239.0,
-        "amplitude": 6.17,
-        "pct": -4.02,
-        "turnover": 1.95
+        "amount": null,
+        "amplitude": null,
+        "pct": -4.022,
+        "turnover": null
       },
       {
         "date": "2026-07-17",
@@ -6755,10 +6297,10 @@
         "high": 1844.38,
         "low": 1698.32,
         "volume": 16629024.0,
-        "amount": 191473530246.0,
-        "amplitude": 7.91,
-        "pct": -7.12,
-        "turnover": 2.28
+        "amount": null,
+        "amplitude": null,
+        "pct": -7.119,
+        "turnover": null
       },
       {
         "date": "2026-07-20",
@@ -6767,10 +6309,10 @@
         "high": 1776.07,
         "low": 1646.39,
         "volume": 17984793.0,
-        "amount": 183748976943.0,
-        "amplitude": 7.56,
-        "pct": 0.19,
-        "turnover": 2.47
+        "amount": null,
+        "amplitude": null,
+        "pct": 0.192,
+        "turnover": null
       },
       {
         "date": "2026-07-21",
@@ -6779,10 +6321,10 @@
         "high": 1904.86,
         "low": 1663.85,
         "volume": 19512745.0,
-        "amount": 213055050259.0,
-        "amplitude": 14.02,
-        "pct": 10.73,
-        "turnover": 2.68
+        "amount": null,
+        "amplitude": null,
+        "pct": 10.733,
+        "turnover": null
       },
       {
         "date": "2026-07-22",
@@ -6791,10 +6333,10 @@
         "high": 1934.61,
         "low": 1836.11,
         "volume": 16238611.0,
-        "amount": 192916671108.0,
-        "amplitude": 5.18,
-        "pct": -2.26,
-        "turnover": 2.23
+        "amount": null,
+        "amplitude": null,
+        "pct": -2.264,
+        "turnover": null
       },
       {
         "date": "2026-07-23",
@@ -6803,10 +6345,10 @@
         "high": 1876.99,
         "low": 1770.53,
         "volume": 11924269.0,
-        "amount": 139187112196.0,
-        "amplitude": 5.72,
-        "pct": -3.78,
-        "turnover": 1.64
+        "amount": null,
+        "amplitude": null,
+        "pct": -3.784,
+        "turnover": null
       },
       {
         "date": "2026-07-24",
@@ -6815,10 +6357,10 @@
         "high": 1831.28,
         "low": 1748.8,
         "volume": 10177526.0,
-        "amount": 120544745795.0,
-        "amplitude": 4.61,
-        "pct": -0.14,
-        "turnover": 1.4
+        "amount": null,
+        "amplitude": null,
+        "pct": -0.139,
+        "turnover": null
       },
       {
         "date": "2026-07-27",
@@ -6827,10 +6369,10 @@
         "high": 1816.43,
         "low": 1724.47,
         "volume": 10347297.0,
-        "amount": 123092124566.0,
-        "amplitude": 5.15,
-        "pct": 1.16,
-        "turnover": 1.42
+        "amount": null,
+        "amplitude": null,
+        "pct": 1.161,
+        "turnover": null
       },
       {
         "date": "2026-07-28",
@@ -6839,10 +6381,10 @@
         "high": 1797.58,
         "low": 1675.99,
         "volume": 10883944.0,
-        "amount": 134055060199.0,
-        "amplitude": 6.73,
-        "pct": -6.33,
-        "turnover": 1.49
+        "amount": null,
+        "amplitude": null,
+        "pct": -6.331,
+        "turnover": null
       },
       {
         "date": "2026-07-29",
@@ -6851,10 +6393,10 @@
         "high": 1711.58,
         "low": 1608.14,
         "volume": 14218535.0,
-        "amount": 147150556757.0,
-        "amplitude": 6.11,
+        "amount": null,
+        "amplitude": null,
         "pct": -0.87,
-        "turnover": 1.95
+        "turnover": null
       },
       {
         "date": "2026-07-30",
@@ -6863,10 +6405,10 @@
         "high": 1671.51,
         "low": 1562.0,
         "volume": 14695675.0,
-        "amount": 151830717441.0,
-        "amplitude": 6.52,
-        "pct": -5.38,
-        "turnover": 2.02
+        "amount": null,
+        "amplitude": null,
+        "pct": -5.381,
+        "turnover": null
       },
       {
         "date": "2026-07-31",
@@ -6875,10 +6417,10 @@
         "high": 1731.21,
         "low": 1635.68,
         "volume": 14507410.0,
-        "amount": 162975217250.0,
-        "amplitude": 6.01,
-        "pct": 2.99,
-        "turnover": 1.99
+        "amount": null,
+        "amplitude": null,
+        "pct": 2.994,
+        "turnover": null
       },
       {
         "date": "2026-08-03",
@@ -6887,10 +6429,10 @@
         "high": 1621.99,
         "low": 1549.74,
         "volume": 12334986.0,
-        "amount": 124510595123.0,
-        "amplitude": 4.42,
-        "pct": -5.08,
-        "turnover": 1.69
+        "amount": null,
+        "amplitude": null,
+        "pct": -5.078,
+        "turnover": null
       },
       {
         "date": "2026-08-04",
@@ -6899,10 +6441,10 @@
         "high": 1631.01,
         "low": 1556.11,
         "volume": 11344343.0,
-        "amount": 126488484901.0,
-        "amplitude": 4.82,
-        "pct": 4.09,
-        "turnover": 1.56
+        "amount": null,
+        "amplitude": null,
+        "pct": 4.087,
+        "turnover": null
       },
       {
         "date": "2026-08-05",
@@ -6911,10 +6453,10 @@
         "high": 1715.28,
         "low": 1615.26,
         "volume": 12956469.0,
-        "amount": 154309294028.0,
-        "amplitude": 6.19,
-        "pct": 4.78,
-        "turnover": 1.78
+        "amount": null,
+        "amplitude": null,
+        "pct": 4.783,
+        "turnover": null
       },
       {
         "date": "2026-08-06",
@@ -6923,10 +6465,10 @@
         "high": 1727.73,
         "low": 1651.11,
         "volume": 12017178.0,
-        "amount": 123780516940.0,
-        "amplitude": 4.52,
+        "amount": null,
+        "amplitude": null,
         "pct": 0.45,
-        "turnover": 1.65
+        "turnover": null
       },
       {
         "date": "2026-08-07",
@@ -6935,10 +6477,10 @@
         "high": 1747.74,
         "low": 1686.66,
         "volume": 12141418.0,
-        "amount": 136268941852.0,
-        "amplitude": 3.59,
-        "pct": 2.51,
-        "turnover": 1.67
+        "amount": null,
+        "amplitude": null,
+        "pct": 2.512,
+        "turnover": null
       },
       {
         "date": "2026-08-10",
@@ -6947,10 +6489,10 @@
         "high": 1752.93,
         "low": 1704.08,
         "volume": 10817174.0,
-        "amount": 128470941791.0,
-        "amplitude": 2.8,
-        "pct": -0.36,
-        "turnover": 1.48
+        "amount": null,
+        "amplitude": null,
+        "pct": -0.358,
+        "turnover": null
       },
       {
         "date": "2026-08-11",
@@ -6959,10 +6501,10 @@
         "high": 1753.14,
         "low": 1699.92,
         "volume": 11830175.0,
-        "amount": 110405794278.0,
-        "amplitude": 3.06,
-        "pct": -1.63,
-        "turnover": 1.62
+        "amount": null,
+        "amplitude": null,
+        "pct": -1.627,
+        "turnover": null
       },
       {
         "date": "2026-08-12",
@@ -6971,10 +6513,10 @@
         "high": 1747.94,
         "low": 1709.16,
         "volume": 9742544.0,
-        "amount": 103281012641.0,
-        "amplitude": 2.27,
-        "pct": 1.61,
-        "turnover": 1.34
+        "amount": null,
+        "amplitude": null,
+        "pct": 1.608,
+        "turnover": null
       },
       {
         "date": "2026-08-13",
@@ -6983,10 +6525,10 @@
         "high": 1782.78,
         "low": 1715.34,
         "volume": 10577525.0,
-        "amount": 125676864680.0,
-        "amplitude": 3.88,
-        "pct": -1.11,
-        "turnover": 1.45
+        "amount": null,
+        "amplitude": null,
+        "pct": -1.108,
+        "turnover": null
       },
       {
         "date": "2026-08-14",
@@ -6995,10 +6537,10 @@
         "high": 1741.35,
         "low": 1690.68,
         "volume": 8685139.0,
-        "amount": 98891045019.0,
-        "amplitude": 2.95,
-        "pct": 0.0,
-        "turnover": 1.19
+        "amount": null,
+        "amplitude": null,
+        "pct": -0.004,
+        "turnover": null
       },
       {
         "date": "2026-08-17",
@@ -7007,10 +6549,10 @@
         "high": 1788.85,
         "low": 1718.61,
         "volume": 10847565.0,
-        "amount": 127195598002.0,
-        "amplitude": 4.09,
-        "pct": 4.14,
-        "turnover": 1.49
+        "amount": null,
+        "amplitude": null,
+        "pct": 4.143,
+        "turnover": null
       },
       {
         "date": "2026-08-18",
@@ -7019,10 +6561,10 @@
         "high": 1798.78,
         "low": 1753.97,
         "volume": 11179921.0,
-        "amount": 122525786736.0,
-        "amplitude": 2.5,
-        "pct": 0.11,
-        "turnover": 1.53
+        "amount": null,
+        "amplitude": null,
+        "pct": 0.113,
+        "turnover": null
       },
       {
         "date": "2026-08-19",
@@ -7031,10 +6573,10 @@
         "high": 1748.52,
         "low": 1653.67,
         "volume": 12227985.0,
-        "amount": 132458968168.0,
-        "amplitude": 5.3,
-        "pct": -6.89,
-        "turnover": 1.68
+        "amount": null,
+        "amplitude": null,
+        "pct": -6.888,
+        "turnover": null
       },
       {
         "date": "2026-08-20",
@@ -7043,10 +6585,10 @@
         "high": 1694.36,
         "low": 1638.29,
         "volume": 9144025.0,
-        "amount": 99785814001.0,
-        "amplitude": 3.36,
-        "pct": -0.87,
-        "turnover": 1.25
+        "amount": null,
+        "amplitude": null,
+        "pct": -0.873,
+        "turnover": null
       },
       {
         "date": "2026-08-21",
@@ -7055,10 +6597,10 @@
         "high": 1675.82,
         "low": 1640.62,
         "volume": 6975365.0,
-        "amount": 77573154799.0,
-        "amplitude": 2.13,
-        "pct": 0.04,
-        "turnover": 0.96
+        "amount": null,
+        "amplitude": null,
+        "pct": 0.036,
+        "turnover": null
       },
       {
         "date": "2026-08-24",
@@ -7067,10 +6609,10 @@
         "high": 1651.96,
         "low": 1575.28,
         "volume": 8601909.0,
-        "amount": 93832918317.0,
-        "amplitude": 4.64,
-        "pct": -3.1,
-        "turnover": 1.18
+        "amount": null,
+        "amplitude": null,
+        "pct": -3.098,
+        "turnover": null
       },
       {
         "date": "2026-08-25",
@@ -7079,10 +6621,10 @@
         "high": 1622.2,
         "low": 1564.77,
         "volume": 7171351.0,
-        "amount": 75293140094.0,
-        "amplitude": 3.58,
+        "amount": null,
+        "amplitude": null,
         "pct": 0.14,
-        "turnover": 0.98
+        "turnover": null
       },
       {
         "date": "2026-08-26",
@@ -7091,10 +6633,10 @@
         "high": 1644.72,
         "low": 1598.44,
         "volume": 7430315.0,
-        "amount": 79356925304.0,
-        "amplitude": 2.88,
-        "pct": 1.71,
-        "turnover": 1.02
+        "amount": null,
+        "amplitude": null,
+        "pct": 1.709,
+        "turnover": null
       },
       {
         "date": "2026-08-27",
@@ -7103,10 +6645,10 @@
         "high": 1697.03,
         "low": 1637.33,
         "volume": 10107359.0,
-        "amount": 101783285788.0,
-        "amplitude": 3.66,
-        "pct": 3.77,
-        "turnover": 1.39
+        "amount": null,
+        "amplitude": null,
+        "pct": 3.766,
+        "turnover": null
       },
       {
         "date": "2026-08-28",
@@ -7115,10 +6657,10 @@
         "high": 1711.99,
         "low": 1661.48,
         "volume": 8005009.0,
-        "amount": 85145085532.0,
-        "amplitude": 2.98,
+        "amount": null,
+        "amplitude": null,
         "pct": -1.85,
-        "turnover": 1.1
+        "turnover": null
       },
       {
         "date": "2026-08-31",
@@ -7127,10 +6669,10 @@
         "high": 1684.39,
         "low": 1620.36,
         "volume": 9696775.0,
-        "amount": 90763437827.0,
-        "amplitude": 3.85,
-        "pct": 1.34,
-        "turnover": 1.33
+        "amount": null,
+        "amplitude": null,
+        "pct": 1.338,
+        "turnover": null
       },
       {
         "date": "2026-09-01",
@@ -7139,10 +6681,10 @@
         "high": 1684.02,
         "low": 1646.64,
         "volume": 7533502.0,
-        "amount": 71081908310.0,
-        "amplitude": 2.22,
-        "pct": -2.19,
-        "turnover": 1.03
+        "amount": null,
+        "amplitude": null,
+        "pct": -2.188,
+        "turnover": null
       },
       {
         "date": "2026-09-02",
@@ -7151,10 +6693,10 @@
         "high": 1635.76,
         "low": 1607.19,
         "volume": 7081557.0,
-        "amount": 64341749225.0,
-        "amplitude": 1.73,
-        "pct": -1.82,
-        "turnover": 0.97
+        "amount": null,
+        "amplitude": null,
+        "pct": -1.817,
+        "turnover": null
       },
       {
         "date": "2026-09-03",
@@ -7163,10 +6705,10 @@
         "high": 1636.32,
         "low": 1596.62,
         "volume": 6044152.0,
-        "amount": 56635357021.0,
-        "amplitude": 2.45,
-        "pct": -0.4,
-        "turnover": 0.83
+        "amount": null,
+        "amplitude": null,
+        "pct": -0.398,
+        "turnover": null
       },
       {
         "date": "2026-09-04",
@@ -7175,10 +6717,10 @@
         "high": 1637.1,
         "low": 1566.87,
         "volume": 7539251.0,
-        "amount": 74189842191.0,
-        "amplitude": 4.36,
-        "pct": -2.1,
-        "turnover": 1.03
+        "amount": null,
+        "amplitude": null,
+        "pct": -2.098,
+        "turnover": null
       },
       {
         "date": "2026-09-07",
@@ -7187,10 +6729,10 @@
         "high": 1626.76,
         "low": 1579.02,
         "volume": 7945384.0,
-        "amount": 88331762990.0,
-        "amplitude": 3.03,
+        "amount": null,
+        "amplitude": null,
         "pct": 2.42,
-        "turnover": 1.09
+        "turnover": null
       },
       {
         "date": "2026-09-08",
@@ -7199,10 +6741,10 @@
         "high": 1624.69,
         "low": 1585.12,
         "volume": 6759192.0,
-        "amount": 78713914488.0,
-        "amplitude": 2.45,
-        "pct": -1.52,
-        "turnover": 0.93
+        "amount": null,
+        "amplitude": null,
+        "pct": -1.518,
+        "turnover": null
       },
       {
         "date": "2026-09-09",
@@ -7211,10 +6753,10 @@
         "high": 1609.7,
         "low": 1573.03,
         "volume": 5806336.0,
-        "amount": 59220164995.0,
-        "amplitude": 2.3,
-        "pct": -0.69,
-        "turnover": 0.8
+        "amount": null,
+        "amplitude": null,
+        "pct": -0.688,
+        "turnover": null
       },
       {
         "date": "2026-09-10",
@@ -7223,10 +6765,10 @@
         "high": 1588.0,
         "low": 1562.34,
         "volume": 5799646.0,
-        "amount": 53668363672.0,
-        "amplitude": 1.62,
-        "pct": -0.69,
-        "turnover": 0.8
+        "amount": null,
+        "amplitude": null,
+        "pct": -0.686,
+        "turnover": null
       },
       {
         "date": "2026-09-11",
@@ -7235,10 +6777,10 @@
         "high": 1556.68,
         "low": 1516.2,
         "volume": 9973991.0,
-        "amount": 77879623688.0,
-        "amplitude": 2.58,
-        "pct": -1.01,
-        "turnover": 1.37
+        "amount": null,
+        "amplitude": null,
+        "pct": -1.009,
+        "turnover": null
       },
       {
         "date": "2026-09-14",
@@ -7247,10 +6789,10 @@
         "high": 1542.25,
         "low": 1516.52,
         "volume": 5743181.0,
-        "amount": 61008336498.0,
-        "amplitude": 1.66,
-        "pct": -1.62,
-        "turnover": 0.79
+        "amount": null,
+        "amplitude": null,
+        "pct": -1.617,
+        "turnover": null
       },
       {
         "date": "2026-09-15",
@@ -7259,10 +6801,10 @@
         "high": 1578.43,
         "low": 1524.27,
         "volume": 6020413.0,
-        "amount": 72500273883.0,
-        "amplitude": 3.54,
+        "amount": null,
+        "amplitude": null,
         "pct": 1.55,
-        "turnover": 0.83
+        "turnover": null
       },
       {
         "date": "2026-09-16",
@@ -7271,10 +6813,10 @@
         "high": 1622.35,
         "low": 1552.24,
         "volume": 8184911.0,
-        "amount": 95462297800.0,
-        "amplitude": 4.52,
-        "pct": 4.14,
-        "turnover": 1.12
+        "amount": null,
+        "amplitude": null,
+        "pct": 4.139,
+        "turnover": null
       },
       {
         "date": "2026-09-17",
@@ -7283,10 +6825,10 @@
         "high": 1631.02,
         "low": 1598.96,
         "volume": 6555793.0,
-        "amount": 85437721850.0,
-        "amplitude": 1.98,
-        "pct": -0.61,
-        "turnover": 0.9
+        "amount": null,
+        "amplitude": null,
+        "pct": -0.613,
+        "turnover": null
       },
       {
         "date": "2026-09-18",
@@ -7295,10 +6837,10 @@
         "high": 1671.01,
         "low": 1630.1,
         "volume": 9560149.0,
-        "amount": 117652955291.0,
-        "amplitude": 2.55,
-        "pct": 2.88,
-        "turnover": 1.31
+        "amount": null,
+        "amplitude": null,
+        "pct": 2.885,
+        "turnover": null
       },
       {
         "date": "2026-09-21",
@@ -7307,10 +6849,10 @@
         "high": 1678.59,
         "low": 1643.17,
         "volume": 7600285.0,
-        "amount": 89250525446.1,
-        "amplitude": 2.14,
-        "pct": 0.29,
-        "turnover": 1.04
+        "amount": null,
+        "amplitude": null,
+        "pct": 0.293,
+        "turnover": null
       },
       {
         "date": "2026-09-22",
@@ -7319,10 +6861,10 @@
         "high": 1707.67,
         "low": 1657.22,
         "volume": 8847749.0,
-        "amount": 113496118635.6,
-        "amplitude": 3.04,
-        "pct": 0.46,
-        "turnover": 1.21
+        "amount": null,
+        "amplitude": null,
+        "pct": 0.456,
+        "turnover": null
       },
       {
         "date": "2026-09-23",
@@ -7331,10 +6873,10 @@
         "high": 1676.85,
         "low": 1656.98,
         "volume": 6154538.0,
-        "amount": 75175421333.6,
-        "amplitude": 1.19,
-        "pct": -0.25,
-        "turnover": 0.84
+        "amount": null,
+        "amplitude": null,
+        "pct": -0.252,
+        "turnover": null
       },
       {
         "date": "2026-09-24",
@@ -7343,10 +6885,10 @@
         "high": 1653.39,
         "low": 1621.87,
         "volume": 6141181.0,
-        "amount": 69988049488.7,
-        "amplitude": 1.9,
-        "pct": -2.35,
-        "turnover": 0.84
+        "amount": null,
+        "amplitude": null,
+        "pct": -2.347,
+        "turnover": null
       },
       {
         "date": "2026-09-28",
@@ -7355,10 +6897,10 @@
         "high": 1610.92,
         "low": 1548.95,
         "volume": 7406577.0,
-        "amount": 80586293998.9,
-        "amplitude": 3.82,
-        "pct": -4.06,
-        "turnover": 1.02
+        "amount": null,
+        "amplitude": null,
+        "pct": -4.063,
+        "turnover": null
       },
       {
         "date": "2026-09-29",
@@ -7367,10 +6909,10 @@
         "high": 1576.55,
         "low": 1548.74,
         "volume": 7516951.0,
-        "amount": 64529947381.6,
-        "amplitude": 1.79,
-        "pct": 0.86,
-        "turnover": 1.03
+        "amount": null,
+        "amplitude": null,
+        "pct": 0.859,
+        "turnover": null
       },
       {
         "date": "2026-09-30",
@@ -7379,10 +6921,10 @@
         "high": 1578.96,
         "low": 1526.79,
         "volume": 7317081.0,
-        "amount": 71878699989.0,
-        "amplitude": 3.32,
-        "pct": -2.51,
-        "turnover": 1.0
+        "amount": null,
+        "amplitude": null,
+        "pct": -2.506,
+        "turnover": null
       },
       {
         "date": "2026-10-08",
@@ -7391,10 +6933,10 @@
         "high": 1521.46,
         "low": 1446.43,
         "volume": 8787483.0,
-        "amount": 82397685330.0,
-        "amplitude": 4.9,
-        "pct": -4.82,
-        "turnover": 1.21
+        "amount": null,
+        "amplitude": null,
+        "pct": -4.816,
+        "turnover": null
       },
       {
         "date": "2026-10-09",
@@ -7403,10 +6945,10 @@
         "high": 1466.88,
         "low": 1390.0,
         "volume": 9540742.0,
-        "amount": 91972939475.4,
-        "amplitude": 5.28,
-        "pct": 0.07,
-        "turnover": 1.31
+        "amount": null,
+        "amplitude": null,
+        "pct": 0.065,
+        "turnover": null
       },
       {
         "date": "2026-10-12",
@@ -7415,10 +6957,10 @@
         "high": 1473.44,
         "low": 1425.31,
         "volume": 6652779.0,
-        "amount": 64617424588.7,
-        "amplitude": 3.3,
-        "pct": -2.1,
-        "turnover": 0.91
+        "amount": null,
+        "amplitude": null,
+        "pct": -2.096,
+        "turnover": null
       },
       {
         "date": "2026-10-13",
@@ -7427,10 +6969,10 @@
         "high": 1447.19,
         "low": 1375.33,
         "volume": 7696867.0,
-        "amount": 76980320632.8,
-        "amplitude": 5.04,
-        "pct": 0.03,
-        "turnover": 1.06
+        "amount": null,
+        "amplitude": null,
+        "pct": 0.032,
+        "turnover": null
       },
       {
         "date": "2026-10-14",
@@ -7439,10 +6981,10 @@
         "high": 1429.38,
         "low": 1378.01,
         "volume": 5798750.0,
-        "amount": 57623116901.9,
-        "amplitude": 3.6,
-        "pct": -3.29,
-        "turnover": 0.8
+        "amount": null,
+        "amplitude": null,
+        "pct": -3.288,
+        "turnover": null
       },
       {
         "date": "2026-10-15",
@@ -7451,10 +6993,10 @@
         "high": 1367.34,
         "low": 1326.24,
         "volume": 8823946.0,
-        "amount": 82549797390.1,
-        "amplitude": 2.98,
-        "pct": -1.5,
-        "turnover": 1.21
+        "amount": null,
+        "amplitude": null,
+        "pct": -1.503,
+        "turnover": null
       },
       {
         "date": "2026-10-16",
@@ -7463,10 +7005,10 @@
         "high": 1389.43,
         "low": 1341.21,
         "volume": 7634690.0,
-        "amount": 71607599638.5,
-        "amplitude": 3.55,
-        "pct": -0.06,
-        "turnover": 1.05
+        "amount": null,
+        "amplitude": null,
+        "pct": -0.064,
+        "turnover": null
       },
       {
         "date": "2026-10-19",
@@ -7475,10 +7017,10 @@
         "high": 1356.42,
         "low": 1323.67,
         "volume": 7745895.0,
-        "amount": 68702332007.7,
-        "amplitude": 2.41,
-        "pct": -2.17,
-        "turnover": 1.06
+        "amount": null,
+        "amplitude": null,
+        "pct": -2.168,
+        "turnover": null
       },
       {
         "date": "2026-10-20",
@@ -7487,10 +7029,10 @@
         "high": 1355.2,
         "low": 1309.87,
         "volume": 8033098.0,
-        "amount": 75266390709.4,
-        "amplitude": 3.41,
-        "pct": 1.0,
-        "turnover": 1.1
+        "amount": null,
+        "amplitude": null,
+        "pct": 0.995,
+        "turnover": null
       },
       {
         "date": "2026-10-21",
@@ -7499,10 +7041,10 @@
         "high": 1369.18,
         "low": 1335.39,
         "volume": 6651319.0,
-        "amount": 62632843956.8,
-        "amplitude": 2.52,
-        "pct": 0.06,
-        "turnover": 0.91
+        "amount": null,
+        "amplitude": null,
+        "pct": 0.064,
+        "turnover": null
       },
       {
         "date": "2026-10-22",
@@ -7511,10 +7053,10 @@
         "high": 1346.96,
         "low": 1302.39,
         "volume": 8427524.0,
-        "amount": 72810415054.0,
-        "amplitude": 3.32,
-        "pct": -2.78,
-        "turnover": 1.16
+        "amount": null,
+        "amplitude": null,
+        "pct": -2.785,
+        "turnover": null
       },
       {
         "date": "2026-10-23",
@@ -7523,10 +7065,10 @@
         "high": 1353.32,
         "low": 1257.29,
         "volume": 10444456.0,
-        "amount": 96902723393.7,
-        "amplitude": 7.35,
-        "pct": 3.04,
-        "turnover": 1.43
+        "amount": null,
+        "amplitude": null,
+        "pct": 3.036,
+        "turnover": null
       },
       {
         "date": "2026-10-26",
@@ -7535,10 +7077,10 @@
         "high": 1335.92,
         "low": 1305.61,
         "volume": 8292524.0,
-        "amount": 81697457119.8,
-        "amplitude": 2.25,
+        "amount": null,
+        "amplitude": null,
         "pct": -2.23,
-        "turnover": 1.14
+        "turnover": null
       },
       {
         "date": "2026-10-27",
@@ -7547,10 +7089,10 @@
         "high": 1327.33,
         "low": 1249.76,
         "volume": 7413882.0,
-        "amount": 64031970687.8,
-        "amplitude": 5.9,
-        "pct": -4.81,
-        "turnover": 1.02
+        "amount": null,
+        "amplitude": null,
+        "pct": -4.806,
+        "turnover": null
       },
       {
         "date": "2026-10-28",
@@ -7559,10 +7101,10 @@
         "high": 1297.09,
         "low": 1257.96,
         "volume": 7681747.0,
-        "amount": 75675743811.5,
-        "amplitude": 3.12,
-        "pct": 2.45,
-        "turnover": 1.05
+        "amount": null,
+        "amplitude": null,
+        "pct": 2.448,
+        "turnover": null
       },
       {
         "date": "2026-10-29",
@@ -7571,10 +7113,10 @@
         "high": 1271.81,
         "low": 1220.52,
         "volume": 7600565.0,
-        "amount": 71099759232.5,
-        "amplitude": 4.0,
-        "pct": -4.27,
-        "turnover": 1.04
+        "amount": null,
+        "amplitude": null,
+        "pct": -4.275,
+        "turnover": null
       },
       {
         "date": "2026-10-30",
@@ -7583,10 +7125,10 @@
         "high": 1218.8,
         "low": 1159.57,
         "volume": 8640959.0,
-        "amount": 70374203049.9,
-        "amplitude": 4.82,
-        "pct": -5.48,
-        "turnover": 1.19
+        "amount": null,
+        "amplitude": null,
+        "pct": -5.476,
+        "turnover": null
       },
       {
         "date": "2026-11-02",
@@ -7595,10 +7137,10 @@
         "high": 1209.97,
         "low": 1155.94,
         "volume": 10668926.0,
-        "amount": 81309902066.8,
-        "amplitude": 4.65,
+        "amount": null,
+        "amplitude": null,
         "pct": 3.11,
-        "turnover": 1.46
+        "turnover": null
       },
       {
         "date": "2026-11-03",
@@ -7607,10 +7149,10 @@
         "high": 1184.53,
         "low": 1132.33,
         "volume": 10963060.0,
-        "amount": 87302282129.9,
-        "amplitude": 4.36,
-        "pct": -3.81,
-        "turnover": 1.5
+        "amount": null,
+        "amplitude": null,
+        "pct": -3.815,
+        "turnover": null
       },
       {
         "date": "2026-11-04",
@@ -7619,10 +7161,10 @@
         "high": 1271.27,
         "low": 1149.1,
         "volume": 13440425.0,
-        "amount": 104520409134.4,
-        "amplitude": 10.61,
-        "pct": 9.92,
-        "turnover": 1.84
+        "amount": null,
+        "amplitude": null,
+        "pct": 9.919,
+        "turnover": null
       },
       {
         "date": "2026-11-05",
@@ -7631,10 +7173,10 @@
         "high": 1329.14,
         "low": 1236.01,
         "volume": 14846716.0,
-        "amount": 117259051220.9,
-        "amplitude": 7.36,
-        "pct": 1.68,
-        "turnover": 2.04
+        "amount": null,
+        "amplitude": null,
+        "pct": 1.676,
+        "turnover": null
       },
       {
         "date": "2026-11-06",
@@ -7643,10 +7185,10 @@
         "high": 1288.38,
         "low": 1219.53,
         "volume": 11262095.0,
-        "amount": 89626587141.0,
-        "amplitude": 5.35,
-        "pct": -2.6,
-        "turnover": 1.55
+        "amount": null,
+        "amplitude": null,
+        "pct": -2.602,
+        "turnover": null
       },
       {
         "date": "2026-11-09",
@@ -7655,10 +7197,10 @@
         "high": 1277.34,
         "low": 1252.62,
         "volume": 8228867.0,
-        "amount": 71734292017.7,
-        "amplitude": 1.97,
+        "amount": null,
+        "amplitude": null,
         "pct": 0.3,
-        "turnover": 1.13
+        "turnover": null
       },
       {
         "date": "2026-11-10",
@@ -7667,10 +7209,10 @@
         "high": 1291.09,
         "low": 1262.25,
         "volume": 7634903.0,
-        "amount": 66016132628.7,
-        "amplitude": 2.29,
-        "pct": 0.64,
-        "turnover": 1.05
+        "amount": null,
+        "amplitude": null,
+        "pct": 0.641,
+        "turnover": null
       },
       {
         "date": "2026-11-11",
@@ -7679,10 +7221,10 @@
         "high": 1303.06,
         "low": 1254.25,
         "volume": 7969763.0,
-        "amount": 76439313265.4,
-        "amplitude": 3.86,
-        "pct": 2.8,
-        "turnover": 1.09
+        "amount": null,
+        "amplitude": null,
+        "pct": 2.795,
+        "turnover": null
       },
       {
         "date": "2026-11-12",
@@ -7691,10 +7233,10 @@
         "high": 1364.88,
         "low": 1302.5,
         "volume": 11312711.0,
-        "amount": 117308491265.8,
-        "amplitude": 4.8,
-        "pct": 0.73,
-        "turnover": 1.55
+        "amount": null,
+        "amplitude": null,
+        "pct": 0.727,
+        "turnover": null
       },
       {
         "date": "2026-11-13",
@@ -7703,10 +7245,10 @@
         "high": 1342.13,
         "low": 1270.62,
         "volume": 9685614.0,
-        "amount": 100008480359.4,
-        "amplitude": 5.46,
-        "pct": -2.3,
-        "turnover": 1.33
+        "amount": null,
+        "amplitude": null,
+        "pct": -2.304,
+        "turnover": null
       },
       {
         "date": "2026-11-16",
@@ -7715,10 +7257,10 @@
         "high": 1266.61,
         "low": 1200.55,
         "volume": 9104674.0,
-        "amount": 85116422888.0,
-        "amplitude": 5.16,
-        "pct": -5.16,
-        "turnover": 1.25
+        "amount": null,
+        "amplitude": null,
+        "pct": -5.156,
+        "turnover": null
       },
       {
         "date": "2026-11-17",
@@ -7727,10 +7269,10 @@
         "high": 1255.44,
         "low": 1198.26,
         "volume": 10045617.0,
-        "amount": 96783587701.4,
-        "amplitude": 4.71,
-        "pct": 0.62,
-        "turnover": 1.38
+        "amount": null,
+        "amplitude": null,
+        "pct": 0.619,
+        "turnover": null
       },
       {
         "date": "2026-11-18",
@@ -7739,10 +7281,10 @@
         "high": 1263.5,
         "low": 1213.76,
         "volume": 9276698.0,
-        "amount": 90748057403.3,
-        "amplitude": 4.07,
-        "pct": 2.19,
-        "turnover": 1.27
+        "amount": null,
+        "amplitude": null,
+        "pct": 2.195,
+        "turnover": null
       },
       {
         "date": "2026-11-19",
@@ -7751,10 +7293,10 @@
         "high": 1276.78,
         "low": 1220.38,
         "volume": 12272345.0,
-        "amount": 110121207399.7,
-        "amplitude": 4.52,
-        "pct": 1.83,
-        "turnover": 1.68
+        "amount": null,
+        "amplitude": null,
+        "pct": 1.826,
+        "turnover": null
       },
       {
         "date": "2026-11-20",
@@ -7763,10 +7305,10 @@
         "high": 1254.6,
         "low": 1219.37,
         "volume": 10243700.0,
-        "amount": 91944689901.8,
-        "amplitude": 2.77,
-        "pct": -3.12,
-        "turnover": 1.41
+        "amount": null,
+        "amplitude": null,
+        "pct": -3.123,
+        "turnover": null
       },
       {
         "date": "2026-11-23",
@@ -7775,10 +7317,10 @@
         "high": 1243.16,
         "low": 1177.56,
         "volume": 10317929.0,
-        "amount": 89555016201.0,
-        "amplitude": 5.33,
+        "amount": null,
+        "amplitude": null,
         "pct": -0.26,
-        "turnover": 1.42
+        "turnover": null
       },
       {
         "date": "2026-11-24",
@@ -7787,10 +7329,10 @@
         "high": 1279.44,
         "low": 1246.39,
         "volume": 10265169.0,
-        "amount": 100124032657.0,
-        "amplitude": 2.69,
-        "pct": 1.81,
-        "turnover": 1.41
+        "amount": null,
+        "amplitude": null,
+        "pct": 1.808,
+        "turnover": null
       },
       {
         "date": "2026-11-25",
@@ -7799,10 +7341,10 @@
         "high": 1230.4,
         "low": 1185.45,
         "volume": 9532084.0,
-        "amount": 82282620463.7,
-        "amplitude": 3.6,
-        "pct": -5.12,
-        "turnover": 1.31
+        "amount": null,
+        "amplitude": null,
+        "pct": -5.116,
+        "turnover": null
       },
       {
         "date": "2026-11-26",
@@ -7811,10 +7353,10 @@
         "high": 1202.31,
         "low": 1156.57,
         "volume": 8791835.0,
-        "amount": 73376738379.6,
-        "amplitude": 3.86,
-        "pct": -1.36,
-        "turnover": 1.21
+        "amount": null,
+        "amplitude": null,
+        "pct": -1.362,
+        "turnover": null
       },
       {
         "date": "2026-11-27",
@@ -7823,10 +7365,10 @@
         "high": 1347.62,
         "low": 1174.13,
         "volume": 14328750.0,
-        "amount": 131589966251.9,
-        "amplitude": 14.83,
-        "pct": 15.07,
-        "turnover": 1.97
+        "amount": null,
+        "amplitude": null,
+        "pct": 15.065,
+        "turnover": null
       },
       {
         "date": "2026-11-30",
@@ -7835,10 +7377,10 @@
         "high": 1429.61,
         "low": 1332.43,
         "volume": 16504493.0,
-        "amount": 167405514630.2,
-        "amplitude": 7.22,
-        "pct": 5.63,
-        "turnover": 2.26
+        "amount": null,
+        "amplitude": null,
+        "pct": 5.627,
+        "turnover": null
       },
       {
         "date": "2026-12-01",
@@ -7847,10 +7389,10 @@
         "high": 1407.01,
         "low": 1361.19,
         "volume": 11336928.0,
-        "amount": 115045499944.2,
-        "amplitude": 3.22,
-        "pct": -3.54,
-        "turnover": 1.56
+        "amount": null,
+        "amplitude": null,
+        "pct": -3.539,
+        "turnover": null
       },
       {
         "date": "2026-12-02",
@@ -7859,10 +7401,10 @@
         "high": 1414.9,
         "low": 1366.07,
         "volume": 10280497.0,
-        "amount": 116803601322.6,
-        "amplitude": 3.56,
+        "amount": null,
+        "amplitude": null,
         "pct": 1.9,
-        "turnover": 1.41
+        "turnover": null
       },
       {
         "date": "2026-12-03",
@@ -7871,10 +7413,10 @@
         "high": 1399.98,
         "low": 1373.1,
         "volume": 8418104.0,
-        "amount": 87249402367.4,
-        "amplitude": 1.92,
+        "amount": null,
+        "amplitude": null,
         "pct": -1.04,
-        "turnover": 1.16
+        "turnover": null
       },
       {
         "date": "2026-12-04",
@@ -7883,10 +7425,10 @@
         "high": 1416.28,
         "low": 1356.61,
         "volume": 12617246.0,
-        "amount": 125706831999.0,
-        "amplitude": 4.31,
-        "pct": -1.6,
-        "turnover": 1.73
+        "amount": null,
+        "amplitude": null,
+        "pct": -1.599,
+        "turnover": null
       },
       {
         "date": "2026-12-07",
@@ -7895,10 +7437,10 @@
         "high": 1376.64,
         "low": 1322.65,
         "volume": 9471572.0,
-        "amount": 102107566790.3,
-        "amplitude": 3.97,
-        "pct": -2.4,
-        "turnover": 1.3
+        "amount": null,
+        "amplitude": null,
+        "pct": -2.403,
+        "turnover": null
       },
       {
         "date": "2026-12-08",
@@ -7907,10 +7449,10 @@
         "high": 1385.77,
         "low": 1299.5,
         "volume": 9840840.0,
-        "amount": 101786752491.3,
-        "amplitude": 6.49,
-        "pct": 2.84,
-        "turnover": 1.35
+        "amount": null,
+        "amplitude": null,
+        "pct": 2.845,
+        "turnover": null
       },
       {
         "date": "2026-12-09",
@@ -7919,10 +7461,10 @@
         "high": 1390.46,
         "low": 1348.26,
         "volume": 9704817.0,
-        "amount": 99749829477.7,
-        "amplitude": 3.09,
-        "pct": 1.09,
-        "turnover": 1.33
+        "amount": null,
+        "amplitude": null,
+        "pct": 1.086,
+        "turnover": null
       },
       {
         "date": "2026-12-10",
@@ -7931,10 +7473,10 @@
         "high": 1475.04,
         "low": 1378.23,
         "volume": 12930014.0,
-        "amount": 132903124109.4,
-        "amplitude": 7.01,
-        "pct": 0.44,
-        "turnover": 1.77
+        "amount": null,
+        "amplitude": null,
+        "pct": 0.445,
+        "turnover": null
       },
       {
         "date": "2026-12-11",
@@ -7943,10 +7485,10 @@
         "high": 1353.99,
         "low": 1327.82,
         "volume": 16921513.0,
-        "amount": 134881270009.4,
-        "amplitude": 1.89,
-        "pct": -2.82,
-        "turnover": 2.32
+        "amount": null,
+        "amplitude": null,
+        "pct": -2.824,
+        "turnover": null
       },
       {
         "date": "2026-12-14",
@@ -7955,10 +7497,10 @@
         "high": 1355.63,
         "low": 1317.94,
         "volume": 14303542.0,
-        "amount": 99817284828.6,
-        "amplitude": 2.8,
-        "pct": -1.1,
-        "turnover": 1.96
+        "amount": null,
+        "amplitude": null,
+        "pct": -1.102,
+        "turnover": null
       },
       {
         "date": "2026-12-15",
@@ -7967,10 +7509,10 @@
         "high": 1355.27,
         "low": 1316.9,
         "volume": 10805629.0,
-        "amount": 82276309568.6,
-        "amplitude": 2.88,
-        "pct": 0.8,
-        "turnover": 1.48
+        "amount": null,
+        "amplitude": null,
+        "pct": 0.801,
+        "turnover": null
       },
       {
         "date": "2026-12-16",
@@ -7979,10 +7521,10 @@
         "high": 1373.23,
         "low": 1322.8,
         "volume": 11202453.0,
-        "amount": 96957206128.3,
-        "amplitude": 3.75,
-        "pct": 0.0,
-        "turnover": 1.54
+        "amount": null,
+        "amplitude": null,
+        "pct": -0.001,
+        "turnover": null
       },
       {
         "date": "2026-12-17",
@@ -7991,10 +7533,10 @@
         "high": 1357.05,
         "low": 1334.18,
         "volume": 9805536.0,
-        "amount": 83927088049.6,
-        "amplitude": 1.7,
-        "pct": -0.27,
-        "turnover": 1.35
+        "amount": null,
+        "amplitude": null,
+        "pct": -0.273,
+        "turnover": null
       },
       {
         "date": "2026-12-18",
@@ -8003,10 +7545,10 @@
         "high": 1365.13,
         "low": 1336.54,
         "volume": 11120649.0,
-        "amount": 85297807340.6,
-        "amplitude": 2.13,
-        "pct": 0.28,
-        "turnover": 1.53
+        "amount": null,
+        "amplitude": null,
+        "pct": 0.282,
+        "turnover": null
       },
       {
         "date": "2026-12-21",
@@ -8015,10 +7557,10 @@
         "high": 1348.73,
         "low": 1329.88,
         "volume": 9781668.0,
-        "amount": 79436318669.6,
-        "amplitude": 1.4,
-        "pct": -1.04,
-        "turnover": 1.34
+        "amount": null,
+        "amplitude": null,
+        "pct": -1.036,
+        "turnover": null
       },
       {
         "date": "2026-12-22",
@@ -8027,10 +7569,10 @@
         "high": 1334.82,
         "low": 1277.25,
         "volume": 11251900.0,
-        "amount": 87603294703.9,
-        "amplitude": 4.33,
-        "pct": -3.73,
-        "turnover": 1.54
+        "amount": null,
+        "amplitude": null,
+        "pct": -3.732,
+        "turnover": null
       },
       {
         "date": "2026-12-23",
@@ -8039,10 +7581,10 @@
         "high": 1289.87,
         "low": 1242.98,
         "volume": 9946378.0,
-        "amount": 79080744894.6,
-        "amplitude": 3.66,
-        "pct": -2.67,
-        "turnover": 1.36
+        "amount": null,
+        "amplitude": null,
+        "pct": -2.666,
+        "turnover": null
       },
       {
         "date": "2026-12-24",
@@ -8051,10 +7593,10 @@
         "high": 1266.48,
         "low": 1233.85,
         "volume": 9299192.0,
-        "amount": 73070259098.4,
-        "amplitude": 2.62,
-        "pct": 1.35,
-        "turnover": 1.28
+        "amount": null,
+        "amplitude": null,
+        "pct": 1.352,
+        "turnover": null
       },
       {
         "date": "2026-12-25",
@@ -8063,10 +7605,10 @@
         "high": 1266.81,
         "low": 1219.84,
         "volume": 9324841.0,
-        "amount": 72665329731.2,
-        "amplitude": 3.72,
-        "pct": -2.25,
-        "turnover": 1.28
+        "amount": null,
+        "amplitude": null,
+        "pct": -2.252,
+        "turnover": null
       },
       {
         "date": "2026-12-28",
@@ -8075,13 +7617,29 @@
         "high": 1237.43,
         "low": 1208.5,
         "volume": 8145159.0,
-        "amount": 61125312689.1,
-        "amplitude": 2.34,
-        "pct": -1.83,
-        "turnover": 1.12
+        "amount": null,
+        "amplitude": null,
+        "pct": -1.826,
+        "turnover": null
+      },
+      {
+        "date": "2026-12-29",
+        "open": 1218.22,
+        "close": 1216.62,
+        "high": 1239.21,
+        "low": 1208.17,
+        "volume": 8433088.0,
+        "amount": null,
+        "amplitude": null,
+        "pct": 0.375,
+        "turnover": null
       }
     ]
   },
-  "errors": [],
+  "errors": [
+    "limit_down_count",
+    "sectors:industry",
+    "sectors:concept"
+  ],
   "klines_note": "仅保留最近 120 个交易日"
 }
