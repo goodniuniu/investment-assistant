@@ -1,353 +1,364 @@
 {
-  "generated_at": "2026-12-30T02:16:12+08:00",
-  "trade_date": "2026-12-29",
+  "generated_at": "2026-12-31T01:55:32+08:00",
+  "trade_date": "2026-12-30",
   "indexes": [
     {
       "code": "000001",
       "name": "上证指数",
-      "price": 3562.5,
-      "pct": 0.25,
-      "change": 8.83,
-      "volume": 400978698.0,
-      "amount": 528167810588.3,
-      "up": 1414.0,
-      "down": 867.0,
-      "flat": 73.0
+      "price": 3583.57,
+      "pct": 0.59,
+      "change": 21.07,
+      "volume": 441883803.0,
+      "amount": 571047234441.4,
+      "up": 721.0,
+      "down": 1582.0,
+      "flat": 54.0
     },
     {
       "code": "399001",
       "name": "深证成指",
-      "price": 10317.81,
-      "pct": 0.42,
-      "change": 42.93,
-      "volume": 483071637.0,
-      "amount": 636392319254.3942,
-      "up": 1931.0,
-      "down": 929.0,
-      "flat": 79.0
+      "price": 10324.18,
+      "pct": 0.06,
+      "change": 6.37,
+      "volume": 542339691.0,
+      "amount": 679158683705.7461,
+      "up": 613.0,
+      "down": 2294.0,
+      "flat": 30.0
     },
     {
       "code": "399006",
       "name": "创业板指",
-      "price": 2199.48,
-      "pct": 0.23,
-      "change": 5.08,
-      "volume": 140296083.0,
-      "amount": 284854484015.42,
-      "up": 1053.0,
-      "down": 343.0,
-      "flat": 17.0
+      "price": 2195.34,
+      "pct": -0.19,
+      "change": -4.14,
+      "volume": 149984450.0,
+      "amount": 290886265805.15,
+      "up": 162.0,
+      "down": 1246.0,
+      "flat": 4.0
     },
     {
       "code": "000688",
       "name": "科创50",
-      "price": 1216.62,
-      "pct": 0.38,
-      "change": 4.55,
-      "volume": 8433088.0,
-      "amount": 65103736948.0,
-      "up": 22.0,
-      "down": 28.0,
+      "price": 1217.91,
+      "pct": 0.11,
+      "change": 1.29,
+      "volume": 8252580.0,
+      "amount": 63186477070.6,
+      "up": 20.0,
+      "down": 30.0,
       "flat": 0.0
     },
     {
       "code": "000300",
       "name": "沪深300",
-      "price": 3912.01,
-      "pct": 0.31,
-      "change": 12.05,
-      "volume": 150183287.0,
-      "amount": 323517023922.4,
-      "up": 144.0,
-      "down": 147.0,
-      "flat": 9.0
+      "price": 3950.52,
+      "pct": 0.98,
+      "change": 38.51,
+      "volume": 176418384.0,
+      "amount": 360094702906.4,
+      "up": 204.0,
+      "down": 93.0,
+      "flat": 3.0
     },
     {
       "code": "399905",
       "name": "中证 500",
-      "price": 6316.01,
-      "pct": 0.06,
-      "change": 4.05,
-      "volume": 118110547.0,
-      "amount": 193422316415.7,
-      "up": 220.0,
-      "down": 270.0,
+      "price": 6311.39,
+      "pct": -0.07,
+      "change": -4.62,
+      "volume": 127261587.0,
+      "amount": 204493490621.0,
+      "up": 253.0,
+      "down": 237.0,
       "flat": 10.0
     },
     {
       "code": "399852",
       "name": "中证1000",
-      "price": 5933.72,
-      "pct": 0.61,
-      "change": 36.01,
-      "volume": 180426990.0,
-      "amount": 244646548971.6,
-      "up": 563.0,
-      "down": 410.0,
-      "flat": 27.0
+      "price": 5879.39,
+      "pct": -0.92,
+      "change": -54.33,
+      "volume": 206969451.0,
+      "amount": 269165263855.6,
+      "up": 346.0,
+      "down": 641.0,
+      "flat": 13.0
     },
     {
       "code": "000016",
       "name": "上证50",
-      "price": 2756.52,
-      "pct": 0.28,
-      "change": 7.58,
-      "volume": 31183224.0,
-      "amount": 90971604078.8,
-      "up": 26.0,
-      "down": 21.0,
-      "flat": 3.0
+      "price": 2794.98,
+      "pct": 1.4,
+      "change": 38.46,
+      "volume": 38777269.0,
+      "amount": 104545757702.2,
+      "up": 38.0,
+      "down": 11.0,
+      "flat": 1.0
     }
   ],
   "breadth": {
-    "up": 3345,
-    "down": 1796,
-    "flat": 152,
-    "total": 5293,
-    "up_ratio": 63.2,
-    "up_down_ratio": 1.862
+    "up": 1334,
+    "down": 3876,
+    "flat": 84,
+    "total": 5294,
+    "up_ratio": 25.2,
+    "up_down_ratio": 0.344
   },
-  "amount_total": 1164560129842.694,
+  "amount_total": 1250205918147.146,
   "limit_up": {
-    "count": 60,
-    "max_streak": 4,
+    "count": 41,
+    "max_streak": 3,
     "industries": [
       {
-        "name": "汽车零部",
+        "name": "电池",
         "count": 7
       },
       {
-        "name": "软件开发",
-        "count": 7
-      },
-      {
-        "name": "计算机设",
-        "count": 5
-      },
-      {
-        "name": "通用设备",
-        "count": 4
-      },
-      {
-        "name": "IT服务Ⅱ",
-        "count": 4
-      },
-      {
-        "name": "通信设备",
-        "count": 3
-      },
-      {
-        "name": "专用设备",
+        "name": "小金属",
         "count": 3
       },
       {
         "name": "房地产开",
         "count": 2
+      },
+      {
+        "name": "IT服务Ⅱ",
+        "count": 2
+      },
+      {
+        "name": "软件开发",
+        "count": 2
+      },
+      {
+        "name": "专业工程",
+        "count": 2
+      },
+      {
+        "name": "装修建材",
+        "count": 2
+      },
+      {
+        "name": "装修装饰",
+        "count": 1
       }
     ],
     "list": [
       {
-        "code": "002912",
-        "name": "中新赛克",
-        "streak": 1,
-        "industry": "计算机设"
-      },
-      {
-        "code": "605255",
-        "name": "天普股份",
-        "streak": 1,
-        "industry": "汽车零部"
-      },
-      {
-        "code": "003016",
-        "name": "欣贺股份",
-        "streak": 2,
-        "industry": "服装家纺"
-      },
-      {
-        "code": "002593",
-        "name": "日上集团",
-        "streak": 1,
-        "industry": "汽车零部"
-      },
-      {
-        "code": "002583",
-        "name": "海能达",
-        "streak": 1,
-        "industry": "通信设备"
-      },
-      {
-        "code": "000721",
-        "name": "西安饮食",
-        "streak": 1,
-        "industry": "酒店餐饮"
-      },
-      {
-        "code": "603169",
-        "name": "兰石重装",
-        "streak": 2,
-        "industry": "专用设备"
-      },
-      {
-        "code": "603052",
-        "name": "可川科技",
-        "streak": 1,
-        "industry": "消费电子"
-      },
-      {
-        "code": "002819",
-        "name": "东方中科",
-        "streak": 1,
-        "industry": "通用设备"
-      },
-      {
-        "code": "002439",
-        "name": "启明星辰",
-        "streak": 1,
-        "industry": "软件开发"
-      },
-      {
-        "code": "000032",
-        "name": "深桑达Ａ",
-        "streak": 1,
-        "industry": "专业工程"
-      },
-      {
-        "code": "300996",
-        "name": "普联软件",
-        "streak": 1,
-        "industry": "软件开发"
-      },
-      {
-        "code": "002829",
-        "name": "星网宇达",
-        "streak": 1,
-        "industry": "航天装备"
-      },
-      {
-        "code": "002935",
-        "name": "天奥电子",
-        "streak": 1,
-        "industry": "军工电子"
-      },
-      {
-        "code": "002212",
-        "name": "天融信",
-        "streak": 4,
-        "industry": "软件开发"
-      },
-      {
-        "code": "003029",
-        "name": "吉大正元",
-        "streak": 1,
-        "industry": "软件开发"
-      },
-      {
-        "code": "688561",
-        "name": "奇安信-U",
-        "streak": 1,
-        "industry": "软件开发"
-      },
-      {
-        "code": "300779",
-        "name": "惠城环保",
-        "streak": 1,
-        "industry": "环境治理"
-      },
-      {
-        "code": "002708",
-        "name": "光洋股份",
-        "streak": 1,
-        "industry": "汽车零部"
-      },
-      {
-        "code": "603370",
-        "name": "华新精科",
-        "streak": 1,
-        "industry": "电机Ⅱ"
-      },
-      {
-        "code": "002520",
-        "name": "日发精机",
-        "streak": 2,
-        "industry": "通用设备"
-      },
-      {
-        "code": "002048",
-        "name": "宁波华翔",
-        "streak": 1,
-        "industry": "汽车零部"
-      },
-      {
-        "code": "601858",
-        "name": "中国科传",
-        "streak": 1,
-        "industry": "出版"
-      },
-      {
-        "code": "002491",
-        "name": "通鼎互联",
-        "streak": 2,
-        "industry": "通信设备"
-      },
-      {
-        "code": "002396",
-        "name": "星网锐捷",
-        "streak": 1,
-        "industry": "通信设备"
-      },
-      {
-        "code": "600665",
-        "name": "天地源",
+        "code": "000402",
+        "name": "金 融 街",
         "streak": 2,
         "industry": "房地产开"
       },
       {
-        "code": "600706",
-        "name": "曲江文旅",
+        "code": "002482",
+        "name": "广田集团",
         "streak": 1,
-        "industry": "旅游及景"
+        "industry": "装修装饰"
       },
       {
-        "code": "002197",
-        "name": "证通电子",
+        "code": "002543",
+        "name": "万和电气",
+        "streak": 1,
+        "industry": "厨卫电器"
+      },
+      {
+        "code": "002912",
+        "name": "中新赛克",
+        "streak": 2,
+        "industry": "计算机设"
+      },
+      {
+        "code": "600665",
+        "name": "天地源",
+        "streak": 3,
+        "industry": "房地产开"
+      },
+      {
+        "code": "000590",
+        "name": "古汉医药",
+        "streak": 2,
+        "industry": "中药Ⅱ"
+      },
+      {
+        "code": "600881",
+        "name": "亚泰集团",
+        "streak": 1,
+        "industry": "综合Ⅱ"
+      },
+      {
+        "code": "002474",
+        "name": "榕基软件",
         "streak": 1,
         "industry": "IT服务Ⅱ"
       },
       {
-        "code": "603926",
-        "name": "铁流股份",
-        "streak": 1,
-        "industry": "汽车零部"
+        "code": "300779",
+        "name": "惠城环保",
+        "streak": 2,
+        "industry": "环境治理"
       },
       {
-        "code": "002553",
-        "name": "南方精工",
+        "code": "003029",
+        "name": "吉大正元",
+        "streak": 2,
+        "industry": "软件开发"
+      },
+      {
+        "code": "600850",
+        "name": "电科数字",
         "streak": 1,
-        "industry": "汽车零部"
+        "industry": "IT服务Ⅱ"
+      },
+      {
+        "code": "605366",
+        "name": "宏柏新材",
+        "streak": 1,
+        "industry": "化学制品"
+      },
+      {
+        "code": "601068",
+        "name": "中铝国际",
+        "streak": 1,
+        "industry": "专业工程"
+      },
+      {
+        "code": "002116",
+        "name": "中国海诚",
+        "streak": 1,
+        "industry": "专业工程"
+      },
+      {
+        "code": "600241",
+        "name": "时代万恒",
+        "streak": 1,
+        "industry": "电池"
+      },
+      {
+        "code": "000151",
+        "name": "中成股份",
+        "streak": 1,
+        "industry": "贸易Ⅱ"
+      },
+      {
+        "code": "300374",
+        "name": "中铁装配",
+        "streak": 1,
+        "industry": "装修建材"
+      },
+      {
+        "code": "000717",
+        "name": "中南股份",
+        "streak": 1,
+        "industry": "普钢"
+      },
+      {
+        "code": "603876",
+        "name": "鼎胜新材",
+        "streak": 1,
+        "industry": "工业金属"
+      },
+      {
+        "code": "601106",
+        "name": "中国一重",
+        "streak": 1,
+        "industry": "专用设备"
+      },
+      {
+        "code": "600654",
+        "name": "中安科",
+        "streak": 1,
+        "industry": "专业服务"
+      },
+      {
+        "code": "603458",
+        "name": "勘设股份",
+        "streak": 1,
+        "industry": "工程咨询"
+      },
+      {
+        "code": "000839",
+        "name": "国安股份",
+        "streak": 1,
+        "industry": "通信服务"
+      },
+      {
+        "code": "002439",
+        "name": "启明星辰",
+        "streak": 2,
+        "industry": "软件开发"
+      },
+      {
+        "code": "002105",
+        "name": "信隆健康",
+        "streak": 1,
+        "industry": "摩托车及"
+      },
+      {
+        "code": "002972",
+        "name": "科安达",
+        "streak": 1,
+        "industry": "轨交设备"
+      },
+      {
+        "code": "301292",
+        "name": "海科新源",
+        "streak": 1,
+        "industry": "电池"
+      },
+      {
+        "code": "001306",
+        "name": "夏厦精密",
+        "streak": 1,
+        "industry": "通用设备"
+      },
+      {
+        "code": "603906",
+        "name": "龙蟠科技",
+        "streak": 1,
+        "industry": "电池"
+      },
+      {
+        "code": "002805",
+        "name": "丰元股份",
+        "streak": 1,
+        "industry": "电池"
       }
     ]
   },
-  "limit_down": null,
+  "limit_down": {
+    "count": 79,
+    "count_10": 77,
+    "count_20": 2
+  },
   "fund_flow": [
     {
-      "date": "2026-12-29",
-      "main": 8273848832.0,
-      "small": 1268502528.0,
-      "mid": -9542356992.0,
-      "big": 96649216.0,
-      "huge": 8177199616.0
+      "date": "2026-12-30",
+      "main": -16545968384.0,
+      "small": 15732850688.0,
+      "mid": 813121536.0,
+      "big": -8695214080.0,
+      "huge": -7850754304.0
     }
   ],
   "margin": {
     "latest": {
-      "date": "2026-12-28",
-      "financing_balance": 2160006812639.0,
-      "financing_net_buy": -4510548239.0,
-      "float_cap": 86281763239324.61,
-      "balance_ratio": 2.503434
+      "date": "2026-12-29",
+      "financing_balance": 2159132159279.0,
+      "financing_net_buy": -874653360.0,
+      "float_cap": 86582020709058.97,
+      "balance_ratio": 2.493742
     },
     "series": [
+      {
+        "date": "2026-12-29",
+        "financing_balance": 2159132159279.0,
+        "financing_net_buy": -874653360.0,
+        "float_cap": 86582020709058.97,
+        "balance_ratio": 2.493742
+      },
       {
         "date": "2026-12-28",
         "financing_balance": 2160006812639.0,
@@ -410,34 +421,457 @@
         "financing_net_buy": -646533963.0,
         "float_cap": 88459520953547.0,
         "balance_ratio": 2.487711
-      },
-      {
-        "date": "2026-12-15",
-        "financing_balance": 2201263855682.0,
-        "financing_net_buy": -59133050.0,
-        "float_cap": 88578443024789.89,
-        "balance_ratio": 2.485101
       }
     ]
   },
   "sectors": {
-    "industry": null,
-    "concept": null
+    "industry": [
+      {
+        "code": "BK1623",
+        "name": "钼",
+        "pct": 8.32,
+        "main_flow": 331586904.0,
+        "up": 3.0,
+        "down": 0.0,
+        "leader": "盛龙股份",
+        "leader_pct": 9.99,
+        "leader_code": "001257"
+      },
+      {
+        "code": "BK1625",
+        "name": "钨",
+        "pct": 5.94,
+        "main_flow": 672091360.0,
+        "up": 4.0,
+        "down": 0.0,
+        "leader": "章源钨业",
+        "leader_pct": 10.01,
+        "leader_code": "002378"
+      },
+      {
+        "code": "BK1412",
+        "name": "氨纶",
+        "pct": 4.57,
+        "main_flow": 11911199.0,
+        "up": 2.0,
+        "down": 0.0,
+        "leader": "华峰化学",
+        "leader_pct": 6.01,
+        "leader_code": "002064"
+      },
+      {
+        "code": "BK1369",
+        "name": "长材",
+        "pct": 4.46,
+        "main_flow": 26516345.0,
+        "up": 3.0,
+        "down": 0.0,
+        "leader": "中南股份",
+        "leader_pct": 10.0,
+        "leader_code": "000717"
+      },
+      {
+        "code": "BK1302",
+        "name": "电池化学品",
+        "pct": 3.25,
+        "main_flow": 2017822048.0,
+        "up": 38.0,
+        "down": 7.0,
+        "leader": "龙蟠科技",
+        "leader_pct": 10.0,
+        "leader_code": "603906"
+      },
+      {
+        "code": "BK1296",
+        "name": "视频媒体",
+        "pct": 3.03,
+        "main_flow": 96504735.0,
+        "up": 1.0,
+        "down": 0.0,
+        "leader": "芒果超媒",
+        "leader_pct": 3.02,
+        "leader_code": "300413"
+      },
+      {
+        "code": "BK1626",
+        "name": "稀土",
+        "pct": 2.9,
+        "main_flow": 599975552.0,
+        "up": 4.0,
+        "down": 0.0,
+        "leader": "盛和资源",
+        "leader_pct": 5.64,
+        "leader_code": "600392"
+      },
+      {
+        "code": "BK1515",
+        "name": "粮食种植",
+        "pct": 2.84,
+        "main_flow": -21369374.0,
+        "up": 2.0,
+        "down": 0.0,
+        "leader": "北大荒",
+        "leader_pct": 4.7,
+        "leader_code": "600598"
+      },
+      {
+        "code": "BK1027",
+        "name": "小金属",
+        "pct": 2.55,
+        "main_flow": 1539848496.0,
+        "up": 20.0,
+        "down": 6.0,
+        "leader": "盛龙股份",
+        "leader_pct": 9.99,
+        "leader_code": "001257"
+      },
+      {
+        "code": "BK1506",
+        "name": "农业综合Ⅲ",
+        "pct": 2.54,
+        "main_flow": 19846144.0,
+        "up": 3.0,
+        "down": 0.0,
+        "leader": "润农节水",
+        "leader_pct": 3.5,
+        "leader_code": "920964"
+      },
+      {
+        "code": "BK1257",
+        "name": "农业综合Ⅱ",
+        "pct": 2.54,
+        "main_flow": 19846144.0,
+        "up": 3.0,
+        "down": 0.0,
+        "leader": "润农节水",
+        "leader_pct": 3.5,
+        "leader_code": "920964"
+      },
+      {
+        "code": "BK1347",
+        "name": "纺织鞋类制造",
+        "pct": 2.28,
+        "main_flow": -1495843.0,
+        "up": 1.0,
+        "down": 0.0,
+        "leader": "华利集团",
+        "leader_pct": 2.28,
+        "leader_code": "300979"
+      },
+      {
+        "code": "BK1482",
+        "name": "航运",
+        "pct": 2.19,
+        "main_flow": 106803680.0,
+        "up": 16.0,
+        "down": 3.0,
+        "leader": "海通发展",
+        "leader_pct": 8.5,
+        "leader_code": "603162"
+      },
+      {
+        "code": "BK1475",
+        "name": "国际工程",
+        "pct": 2.06,
+        "main_flow": 3852068.0,
+        "up": 4.0,
+        "down": 0.0,
+        "leader": "中材国际",
+        "leader_pct": 2.78,
+        "leader_code": "600970"
+      },
+      {
+        "code": "BK1345",
+        "name": "商业地产",
+        "pct": 2.03,
+        "main_flow": 26725228.0,
+        "up": 7.0,
+        "down": 3.0,
+        "leader": "金 融 街",
+        "leader_pct": 10.12,
+        "leader_code": "000402"
+      },
+      {
+        "code": "BK1485",
+        "name": "铁路运输",
+        "pct": 1.88,
+        "main_flow": 115982896.0,
+        "up": 6.0,
+        "down": 0.0,
+        "leader": "京沪高铁",
+        "leader_pct": 2.68,
+        "leader_code": "601816"
+      },
+      {
+        "code": "BK1587",
+        "name": "电信运营商",
+        "pct": 1.82,
+        "main_flow": 39892832.0,
+        "up": 3.0,
+        "down": 0.0,
+        "leader": "中国联通",
+        "leader_pct": 2.1,
+        "leader_code": "600050"
+      },
+      {
+        "code": "BK0450",
+        "name": "航运港口",
+        "pct": 1.74,
+        "main_flow": 44688112.0,
+        "up": 32.0,
+        "down": 5.0,
+        "leader": "海通发展",
+        "leader_pct": 8.5,
+        "leader_code": "603162"
+      },
+      {
+        "code": "BK1610",
+        "name": "股份制银行Ⅲ",
+        "pct": 1.71,
+        "main_flow": 365347872.0,
+        "up": 9.0,
+        "down": 0.0,
+        "leader": "浦发银行",
+        "leader_pct": 3.34,
+        "leader_code": "600000"
+      },
+      {
+        "code": "BK1226",
+        "name": "普钢",
+        "pct": 1.67,
+        "main_flow": 153370960.0,
+        "up": 19.0,
+        "down": 3.0,
+        "leader": "中南股份",
+        "leader_pct": 10.0,
+        "leader_code": "000717"
+      }
+    ],
+    "concept": [
+      {
+        "code": "BK1051",
+        "name": "昨日连板_含一字",
+        "pct": 2.7,
+        "main_flow": -797413040.0,
+        "up": 6.0,
+        "down": 4.0,
+        "leader": "天地源",
+        "leader_pct": 10.04,
+        "leader_code": "600665"
+      },
+      {
+        "code": "BK0505",
+        "name": "中字头",
+        "pct": 2.09,
+        "main_flow": 1872374784.0,
+        "up": 82.0,
+        "down": 17.0,
+        "leader": "中铝国际",
+        "leader_pct": 10.08,
+        "leader_code": "601068"
+      },
+      {
+        "code": "BK1666",
+        "name": "大盘价值",
+        "pct": 2.0,
+        "main_flow": 2138595328.0,
+        "up": 60.0,
+        "down": 5.0,
+        "leader": "天赐材料",
+        "leader_pct": 7.15,
+        "leader_code": "002709"
+      },
+      {
+        "code": "BK1139",
+        "name": "中特估",
+        "pct": 1.78,
+        "main_flow": 2220617472.0,
+        "up": 73.0,
+        "down": 7.0,
+        "leader": "电科数字",
+        "leader_pct": 9.99,
+        "leader_code": "600850"
+      },
+      {
+        "code": "BK1645",
+        "name": "昨日打二板以上表现",
+        "pct": 1.76,
+        "main_flow": -441625808.0,
+        "up": 1.0,
+        "down": 0.0,
+        "leader": "天融信",
+        "leader_pct": 1.76,
+        "leader_code": "002212"
+      },
+      {
+        "code": "BK0718",
+        "name": "证金持股",
+        "pct": 1.54,
+        "main_flow": 1746856704.0,
+        "up": 32.0,
+        "down": 3.0,
+        "leader": "中煤能源",
+        "leader_pct": 4.62,
+        "leader_code": "601898"
+      },
+      {
+        "code": "BK1757",
+        "name": "2026三季报扭亏",
+        "pct": 1.49,
+        "main_flow": 96606880.0,
+        "up": 6.0,
+        "down": 9.0,
+        "leader": "海科新源",
+        "leader_pct": 19.99,
+        "leader_code": "301292"
+      },
+      {
+        "code": "BK0979",
+        "name": "低碳冶金",
+        "pct": 1.46,
+        "main_flow": 46848736.0,
+        "up": 6.0,
+        "down": 1.0,
+        "leader": "宝钢股份",
+        "leader_pct": 3.88,
+        "leader_code": "600019"
+      },
+      {
+        "code": "BK1636",
+        "name": "红利破净股",
+        "pct": 1.41,
+        "main_flow": 1044524288.0,
+        "up": 43.0,
+        "down": 4.0,
+        "leader": "宝钢股份",
+        "leader_pct": 3.88,
+        "leader_code": "600019"
+      },
+      {
+        "code": "BK1640",
+        "name": "价值股",
+        "pct": 1.35,
+        "main_flow": 614005248.0,
+        "up": 82.0,
+        "down": 16.0,
+        "leader": "晋控煤业",
+        "leader_pct": 5.49,
+        "leader_code": "601001"
+      },
+      {
+        "code": "BK0816",
+        "name": "昨日连板",
+        "pct": 1.29,
+        "main_flow": -780356480.0,
+        "up": 4.0,
+        "down": 4.0,
+        "leader": "天地源",
+        "leader_pct": 10.04,
+        "leader_code": "600665"
+      },
+      {
+        "code": "BK1641",
+        "name": "红利股",
+        "pct": 1.2,
+        "main_flow": 805277440.0,
+        "up": 81.0,
+        "down": 18.0,
+        "leader": "中国外运",
+        "leader_pct": 5.68,
+        "leader_code": "601598"
+      },
+      {
+        "code": "BK1000",
+        "name": "宁组合",
+        "pct": 1.15,
+        "main_flow": 2403853056.0,
+        "up": 13.0,
+        "down": 11.0,
+        "leader": "恩捷股份",
+        "leader_pct": 10.01,
+        "leader_code": "002812"
+      },
+      {
+        "code": "BK0611",
+        "name": "上证50_",
+        "pct": 1.12,
+        "main_flow": 1875461888.0,
+        "up": 38.0,
+        "down": 11.0,
+        "leader": "中国船舶",
+        "leader_pct": 3.86,
+        "leader_code": "600150"
+      },
+      {
+        "code": "BK1662",
+        "name": "权重股",
+        "pct": 1.08,
+        "main_flow": 1297587712.0,
+        "up": 37.0,
+        "down": 13.0,
+        "leader": "比亚迪",
+        "leader_pct": 5.3,
+        "leader_code": "002594"
+      },
+      {
+        "code": "BK0519",
+        "name": "稀缺资源",
+        "pct": 1.06,
+        "main_flow": 1334736384.0,
+        "up": 56.0,
+        "down": 20.0,
+        "leader": "章源钨业",
+        "leader_pct": 10.01,
+        "leader_code": "002378"
+      },
+      {
+        "code": "BK0612",
+        "name": "上证180_",
+        "pct": 1.0,
+        "main_flow": 1800673792.0,
+        "up": 134.0,
+        "down": 44.0,
+        "leader": "中远海能",
+        "leader_pct": 7.65,
+        "leader_code": "600026"
+      },
+      {
+        "code": "BK1743",
+        "name": "券商金股",
+        "pct": 1.0,
+        "main_flow": 837770496.0,
+        "up": 25.0,
+        "down": 9.0,
+        "leader": "招商轮船",
+        "leader_pct": 7.02,
+        "leader_code": "601872"
+      },
+      {
+        "code": "BK0999",
+        "name": "茅指数",
+        "pct": 0.94,
+        "main_flow": 2807455232.0,
+        "up": 29.0,
+        "down": 13.0,
+        "leader": "比亚迪",
+        "leader_pct": 5.3,
+        "leader_code": "002594"
+      },
+      {
+        "code": "BK0868",
+        "name": "GDR",
+        "pct": 0.93,
+        "main_flow": 127862400.0,
+        "up": 7.0,
+        "down": 2.0,
+        "leader": "中国太保",
+        "leader_pct": 2.66,
+        "leader_code": "601601"
+      }
+    ]
   },
   "klines": {
     "1.000001": [
-      {
-        "date": "2026-07-07",
-        "open": 4019.49,
-        "close": 3990.24,
-        "high": 4028.51,
-        "low": 3971.71,
-        "volume": 514453091.0,
-        "amount": 1196371087894.4,
-        "amplitude": 1.41,
-        "pct": -1.26,
-        "turnover": 1.06
-      },
       {
         "date": "2026-07-08",
         "open": 3996.81,
@@ -445,7 +879,7 @@
         "high": 4016.03,
         "low": 3967.91,
         "volume": 496229374.0,
-        "amount": 1192355798215.7,
+        "amount": 1192355798215.0,
         "amplitude": 1.21,
         "pct": -0.49,
         "turnover": 1.02
@@ -457,7 +891,7 @@
         "high": 4040.54,
         "low": 3938.88,
         "volume": 553063980.0,
-        "amount": 1364176552620.6,
+        "amount": 1364176552620.0,
         "amplitude": 2.56,
         "pct": 1.65,
         "turnover": 1.14
@@ -469,7 +903,7 @@
         "high": 4074.83,
         "low": 3995.81,
         "volume": 627450065.0,
-        "amount": 1563108691542.7,
+        "amount": 1563108691542.0,
         "amplitude": 1.96,
         "pct": -1.0,
         "turnover": 1.29
@@ -493,7 +927,7 @@
         "high": 3967.13,
         "low": 3869.3,
         "volume": 579982052.0,
-        "amount": 1271796839678.5,
+        "amount": 1271796839678.0,
         "amplitude": 2.5,
         "pct": 1.36,
         "turnover": 1.19
@@ -505,7 +939,7 @@
         "high": 3981.67,
         "low": 3943.7,
         "volume": 576209492.0,
-        "amount": 1226298269897.2,
+        "amount": 1226298269897.0,
         "amplitude": 0.96,
         "pct": -0.29,
         "turnover": 1.18
@@ -517,7 +951,7 @@
         "high": 3940.45,
         "low": 3867.6,
         "volume": 535281873.0,
-        "amount": 1124208166213.8,
+        "amount": 1124208166213.0,
         "amplitude": 1.84,
         "pct": -1.85,
         "turnover": 1.1
@@ -529,7 +963,7 @@
         "high": 3869.21,
         "low": 3745.17,
         "volume": 650450984.0,
-        "amount": 1246445452836.3,
+        "amount": 1246445452836.0,
         "amplitude": 3.19,
         "pct": -3.05,
         "turnover": 1.34
@@ -541,7 +975,7 @@
         "high": 3831.66,
         "low": 3741.11,
         "volume": 709234069.0,
-        "amount": 1294651895844.7,
+        "amount": 1294651895844.0,
         "amplitude": 2.41,
         "pct": 0.85,
         "turnover": 1.46
@@ -553,7 +987,7 @@
         "high": 3864.6,
         "low": 3743.36,
         "volume": 735021925.0,
-        "amount": 1396517619563.9,
+        "amount": 1396517619563.0,
         "amplitude": 3.19,
         "pct": 1.79,
         "turnover": 1.51
@@ -577,7 +1011,7 @@
         "high": 3878.83,
         "low": 3851.71,
         "volume": 562122601.0,
-        "amount": 1025875517700.1,
+        "amount": 1025875517700.0,
         "amplitude": 0.7,
         "pct": 0.25,
         "turnover": 1.15
@@ -589,7 +1023,7 @@
         "high": 3861.04,
         "low": 3808.64,
         "volume": 508203905.0,
-        "amount": 915366398292.6,
+        "amount": 915366398292.0,
         "amplitude": 1.35,
         "pct": -1.61,
         "turnover": 1.04
@@ -601,7 +1035,7 @@
         "high": 3858.31,
         "low": 3793.45,
         "volume": 504879454.0,
-        "amount": 1031312143065.2,
+        "amount": 1031312143065.0,
         "amplitude": 1.7,
         "pct": 1.15,
         "turnover": 1.04
@@ -613,7 +1047,7 @@
         "high": 3844.01,
         "low": 3797.37,
         "volume": 494829126.0,
-        "amount": 949683080126.4,
+        "amount": 949683080126.0,
         "amplitude": 1.21,
         "pct": -1.16,
         "turnover": 1.02
@@ -625,7 +1059,7 @@
         "high": 3845.77,
         "low": 3782.48,
         "volume": 571226391.0,
-        "amount": 1087407759096.1,
+        "amount": 1087407759096.0,
         "amplitude": 1.66,
         "pct": 0.4,
         "turnover": 1.17
@@ -637,7 +1071,7 @@
         "high": 3839.34,
         "low": 3767.5,
         "volume": 592298923.0,
-        "amount": 1106477266461.8,
+        "amount": 1106477266461.0,
         "amplitude": 1.88,
         "pct": -0.62,
         "turnover": 1.22
@@ -649,7 +1083,7 @@
         "high": 3847.09,
         "low": 3822.37,
         "volume": 597529427.0,
-        "amount": 1187681546393.3,
+        "amount": 1187681546393.0,
         "amplitude": 0.65,
         "pct": 0.72,
         "turnover": 1.23
@@ -661,7 +1095,7 @@
         "high": 3827.64,
         "low": 3797.64,
         "volume": 524516960.0,
-        "amount": 952256890102.3,
+        "amount": 952256890102.0,
         "amplitude": 0.78,
         "pct": -0.59,
         "turnover": 1.08
@@ -673,7 +1107,7 @@
         "high": 3831.94,
         "low": 3799.52,
         "volume": 540324922.0,
-        "amount": 1008382536905.4,
+        "amount": 1008382536905.0,
         "amplitude": 0.85,
         "pct": 0.33,
         "turnover": 1.11
@@ -697,7 +1131,7 @@
         "high": 3902.05,
         "low": 3864.27,
         "volume": 588555280.0,
-        "amount": 1166818677225.2,
+        "amount": 1166818677225.0,
         "amplitude": 0.97,
         "pct": 0.57,
         "turnover": 1.21
@@ -709,7 +1143,7 @@
         "high": 3940.93,
         "low": 3885.62,
         "volume": 564988582.0,
-        "amount": 1209543573294.4,
+        "amount": 1209543573294.0,
         "amplitude": 1.42,
         "pct": 1.02,
         "turnover": 1.16
@@ -721,7 +1155,7 @@
         "high": 3967.59,
         "low": 3938.63,
         "volume": 542118110.0,
-        "amount": 1166893282353.8,
+        "amount": 1166893282353.0,
         "amplitude": 0.74,
         "pct": 0.67,
         "turnover": 1.11
@@ -733,7 +1167,7 @@
         "high": 3966.39,
         "low": 3930.64,
         "volume": 529490944.0,
-        "amount": 1066737091823.1,
+        "amount": 1066737091823.0,
         "amplitude": 0.9,
         "pct": -0.82,
         "turnover": 1.09
@@ -745,7 +1179,7 @@
         "high": 3950.62,
         "low": 3927.55,
         "volume": 503257011.0,
-        "amount": 986122393817.1,
+        "amount": 986122393817.0,
         "amplitude": 0.59,
         "pct": 0.32,
         "turnover": 1.03
@@ -757,7 +1191,7 @@
         "high": 3968.48,
         "low": 3924.64,
         "volume": 572793677.0,
-        "amount": 1164203068529.8,
+        "amount": 1164203068529.0,
         "amplitude": 1.11,
         "pct": -0.5,
         "turnover": 1.18
@@ -769,7 +1203,7 @@
         "high": 3932.64,
         "low": 3903.7,
         "volume": 499525613.0,
-        "amount": 990371924237.7,
+        "amount": 990371924237.0,
         "amplitude": 0.74,
         "pct": 0.01,
         "turnover": 1.03
@@ -793,7 +1227,7 @@
         "high": 3994.18,
         "low": 3955.6,
         "volume": 511234287.0,
-        "amount": 1135187666395.3,
+        "amount": 1135187666395.0,
         "amplitude": 0.97,
         "pct": 0.19,
         "turnover": 1.05
@@ -805,7 +1239,7 @@
         "high": 3961.14,
         "low": 3879.58,
         "volume": 572191213.0,
-        "amount": 1218107974056.1,
+        "amount": 1218107974056.0,
         "amplitude": 2.04,
         "pct": -2.4,
         "turnover": 1.18
@@ -817,7 +1251,7 @@
         "high": 3925.06,
         "low": 3888.1,
         "volume": 506633954.0,
-        "amount": 1018568353176.8,
+        "amount": 1018568353176.0,
         "amplitude": 0.95,
         "pct": 0.24,
         "turnover": 1.04
@@ -829,7 +1263,7 @@
         "high": 3912.13,
         "low": 3883.79,
         "volume": 446895868.0,
-        "amount": 883423480098.6,
+        "amount": 883423480098.0,
         "amplitude": 0.73,
         "pct": 0.04,
         "turnover": 0.92
@@ -841,7 +1275,7 @@
         "high": 3910.24,
         "low": 3855.35,
         "volume": 486931412.0,
-        "amount": 952039262500.5,
+        "amount": 952039262500.0,
         "amplitude": 1.41,
         "pct": -0.59,
         "turnover": 1.0
@@ -853,7 +1287,7 @@
         "high": 3896.21,
         "low": 3850.86,
         "volume": 464117264.0,
-        "amount": 858874228921.8,
+        "amount": 858874228921.0,
         "amplitude": 1.17,
         "pct": 0.19,
         "turnover": 0.95
@@ -865,7 +1299,7 @@
         "high": 3926.44,
         "low": 3881.74,
         "volume": 489553021.0,
-        "amount": 857223487993.3,
+        "amount": 857223487993.0,
         "amplitude": 1.15,
         "pct": 0.59,
         "turnover": 1.01
@@ -877,7 +1311,7 @@
         "high": 3958.03,
         "low": 3909.31,
         "volume": 516777549.0,
-        "amount": 1010226573954.6,
+        "amount": 1010226573954.0,
         "amplitude": 1.25,
         "pct": 1.13,
         "turnover": 1.06
@@ -889,7 +1323,7 @@
         "high": 3970.31,
         "low": 3947.8,
         "volume": 510581645.0,
-        "amount": 970365152112.9,
+        "amount": 970365152112.0,
         "amplitude": 0.57,
         "pct": -0.11,
         "turnover": 1.05
@@ -901,7 +1335,7 @@
         "high": 3986.3,
         "low": 3926.5,
         "volume": 576656606.0,
-        "amount": 1014292552053.7,
+        "amount": 1014292552053.0,
         "amplitude": 1.51,
         "pct": 0.86,
         "turnover": 1.18
@@ -913,7 +1347,7 @@
         "high": 3995.18,
         "low": 3976.47,
         "volume": 573538949.0,
-        "amount": 944307561356.8,
+        "amount": 944307561356.0,
         "amplitude": 0.47,
         "pct": -0.16,
         "turnover": 1.18
@@ -925,7 +1359,7 @@
         "high": 3965.81,
         "low": 3932.25,
         "volume": 516472775.0,
-        "amount": 835367755899.5,
+        "amount": 835367755899.0,
         "amplitude": 0.84,
         "pct": -0.97,
         "turnover": 1.06
@@ -949,7 +1383,7 @@
         "high": 3980.2,
         "low": 3915.22,
         "volume": 537286161.0,
-        "amount": 938255187184.3,
+        "amount": 938255187184.0,
         "amplitude": 1.65,
         "pct": -0.3,
         "turnover": 1.1
@@ -961,7 +1395,7 @@
         "high": 3948.42,
         "low": 3916.49,
         "volume": 477375261.0,
-        "amount": 897904014869.2,
+        "amount": 897904014869.0,
         "amplitude": 0.81,
         "pct": 0.07,
         "turnover": 0.98
@@ -973,7 +1407,7 @@
         "high": 3951.32,
         "low": 3925.72,
         "volume": 529992688.0,
-        "amount": 915566238948.8,
+        "amount": 915566238948.0,
         "amplitude": 0.65,
         "pct": 0.2,
         "turnover": 1.09
@@ -985,7 +1419,7 @@
         "high": 3958.12,
         "low": 3933.47,
         "volume": 517504311.0,
-        "amount": 873734897105.6,
+        "amount": 873734897105.0,
         "amplitude": 0.63,
         "pct": 0.28,
         "turnover": 1.06
@@ -997,7 +1431,7 @@
         "high": 3949.25,
         "low": 3927.35,
         "volume": 484675114.0,
-        "amount": 779672692269.7,
+        "amount": 779672692269.0,
         "amplitude": 0.55,
         "pct": -0.43,
         "turnover": 1.0
@@ -1009,7 +1443,7 @@
         "high": 3912.32,
         "low": 3852.03,
         "volume": 579123145.0,
-        "amount": 958186336970.1,
+        "amount": 958186336970.0,
         "amplitude": 1.53,
         "pct": -1.18,
         "turnover": 1.19
@@ -1021,7 +1455,7 @@
         "high": 3895.51,
         "low": 3867.02,
         "volume": 458888916.0,
-        "amount": 779281246497.2,
+        "amount": 779281246497.0,
         "amplitude": 0.73,
         "pct": -0.07,
         "turnover": 0.94
@@ -1033,7 +1467,7 @@
         "high": 3891.62,
         "low": 3858.15,
         "volume": 440907766.0,
-        "amount": 763982900036.3,
+        "amount": 763982900036.0,
         "amplitude": 0.86,
         "pct": -0.54,
         "turnover": 0.91
@@ -1045,7 +1479,7 @@
         "high": 3894.66,
         "low": 3842.72,
         "volume": 459125108.0,
-        "amount": 871141346852.1,
+        "amount": 871141346852.0,
         "amplitude": 1.34,
         "pct": 0.71,
         "turnover": 0.94
@@ -1057,7 +1491,7 @@
         "high": 3898.84,
         "low": 3866.89,
         "volume": 452886464.0,
-        "amount": 868773066850.2,
+        "amount": 868773066850.0,
         "amplitude": 0.82,
         "pct": -0.41,
         "turnover": 0.93
@@ -1069,7 +1503,7 @@
         "high": 3919.67,
         "low": 3888.5,
         "volume": 485712507.0,
-        "amount": 994169450166.2,
+        "amount": 994169450166.0,
         "amplitude": 0.8,
         "pct": 0.94,
         "turnover": 1.0
@@ -1081,7 +1515,7 @@
         "high": 3950.94,
         "low": 3918.13,
         "volume": 502354877.0,
-        "amount": 946819124308.7,
+        "amount": 946819124308.0,
         "amplitude": 0.84,
         "pct": 0.97,
         "turnover": 1.03
@@ -1093,7 +1527,7 @@
         "high": 3967.68,
         "low": 3945.42,
         "volume": 506148369.0,
-        "amount": 1007995610882.3,
+        "amount": 1007995610882.0,
         "amplitude": 0.56,
         "pct": 0.06,
         "turnover": 1.04
@@ -1105,7 +1539,7 @@
         "high": 3951.52,
         "low": 3934.46,
         "volume": 466913933.0,
-        "amount": 834132862985.2,
+        "amount": 834132862985.0,
         "amplitude": 0.43,
         "pct": -0.39,
         "turnover": 0.96
@@ -1117,7 +1551,7 @@
         "high": 3930.5,
         "low": 3888.37,
         "volume": 438530412.0,
-        "amount": 783613001376.2,
+        "amount": 783613001376.0,
         "amplitude": 1.07,
         "pct": -1.22,
         "turnover": 0.9
@@ -1129,7 +1563,7 @@
         "high": 3878.41,
         "low": 3806.67,
         "volume": 452350675.0,
-        "amount": 804543704707.9,
+        "amount": 804543704707.0,
         "amplitude": 1.84,
         "pct": -1.67,
         "turnover": 0.93
@@ -1141,7 +1575,7 @@
         "high": 3843.84,
         "low": 3810.81,
         "volume": 399473391.0,
-        "amount": 661704292800.7,
+        "amount": 661704292800.0,
         "amplitude": 0.86,
         "pct": 0.18,
         "turnover": 0.82
@@ -1153,7 +1587,7 @@
         "high": 3851.22,
         "low": 3833.09,
         "volume": 414560247.0,
-        "amount": 679398992444.8,
+        "amount": 679398992444.0,
         "amplitude": 0.47,
         "pct": 0.31,
         "turnover": 0.85
@@ -1165,7 +1599,7 @@
         "high": 3864.12,
         "low": 3795.37,
         "volume": 482201685.0,
-        "amount": 811183096365.3,
+        "amount": 811183096365.0,
         "amplitude": 1.79,
         "pct": -0.79,
         "turnover": 0.99
@@ -1177,7 +1611,7 @@
         "high": 3824.71,
         "low": 3754.14,
         "volume": 535149921.0,
-        "amount": 888561198263.9,
+        "amount": 888561198263.0,
         "amplitude": 1.85,
         "pct": 0.05,
         "turnover": 1.1
@@ -1189,7 +1623,7 @@
         "high": 3828.22,
         "low": 3791.0,
         "volume": 461448981.0,
-        "amount": 714909910722.2,
+        "amount": 714909910722.0,
         "amplitude": 0.98,
         "pct": -0.43,
         "turnover": 0.95
@@ -1201,7 +1635,7 @@
         "high": 3822.11,
         "low": 3741.53,
         "volume": 483305909.0,
-        "amount": 779302288022.5,
+        "amount": 779302288022.0,
         "amplitude": 2.12,
         "pct": 0.1,
         "turnover": 0.99
@@ -1213,7 +1647,7 @@
         "high": 3811.81,
         "low": 3761.96,
         "volume": 445962554.0,
-        "amount": 662491839843.7,
+        "amount": 662491839843.0,
         "amplitude": 1.31,
         "pct": -0.88,
         "turnover": 0.92
@@ -1225,7 +1659,7 @@
         "high": 3724.56,
         "low": 3674.82,
         "volume": 510163189.0,
-        "amount": 774391973454.8,
+        "amount": 774391973454.0,
         "amplitude": 1.32,
         "pct": -1.59,
         "turnover": 1.05
@@ -1237,7 +1671,7 @@
         "high": 3750.77,
         "low": 3681.28,
         "volume": 472632158.0,
-        "amount": 732475190866.4,
+        "amount": 732475190866.0,
         "amplitude": 1.87,
         "pct": 0.24,
         "turnover": 0.97
@@ -1249,7 +1683,7 @@
         "high": 3743.8,
         "low": 3692.29,
         "volume": 417791248.0,
-        "amount": 687009728035.9,
+        "amount": 687009728035.0,
         "amplitude": 1.39,
         "pct": 0.39,
         "turnover": 0.86
@@ -1261,7 +1695,7 @@
         "high": 3740.07,
         "low": 3702.44,
         "volume": 408693062.0,
-        "amount": 699969753798.9,
+        "amount": 699969753798.0,
         "amplitude": 1.01,
         "pct": 0.12,
         "turnover": 0.84
@@ -1273,7 +1707,7 @@
         "high": 3743.08,
         "low": 3703.12,
         "volume": 378286389.0,
-        "amount": 642751560386.8,
+        "amount": 642751560386.0,
         "amplitude": 1.07,
         "pct": -0.6,
         "turnover": 0.78
@@ -1285,7 +1719,7 @@
         "high": 3714.48,
         "low": 3649.86,
         "volume": 437691963.0,
-        "amount": 706095648847.8,
+        "amount": 706095648847.0,
         "amplitude": 1.74,
         "pct": -1.48,
         "turnover": 0.9
@@ -1297,7 +1731,7 @@
         "high": 3691.4,
         "low": 3574.27,
         "volume": 552842912.0,
-        "amount": 898666874902.3,
+        "amount": 898666874902.0,
         "amplitude": 3.2,
         "pct": 0.89,
         "turnover": 1.14
@@ -1309,7 +1743,7 @@
         "high": 3699.01,
         "low": 3664.82,
         "volume": 432794318.0,
-        "amount": 746528025716.4,
+        "amount": 746528025716.0,
         "amplitude": 0.93,
         "pct": 0.19,
         "turnover": 0.89
@@ -1321,7 +1755,7 @@
         "high": 3708.2,
         "low": 3648.3,
         "volume": 417789532.0,
-        "amount": 672414398244.3,
+        "amount": 672414398244.0,
         "amplitude": 1.62,
         "pct": -1.33,
         "turnover": 0.86
@@ -1333,7 +1767,7 @@
         "high": 3684.49,
         "low": 3652.37,
         "volume": 433622829.0,
-        "amount": 751019235601.9,
+        "amount": 751019235601.0,
         "amplitude": 0.88,
         "pct": 0.91,
         "turnover": 0.89
@@ -1345,7 +1779,7 @@
         "high": 3678.46,
         "low": 3645.26,
         "volume": 443564144.0,
-        "amount": 715620694906.3,
+        "amount": 715620694906.0,
         "amplitude": 0.9,
         "pct": -0.82,
         "turnover": 0.91
@@ -1357,7 +1791,7 @@
         "high": 3660.21,
         "low": 3595.26,
         "volume": 497973940.0,
-        "amount": 764227190864.5,
+        "amount": 764227190864.0,
         "amplitude": 1.78,
         "pct": -1.44,
         "turnover": 1.02
@@ -1369,7 +1803,7 @@
         "high": 3648.13,
         "low": 3594.77,
         "volume": 565372836.0,
-        "amount": 847459066880.8,
+        "amount": 847459066880.0,
         "amplitude": 1.48,
         "pct": 1.08,
         "turnover": 1.16
@@ -1381,7 +1815,7 @@
         "high": 3624.58,
         "low": 3580.38,
         "volume": 536848407.0,
-        "amount": 810829284737.9,
+        "amount": 810829284737.0,
         "amplitude": 1.21,
         "pct": -0.82,
         "turnover": 1.1
@@ -1393,7 +1827,7 @@
         "high": 3686.17,
         "low": 3590.8,
         "volume": 599394361.0,
-        "amount": 953265155867.1,
+        "amount": 953265155867.0,
         "amplitude": 2.64,
         "pct": 2.16,
         "turnover": 1.23
@@ -1417,7 +1851,7 @@
         "high": 3660.49,
         "low": 3610.2,
         "volume": 477042561.0,
-        "amount": 772634566231.1,
+        "amount": 772634566231.0,
         "amplitude": 1.36,
         "pct": -1.1,
         "turnover": 0.98
@@ -1429,7 +1863,7 @@
         "high": 3679.09,
         "low": 3653.05,
         "volume": 427722257.0,
-        "amount": 682532599935.4,
+        "amount": 682532599935.0,
         "amplitude": 0.71,
         "pct": 0.32,
         "turnover": 0.88
@@ -1441,7 +1875,7 @@
         "high": 3683.73,
         "low": 3660.72,
         "volume": 404865177.0,
-        "amount": 673951893240.3,
+        "amount": 673951893240.0,
         "amplitude": 0.63,
         "pct": 0.08,
         "turnover": 0.83
@@ -1453,7 +1887,7 @@
         "high": 3689.65,
         "low": 3650.31,
         "volume": 433120083.0,
-        "amount": 736154792000.5,
+        "amount": 736154792000.0,
         "amplitude": 1.07,
         "pct": 0.46,
         "turnover": 0.89
@@ -1465,7 +1899,7 @@
         "high": 3699.58,
         "low": 3647.44,
         "volume": 496533033.0,
-        "amount": 879537113560.4,
+        "amount": 879537113560.0,
         "amplitude": 1.42,
         "pct": -0.67,
         "turnover": 1.02
@@ -1477,7 +1911,7 @@
         "high": 3669.44,
         "low": 3623.84,
         "volume": 472293657.0,
-        "amount": 770614169983.6,
+        "amount": 770614169983.0,
         "amplitude": 1.25,
         "pct": -0.59,
         "turnover": 0.97
@@ -1489,7 +1923,7 @@
         "high": 3623.12,
         "low": 3586.57,
         "volume": 461643487.0,
-        "amount": 706214352273.4,
+        "amount": 706214352273.0,
         "amplitude": 1.01,
         "pct": -0.87,
         "turnover": 0.95
@@ -1501,7 +1935,7 @@
         "high": 3604.98,
         "low": 3565.59,
         "volume": 444074698.0,
-        "amount": 690514639035.9,
+        "amount": 690514639035.0,
         "amplitude": 1.09,
         "pct": -0.5,
         "turnover": 0.91
@@ -1513,7 +1947,7 @@
         "high": 3596.55,
         "low": 3560.45,
         "volume": 423934832.0,
-        "amount": 650231688071.3,
+        "amount": 650231688071.0,
         "amplitude": 1.01,
         "pct": 0.09,
         "turnover": 0.87
@@ -1537,7 +1971,7 @@
         "high": 3538.27,
         "low": 3500.83,
         "volume": 499711727.0,
-        "amount": 702573853115.8,
+        "amount": 702573853115.0,
         "amplitude": 1.05,
         "pct": -1.23,
         "turnover": 1.03
@@ -1549,7 +1983,7 @@
         "high": 3544.6,
         "low": 3476.65,
         "volume": 512192714.0,
-        "amount": 738500418823.1,
+        "amount": 738500418823.0,
         "amplitude": 1.92,
         "pct": 0.15,
         "turnover": 1.05
@@ -1561,7 +1995,7 @@
         "high": 3585.22,
         "low": 3539.01,
         "volume": 493526296.0,
-        "amount": 771861010308.7,
+        "amount": 771861010308.0,
         "amplitude": 1.31,
         "pct": 0.27,
         "turnover": 1.01
@@ -1573,7 +2007,7 @@
         "high": 3526.34,
         "low": 3468.65,
         "volume": 472561427.0,
-        "amount": 652709381596.1,
+        "amount": 652709381596.0,
         "amplitude": 1.63,
         "pct": -2.03,
         "turnover": 0.97
@@ -1585,7 +2019,7 @@
         "high": 3497.81,
         "low": 3455.04,
         "volume": 454062959.0,
-        "amount": 613332810452.5,
+        "amount": 613332810452.0,
         "amplitude": 1.23,
         "pct": 0.01,
         "turnover": 0.93
@@ -1597,7 +2031,7 @@
         "high": 3610.72,
         "low": 3467.41,
         "volume": 634626966.0,
-        "amount": 929777242144.2,
+        "amount": 929777242144.0,
         "amplitude": 4.12,
         "pct": 3.73,
         "turnover": 1.3
@@ -1609,7 +2043,7 @@
         "high": 3674.49,
         "low": 3592.51,
         "volume": 643970960.0,
-        "amount": 1094820262234.3,
+        "amount": 1094820262234.0,
         "amplitude": 2.27,
         "pct": 1.89,
         "turnover": 1.32
@@ -1621,7 +2055,7 @@
         "high": 3667.18,
         "low": 3640.41,
         "volume": 546740435.0,
-        "amount": 887296263000.5,
+        "amount": 887296263000.0,
         "amplitude": 0.73,
         "pct": -0.58,
         "turnover": 1.12
@@ -1633,7 +2067,7 @@
         "high": 3682.58,
         "low": 3649.23,
         "volume": 478782352.0,
-        "amount": 835437352073.2,
+        "amount": 835437352073.0,
         "amplitude": 0.91,
         "pct": 0.4,
         "turnover": 0.98
@@ -1645,7 +2079,7 @@
         "high": 3673.76,
         "low": 3649.47,
         "volume": 442983642.0,
-        "amount": 728719919026.6,
+        "amount": 728719919026.0,
         "amplitude": 0.66,
         "pct": -0.1,
         "turnover": 0.91
@@ -1657,7 +2091,7 @@
         "high": 3685.62,
         "low": 3607.62,
         "volume": 538890760.0,
-        "amount": 934160268199.5,
+        "amount": 934160268199.0,
         "amplitude": 2.13,
         "pct": -1.24,
         "turnover": 1.11
@@ -1669,7 +2103,7 @@
         "high": 3622.4,
         "low": 3578.0,
         "volume": 455226318.0,
-        "amount": 733220670090.3,
+        "amount": 733220670090.0,
         "amplitude": 1.23,
         "pct": -0.5,
         "turnover": 0.93
@@ -1681,7 +2115,7 @@
         "high": 3644.41,
         "low": 3583.17,
         "volume": 463646977.0,
-        "amount": 743141960268.5,
+        "amount": 743141960268.0,
         "amplitude": 1.7,
         "pct": 1.08,
         "turnover": 0.95
@@ -1693,7 +2127,7 @@
         "high": 3644.24,
         "low": 3613.72,
         "volume": 434697901.0,
-        "amount": 685917037255.5,
+        "amount": 685917037255.0,
         "amplitude": 0.84,
         "pct": -0.12,
         "turnover": 0.89
@@ -1705,7 +2139,7 @@
         "high": 3679.27,
         "low": 3628.2,
         "volume": 473409966.0,
-        "amount": 803781366933.7,
+        "amount": 803781366933.0,
         "amplitude": 1.4,
         "pct": 0.49,
         "turnover": 0.97
@@ -1717,7 +2151,7 @@
         "high": 3634.02,
         "low": 3604.43,
         "volume": 558403534.0,
-        "amount": 851878483470.5,
+        "amount": 851878483470.0,
         "amplitude": 0.81,
         "pct": -0.65,
         "turnover": 1.15
@@ -1729,7 +2163,7 @@
         "high": 3648.41,
         "low": 3622.7,
         "volume": 517912118.0,
-        "amount": 714433498461.6,
+        "amount": 714433498461.0,
         "amplitude": 0.71,
         "pct": 0.1,
         "turnover": 1.06
@@ -1741,7 +2175,7 @@
         "high": 3642.43,
         "low": 3615.52,
         "volume": 442483357.0,
-        "amount": 649506498289.5,
+        "amount": 649506498289.0,
         "amplitude": 0.74,
         "pct": -0.14,
         "turnover": 0.91
@@ -1753,7 +2187,7 @@
         "high": 3638.81,
         "low": 3606.47,
         "volume": 413067795.0,
-        "amount": 662028251959.6,
+        "amount": 662028251959.0,
         "amplitude": 0.89,
         "pct": -0.15,
         "turnover": 0.85
@@ -1765,7 +2199,7 @@
         "high": 3633.41,
         "low": 3612.02,
         "volume": 390367016.0,
-        "amount": 624270870547.7,
+        "amount": 624270870547.0,
         "amplitude": 0.59,
         "pct": -0.17,
         "turnover": 0.8
@@ -1777,7 +2211,7 @@
         "high": 3641.24,
         "low": 3603.73,
         "volume": 423009350.0,
-        "amount": 620427172292.1,
+        "amount": 620427172292.0,
         "amplitude": 1.04,
         "pct": 0.1,
         "turnover": 0.87
@@ -1789,7 +2223,7 @@
         "high": 3635.61,
         "low": 3613.73,
         "volume": 414757263.0,
-        "amount": 616421182608.3,
+        "amount": 616421182608.0,
         "amplitude": 0.6,
         "pct": 0.12,
         "turnover": 0.85
@@ -1801,7 +2235,7 @@
         "high": 3627.82,
         "low": 3595.26,
         "volume": 409394689.0,
-        "amount": 644187405311.5,
+        "amount": 644187405311.0,
         "amplitude": 0.9,
         "pct": -0.58,
         "turnover": 0.84
@@ -1813,7 +2247,7 @@
         "high": 3606.91,
         "low": 3568.37,
         "volume": 395535632.0,
-        "amount": 591529821012.2,
+        "amount": 591529821012.0,
         "amplitude": 1.07,
         "pct": -0.68,
         "turnover": 0.81
@@ -1825,7 +2259,7 @@
         "high": 3586.27,
         "low": 3568.09,
         "volume": 380765575.0,
-        "amount": 540369178834.8,
+        "amount": 540369178834.0,
         "amplitude": 0.51,
         "pct": 0.14,
         "turnover": 0.78
@@ -1837,7 +2271,7 @@
         "high": 3600.39,
         "low": 3555.59,
         "volume": 386261986.0,
-        "amount": 556386297557.3,
+        "amount": 556386297557.0,
         "amplitude": 1.25,
         "pct": -0.72,
         "turnover": 0.79
@@ -1849,7 +2283,7 @@
         "high": 3562.59,
         "low": 3545.27,
         "volume": 380010475.0,
-        "amount": 520528463380.2,
+        "amount": 520528463380.0,
         "amplitude": 0.49,
         "pct": -0.11,
         "turnover": 0.78
@@ -1861,25 +2295,25 @@
         "high": 3568.85,
         "low": 3547.26,
         "volume": 400978698.0,
-        "amount": 528167810588.3,
+        "amount": 528167810588.0,
         "amplitude": 0.61,
         "pct": 0.25,
         "turnover": 0.82
+      },
+      {
+        "date": "2026-12-30",
+        "open": 3553.1,
+        "close": 3583.57,
+        "high": 3591.59,
+        "low": 3552.05,
+        "volume": 441883803.0,
+        "amount": 571047234441.4,
+        "amplitude": 1.11,
+        "pct": 0.59,
+        "turnover": 0.91
       }
     ],
     "0.399006": [
-      {
-        "date": "2026-07-07",
-        "open": 3931.44,
-        "close": 3911.91,
-        "high": 3976.11,
-        "low": 3859.43,
-        "volume": 193363464.0,
-        "amount": 626050125963.65,
-        "amplitude": 2.95,
-        "pct": -0.94,
-        "turnover": 3.35
-      },
       {
         "date": "2026-07-08",
         "open": 3932.42,
@@ -1914,7 +2348,7 @@
         "amount": 858396707318.63,
         "amplitude": 5.43,
         "pct": -4.37,
-        "turnover": 4.45
+        "turnover": 4.44
       },
       {
         "date": "2026-07-13",
@@ -2826,7 +3260,7 @@
         "amount": 448863579984.34,
         "amplitude": 3.88,
         "pct": -2.73,
-        "turnover": 3.28
+        "turnover": 3.27
       },
       {
         "date": "2026-11-04",
@@ -3186,7 +3620,7 @@
         "amount": 313659020332.62,
         "amplitude": 2.17,
         "pct": 0.28,
-        "turnover": 2.56
+        "turnover": 2.55
       },
       {
         "date": "2026-12-16",
@@ -3307,21 +3741,21 @@
         "amplitude": 2.16,
         "pct": 0.23,
         "turnover": 2.43
+      },
+      {
+        "date": "2026-12-30",
+        "open": 2190.06,
+        "close": 2195.34,
+        "high": 2217.32,
+        "low": 2172.84,
+        "volume": 149984450.0,
+        "amount": 290886265805.15,
+        "amplitude": 2.02,
+        "pct": -0.19,
+        "turnover": 2.6
       }
     ],
     "1.000300": [
-      {
-        "date": "2026-07-07",
-        "open": 4813.87,
-        "close": 4792.26,
-        "high": 4839.51,
-        "low": 4756.73,
-        "volume": 246305999.0,
-        "amount": 762617505588.8,
-        "amplitude": 1.71,
-        "pct": -1.03,
-        "turnover": 0.74
-      },
       {
         "date": "2026-07-08",
         "open": 4804.48,
@@ -4749,21 +5183,21 @@
         "amplitude": 0.66,
         "pct": 0.31,
         "turnover": 0.45
+      },
+      {
+        "date": "2026-12-30",
+        "open": 3902.05,
+        "close": 3950.52,
+        "high": 3959.45,
+        "low": 3901.5,
+        "volume": 176418384.0,
+        "amount": 360094702906.4,
+        "amplitude": 1.48,
+        "pct": 0.98,
+        "turnover": 0.53
       }
     ],
     "0.399905": [
-      {
-        "date": "2026-07-07",
-        "open": 8604.08,
-        "close": 8508.79,
-        "high": 8663.67,
-        "low": 8457.58,
-        "volume": 199639190.0,
-        "amount": 530938136092.4,
-        "amplitude": 2.38,
-        "pct": -1.65,
-        "turnover": 1.77
-      },
       {
         "date": "2026-07-08",
         "open": 8539.02,
@@ -6191,21 +6625,21 @@
         "amplitude": 1.57,
         "pct": 0.06,
         "turnover": 1.05
+      },
+      {
+        "date": "2026-12-30",
+        "open": 6284.89,
+        "close": 6311.39,
+        "high": 6367.29,
+        "low": 6245.53,
+        "volume": 127261587.0,
+        "amount": 204493490621.0,
+        "amplitude": 1.93,
+        "pct": -0.07,
+        "turnover": 1.13
       }
     ],
     "1.000688": [
-      {
-        "date": "2026-07-07",
-        "open": 1965.8,
-        "close": 2001.59,
-        "high": 2039.6,
-        "low": 1950.98,
-        "volume": 13973250.0,
-        "amount": null,
-        "amplitude": null,
-        "pct": 0.275,
-        "turnover": null
-      },
       {
         "date": "2026-07-08",
         "open": 2022.45,
@@ -7633,13 +8067,21 @@
         "amplitude": null,
         "pct": 0.375,
         "turnover": null
+      },
+      {
+        "date": "2026-12-30",
+        "open": 1207.63,
+        "close": 1217.91,
+        "high": 1232.59,
+        "low": 1194.33,
+        "volume": 8252580.0,
+        "amount": null,
+        "amplitude": null,
+        "pct": 0.106,
+        "turnover": null
       }
     ]
   },
-  "errors": [
-    "limit_down_count",
-    "sectors:industry",
-    "sectors:concept"
-  ],
+  "errors": [],
   "klines_note": "仅保留最近 120 个交易日"
 }
