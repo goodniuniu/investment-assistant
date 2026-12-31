@@ -1,8 +1,8 @@
 {
-  "last_success_at": "2026-12-31T01:55:33+08:00",
-  "trade_date": "2026-12-30",
+  "last_success_at": "2027-01-01T02:04:20+08:00",
+  "trade_date": "2026-12-31",
   "errors": [],
   "ok": true,
-  "sentiment": 18.0,
-  "risk_level": "medium"
+  "sentiment": 60.9,
+  "risk_level": "low"
 }

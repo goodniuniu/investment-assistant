@@ -474,6 +474,42 @@
         }
       ],
       "ai_headline": null
+    },
+    {
+      "date": "2026-12-31",
+      "benchmark": "沪深300",
+      "sentiment": 60.9,
+      "sentiment_label": "温和偏暖",
+      "risk_level": "low",
+      "risk_score": 13.4,
+      "signals": [
+        {
+          "id": "ma_mixed",
+          "type": "neutral",
+          "title": "均线交织，趋势不明"
+        },
+        {
+          "id": "macd_golden",
+          "type": "bull",
+          "title": "MACD 金叉"
+        },
+        {
+          "id": "breadth_hot",
+          "type": "bull",
+          "title": "普涨格局"
+        },
+        {
+          "id": "vol_low",
+          "type": "neutral",
+          "title": "波动率处于低位"
+        },
+        {
+          "id": "margin_cold",
+          "type": "bull",
+          "title": "杠杆资金撤离"
+        }
+      ],
+      "ai_headline": null
     }
   ]
 }
